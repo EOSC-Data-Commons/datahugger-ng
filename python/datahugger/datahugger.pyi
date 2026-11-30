@@ -162,6 +162,13 @@ class Dataset(object):
         excludes: list[str] | None = None,
     ) -> int:
         """blocking call, using rust's async runtime, return number of files it downloads"""
+    def dump_meta(
+        self,
+        limit: int = 0,
+        includes: list[str] | None = None,
+        excludes: list[str] | None = None,
+    ) -> str:
+        """blocking call, using rust's async runtime, return the crawled file metadata as a JSON string"""
     def crawl_file(self) -> SyncAsyncIterator[FileEntry]:
         """returns a stream that can be either sync or async iterator over `FileEntry`"""
     def crawl(self) -> SyncAsyncIterator[FileEntry | DirEntry | ZipEntry]:

@@ -83,6 +83,22 @@ def test_download(tmp_path: Path) -> None:
     ]
 
 
+def test_dump_meta() -> None:
+    import json
+
+    ds = resolve(
+        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KBHLOD"
+    )
+    metadata = json.loads(ds.dump_meta())
+
+    assert metadata["record_url"] == (
+        "https://dataverse.harvard.edu/api/datasets/:persistentId/"
+        "versions/:latest-published?persistentId=doi%3A10.7910%2FDVN%2FKBHLOD"
+    )
+    files = [e for e in metadata["entries"] if e["type"] == "file"]
+    assert len(files) == 7
+
+
 def test_dataclass_constructor():
     entry = FileEntry(
         None,
