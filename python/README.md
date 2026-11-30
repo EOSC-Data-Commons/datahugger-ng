@@ -167,6 +167,9 @@ class Dataset:
     def download_with_validation(
         self, dst_dir: pathlib.Path, limit: int = 0, includes = None, excludes = None,
     ) -> int: ...
+    def dump_meta(
+        self, limit: int = 0, includes = None, excludes = None,
+    ) -> str: ...
     def id(self) -> str: ...
     def root_url(self) -> str: ...
 ```
@@ -219,6 +222,36 @@ Downloads files in the dataset into the given directory and validates them using
 * **`limit`**
   Maximum number of files to download.
   `0` means no limit.
+
+### `Dataset.dump_meta()`
+
+```python
+def dump_meta(
+    self, limit: int = 0, includes = None, excludes = None,
+) -> str
+```
+
+Crawls the dataset and returns the metadata of all entries (files, directories and zip archives) as a pretty-printed JSON string.
+
+* This is a **blocking** call.
+* Internally backed by a Rust async runtime.
+* Intended for use from synchronous Python code.
+
+```python
+import json
+
+dataset = resolve("https://example.com/dataset")
+metadata = json.loads(dataset.dump_meta())
+```
+
+#### Parameters
+
+* **`limit`**
+  Maximum number of entries to crawl concurrently.
+  `0` means no limit.
+
+* **`includes` / `excludes`**
+  Optional list of glob patterns to filter which files are included in the dump.
 
 ### `Dataset.root_url()`
 
