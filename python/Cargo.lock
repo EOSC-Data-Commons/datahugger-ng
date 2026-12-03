@@ -361,7 +361,6 @@ dependencies = [
  "mime",
  "mime_guess",
  "native-tls",
- "quick-xml",
  "reqwest",
  "reqwest-middleware",
  "roxmltree",
@@ -1339,15 +1338,6 @@ dependencies = [
  "pyo3-build-config",
  "quote",
  "syn 2.0.117",
-]
-
-[[package]]
-name = "quick-xml"
-version = "0.40.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2474bd2e5029e7ccb6abb2ba48cf2383a333851dedf495901544281590c7da7f"
-dependencies = [
- "memchr",
 ]
 
 [[package]]
