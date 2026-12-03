@@ -26,6 +26,11 @@ fn analyse_json(
                 message: "fail to extracting 'filename' as String from json".to_string(),
             })?;
 
+            let internal_id: Option<String> =
+                json_extract_opt(filej, "internalId").or_raise(|| RepoError {
+                    message: "fail to extracting 'internalId' as String from json".to_string(),
+                })?;
+
             let endpoint = Endpoint {
                 parent_url: dir.api_url().clone(),
                 key: Some(name.clone()),
@@ -34,7 +39,7 @@ fn analyse_json(
             let download_url = dir
                 .api_url()
                 .join(&format!(
-                    "/api/rest/v1/projects/{}/files/{}", // https://mdposit.mddbr.eu/api/rest/docs/#/files/get_projects__projectAccessionOrID__files__filename_
+                    "/api/rest/v2/projects/{}/files/{}", // https://mdposit.mddbr.eu/api/rest/docs/#/files/get_projects__projectAccessionOrID__files__filename_
                     id, name
                 ))
                 .or_raise(|| RepoError {
@@ -76,7 +81,7 @@ fn analyse_json(
 
             let entry = FileMeta::new(
                 Some(name.clone()),
-                None,
+                internal_id,
                 dir.join(&name),
                 endpoint,
                 download_url,
@@ -111,7 +116,7 @@ impl DatasetBackend for Mdposit {
     fn root_dir(&self) -> DirMeta {
         let url = Url::from_str(
             format!(
-                "https://mdposit.mddbr.eu/api/rest/v1/projects/{}/filenotes",
+                "https://mdposit.mddbr.eu/api/rest/v2/projects/{}/filenotes",
                 self.id
             )
             .as_str(),
