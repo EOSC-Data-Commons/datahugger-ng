@@ -26,9 +26,10 @@ fn analyse_json(
                 message: "fail to extracting 'filename' as String from json".to_string(),
             })?;
 
-            let internal_id: Option<String> = json_extract_opt(filej, "internalId").or_raise(|| RepoError {
-                message: "fail to extracting 'filename' as String from json".to_string(),
-            })?;
+            let internal_id: Option<String> =
+                json_extract_opt(filej, "internalId").or_raise(|| RepoError {
+                    message: "fail to extracting 'filename' as String from json".to_string(),
+                })?;
 
             let endpoint = Endpoint {
                 parent_url: dir.api_url().clone(),
