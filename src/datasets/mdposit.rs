@@ -28,7 +28,7 @@ fn analyse_json(
 
             let internal_id: Option<String> =
                 json_extract_opt(filej, "internalId").or_raise(|| RepoError {
-                    message: "fail to extracting 'filename' as String from json".to_string(),
+                    message: "fail to extracting 'internalId' as String from json".to_string(),
                 })?;
 
             let endpoint = Endpoint {
