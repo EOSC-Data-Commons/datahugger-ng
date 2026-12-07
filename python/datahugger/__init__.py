@@ -12,6 +12,7 @@ from .datahugger import (
     DabarXmlSrcDataset,
     MdpositJsonSrcDataset,
     DaschJsonSrcDataset,
+    CernJsonSrcDataset,
 )
 
 __all__ = (
@@ -23,6 +24,7 @@ __all__ = (
     "DabarXmlSrcDataset",
     "MdpositJsonSrcDataset",
     "DaschJsonSrcDataset",
+    "CernJsonSrcDataset",
     "DirEntry",
     "FileEntry",
     "FileInZipEntry",

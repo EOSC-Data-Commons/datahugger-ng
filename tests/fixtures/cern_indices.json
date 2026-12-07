@@ -1,0 +1,684 @@
+{
+  "$schema": "http://opendata.cern.ch/schema/records/record-v1.0.0.json",
+  "_availability_details": {
+    "on demand": 25,
+    "online": 1
+  },
+  "_bucket": "68c2e18e-6f35-4907-9024-3c028d4264c2",
+  "_file_indices": [
+    {
+      "availability": {
+        "on demand": 20,
+        "online": 1
+      },
+      "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+      "description": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json",
+      "files": [
+        {
+          "availability": "online",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:fbc96605",
+          "file_id": "67f07528-94a4-4f27-b55b-17840e387998",
+          "filename": "0C22A783-8272-4F4A-8127-75BAA1737EA6.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_0",
+          "size": 186285117,
+          "tags": {
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/0C22A783-8272-4F4A-8127-75BAA1737EA6.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/0C22A783-8272-4F4A-8127-75BAA1737EA6.root",
+          "version_id": "dab61193-254e-407a-a44a-d8577d0133cd"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:16e86817",
+          "file_id": "395bc512-b5e9-4067-be14-b059400c52ee",
+          "filename": "1DD5E647-B9E2-8247-B064-2057ACEAA11C.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_1",
+          "size": 186240428,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.445696",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/1DD5E647-B9E2-8247-B064-2057ACEAA11C.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/1DD5E647-B9E2-8247-B064-2057ACEAA11C.root",
+          "version_id": "ef9a1ab2-90f3-4e14-9321-a79c3c4ccbfe"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:2b928672",
+          "file_id": "2e901867-f7df-4ab0-9289-4b70e692b06d",
+          "filename": "828C83C3-8EA5-8045-90FD-2CA67A60D029.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_10",
+          "size": 124822431,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.478056",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/828C83C3-8EA5-8045-90FD-2CA67A60D029.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/828C83C3-8EA5-8045-90FD-2CA67A60D029.root",
+          "version_id": "f75ebfb1-64c1-4dba-956a-d6e0d04da7eb"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:5859f510",
+          "file_id": "db50d47a-296f-4de6-a23b-e63a2f841e72",
+          "filename": "A763B18E-FA84-9E4A-BCD4-4ABFEDB75049.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_11",
+          "size": 798426181,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.489201",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/A763B18E-FA84-9E4A-BCD4-4ABFEDB75049.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/A763B18E-FA84-9E4A-BCD4-4ABFEDB75049.root",
+          "version_id": "fc9af790-2c52-41d3-a763-157563a666e5"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:31d28c1d",
+          "file_id": "54834a6d-7af1-4042-a6af-599462107f16",
+          "filename": "A8687477-D505-DB4D-83D2-B524238DA8C4.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_12",
+          "size": 125697774,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.499942",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/A8687477-D505-DB4D-83D2-B524238DA8C4.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/A8687477-D505-DB4D-83D2-B524238DA8C4.root",
+          "version_id": "24a1dd9d-18ad-49c9-b3e2-ae276152e339"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:43d78e13",
+          "file_id": "8eaf8fdb-af25-4b18-a88b-45d7f4700f4b",
+          "filename": "AAE5A707-8337-7047-8193-4CB160455A5C.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_13",
+          "size": 125449052,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.510585",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/AAE5A707-8337-7047-8193-4CB160455A5C.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/AAE5A707-8337-7047-8193-4CB160455A5C.root",
+          "version_id": "0c222c12-9751-4369-8706-d4bea6db0e92"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:9bb952ac",
+          "file_id": "ba0a624e-77cc-4b65-902f-88c1b55ad1ce",
+          "filename": "AEA0AA3A-1AD6-E948-94C1-28C354DA81EF.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_14",
+          "size": 477325718,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.542236",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/AEA0AA3A-1AD6-E948-94C1-28C354DA81EF.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/AEA0AA3A-1AD6-E948-94C1-28C354DA81EF.root",
+          "version_id": "e93672f3-dd90-471a-9af5-9ead18c5a76e"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:dec17d66",
+          "file_id": "47700c61-fdd8-4dd2-98c6-3d5c51ac4086",
+          "filename": "BFB23CFA-10F5-054F-9FF0-423914B95561.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_15",
+          "size": 63696026,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.555920",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/BFB23CFA-10F5-054F-9FF0-423914B95561.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/BFB23CFA-10F5-054F-9FF0-423914B95561.root",
+          "version_id": "f1f4f753-f4dd-4023-abab-1ec2379bfd75"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:875ddbce",
+          "file_id": "8f5f52e1-5d74-43e4-816c-dee311c20a69",
+          "filename": "C018E56B-74E9-EA46-B1B1-A5AD1B4CDBD5.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_16",
+          "size": 63381574,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.567724",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/C018E56B-74E9-EA46-B1B1-A5AD1B4CDBD5.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/C018E56B-74E9-EA46-B1B1-A5AD1B4CDBD5.root",
+          "version_id": "d2d8e5da-7033-4aaf-a6ba-dfb93a9e11e4"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:6a65eae1",
+          "file_id": "c750bec9-c2b1-4a11-a682-0c5ee5f37ac4",
+          "filename": "C0289891-F119-284D-BC0F-97F33D3EDC3F.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_17",
+          "size": 63263102,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.578948",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/C0289891-F119-284D-BC0F-97F33D3EDC3F.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/C0289891-F119-284D-BC0F-97F33D3EDC3F.root",
+          "version_id": "d8a75c05-72d2-416e-9c27-985d9b795e48"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:c32095d9",
+          "file_id": "394e5176-2b2a-4505-bd47-dfbbe4fab503",
+          "filename": "C0D6CFB3-2BEB-2941-838F-F9F95B5DA0FC.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_18",
+          "size": 63575918,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.589358",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/C0D6CFB3-2BEB-2941-838F-F9F95B5DA0FC.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/C0D6CFB3-2BEB-2941-838F-F9F95B5DA0FC.root",
+          "version_id": "c8fd01a1-3821-4e4d-86cb-e812e615ff9e"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:6e39ccb0",
+          "file_id": "3fafdba4-9e3d-4b84-922f-6916f1296e64",
+          "filename": "CC878709-B7A7-8D4D-B6A5-C77E1EE50C86.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_19",
+          "size": 369197762,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.601105",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/CC878709-B7A7-8D4D-B6A5-C77E1EE50C86.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/CC878709-B7A7-8D4D-B6A5-C77E1EE50C86.root",
+          "version_id": "65489ca0-a98b-4bd7-8a45-36c100b4e6bf"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:259e6d3b",
+          "file_id": "52cd0cc9-6638-4678-b3ac-4485330e3479",
+          "filename": "424A0A6D-F766-3F4F-A823-E7A2DC9BCCF4.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_2",
+          "size": 123835861,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.613127",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/424A0A6D-F766-3F4F-A823-E7A2DC9BCCF4.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/424A0A6D-F766-3F4F-A823-E7A2DC9BCCF4.root",
+          "version_id": "ec3490ef-5e60-4c47-8375-f5405c497b33"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:9dd5b234",
+          "file_id": "2fd9509f-261c-4cae-954c-ba6411ee9557",
+          "filename": "E0EFA4B0-4D78-0047-B7E9-5D8962C5D9AA.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_20",
+          "size": 245905097,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.625161",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/E0EFA4B0-4D78-0047-B7E9-5D8962C5D9AA.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/E0EFA4B0-4D78-0047-B7E9-5D8962C5D9AA.root",
+          "version_id": "9dde1f20-6b68-4eef-a3be-f34f12dd9829"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:a09b7a99",
+          "file_id": "d94f2d25-e91f-42d5-9550-4de523e88f38",
+          "filename": "46AF9434-B39F-884D-8492-FC689C3AC4E3.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_3",
+          "size": 248514840,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.637400",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/46AF9434-B39F-884D-8492-FC689C3AC4E3.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/46AF9434-B39F-884D-8492-FC689C3AC4E3.root",
+          "version_id": "1f991bc1-fb04-4dc4-8daa-35b4f222a56d"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:25f8aded",
+          "file_id": "cbf9a5b3-59bf-4ac2-8677-ed259d76ee5e",
+          "filename": "4EE9D0A8-556A-1C41-8079-8EB0DFCFD8A5.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_4",
+          "size": 369367682,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.648912",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/4EE9D0A8-556A-1C41-8079-8EB0DFCFD8A5.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/4EE9D0A8-556A-1C41-8079-8EB0DFCFD8A5.root",
+          "version_id": "807d9c09-8926-40ca-8267-ca1d6a7d3995"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:a1e1bdf8",
+          "file_id": "92a15b1a-63c5-490a-b11d-0d12aaeb9a2a",
+          "filename": "5ACF9CAC-04CD-4C49-8273-E270DC64F822.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_5",
+          "size": 124076677,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.660079",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/5ACF9CAC-04CD-4C49-8273-E270DC64F822.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/5ACF9CAC-04CD-4C49-8273-E270DC64F822.root",
+          "version_id": "721d8aea-5d94-4258-a66f-92337b49e11e"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:9043f07b",
+          "file_id": "6e366ddd-0ed2-4022-992d-066b052cafb0",
+          "filename": "5D18C7B0-FD96-EA43-97A1-C2161FBC182F.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_6",
+          "size": 124415719,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.671864",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/5D18C7B0-FD96-EA43-97A1-C2161FBC182F.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/5D18C7B0-FD96-EA43-97A1-C2161FBC182F.root",
+          "version_id": "4ff42a67-0ddc-43a3-9b23-a133b0b7ac40"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:2b59360b",
+          "file_id": "6e427519-78f3-4a2c-89e2-f2cc284e6817",
+          "filename": "5FA66BCD-2FAA-3946-9B6E-861ACBD56F30.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_7",
+          "size": 63704615,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.682955",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/5FA66BCD-2FAA-3946-9B6E-861ACBD56F30.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/5FA66BCD-2FAA-3946-9B6E-861ACBD56F30.root",
+          "version_id": "1be0c9f3-b998-4663-8c17-026d39170bce"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:c8350d09",
+          "file_id": "3485c6ce-7453-4760-bc39-8a50847798b3",
+          "filename": "71F50000-FECE-3640-9395-B94DA9CB73AF.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_8",
+          "size": 1042069177,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.693972",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/71F50000-FECE-3640-9395-B94DA9CB73AF.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/71F50000-FECE-3640-9395-B94DA9CB73AF.root",
+          "version_id": "7ff1e45b-6835-477b-9339-2baab72cc1f7"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "e4f2a024-5d48-4c84-abd3-69c19fe6712b",
+          "checksum": "adler32:5d143439",
+          "file_id": "be4ebe96-dbc4-4ac9-bb49-c740ac3158fd",
+          "filename": "80349501-EBCB-F140-AA7C-80ACF17F0C52.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json_9",
+          "size": 246612924,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.705305",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/80349501-EBCB-F140-AA7C-80ACF17F0C52.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/80349501-EBCB-F140-AA7C-80ACF17F0C52.root",
+          "version_id": "ad2860c5-ac2d-4484-a177-001dbb415b0d"
+        }
+      ],
+      "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_2530000_file_index.json",
+      "number_files": 21,
+      "size": 5235863675
+    },
+    {
+      "availability": {
+        "on demand": 5
+      },
+      "bucket": "fd365181-57da-4c05-8428-1d6b3e013ceb",
+      "description": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_60000_file_index.json",
+      "files": [
+        {
+          "availability": "on demand",
+          "bucket": "fd365181-57da-4c05-8428-1d6b3e013ceb",
+          "checksum": "adler32:f202d24a",
+          "file_id": "eab86722-7062-451c-a371-dacfddda9861",
+          "filename": "13572929-0F01-1747-8524-1E5FF6EA2C39.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_60000_file_index.json_0",
+          "size": 1720253238,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.717245",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/13572929-0F01-1747-8524-1E5FF6EA2C39.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/13572929-0F01-1747-8524-1E5FF6EA2C39.root",
+          "version_id": "52f23a27-dce8-4c0c-853a-9ea68e904cea"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "fd365181-57da-4c05-8428-1d6b3e013ceb",
+          "checksum": "adler32:f5ea0b3a",
+          "file_id": "32b2d1a1-d2f1-4836-9e00-ccd3e20b97b4",
+          "filename": "25960D4E-D38B-C94E-8664-47CD902B75E1.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_60000_file_index.json_1",
+          "size": 553902521,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.727213",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/25960D4E-D38B-C94E-8664-47CD902B75E1.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/25960D4E-D38B-C94E-8664-47CD902B75E1.root",
+          "version_id": "51fbb45b-a09f-49e8-9c83-9365c78612f0"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "fd365181-57da-4c05-8428-1d6b3e013ceb",
+          "checksum": "adler32:5cb94f1f",
+          "file_id": "a2e24ee8-bf49-408c-ac76-2b38790d1b28",
+          "filename": "2AEE4AD6-5FE4-AB48-87C2-9B7B9FF81390.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_60000_file_index.json_2",
+          "size": 2574166389,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.737778",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/2AEE4AD6-5FE4-AB48-87C2-9B7B9FF81390.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/2AEE4AD6-5FE4-AB48-87C2-9B7B9FF81390.root",
+          "version_id": "840febb3-b5bd-4bbe-ba17-0b62a8342d32"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "fd365181-57da-4c05-8428-1d6b3e013ceb",
+          "checksum": "adler32:a8ad82fc",
+          "file_id": "90883886-a0e5-46f1-a71a-8e82a7eb1814",
+          "filename": "4AE60E19-8DC3-C048-A271-82752D6CDC8B.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_60000_file_index.json_3",
+          "size": 62979009,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.749729",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/4AE60E19-8DC3-C048-A271-82752D6CDC8B.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/4AE60E19-8DC3-C048-A271-82752D6CDC8B.root",
+          "version_id": "b04a6148-e0d4-4874-9f49-898781dad53f"
+        },
+        {
+          "availability": "on demand",
+          "bucket": "fd365181-57da-4c05-8428-1d6b3e013ceb",
+          "checksum": "adler32:ed834e3e",
+          "file_id": "6736776e-b36e-425f-a6c0-86d5d665e99e",
+          "filename": "DB53DE41-F2C8-D547-8C19-2148829F30AE.root",
+          "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_60000_file_index.json_4",
+          "size": 1897685018,
+          "tags": {
+            "hot_deleted": "2025-08-28 06:13:20.763364",
+            "uri_cold": "https://eosctapublic.cern.ch:8444/eos/ctapublic/archive/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/DB53DE41-F2C8-D547-8C19-2148829F30AE.root"
+          },
+          "uri": "root://eospublic.cern.ch//eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/60000/DB53DE41-F2C8-D547-8C19-2148829F30AE.root",
+          "version_id": "b8035464-88ba-40c7-9395-7ddcaed0328b"
+        }
+      ],
+      "key": "CMS_mc_RunIISummer20UL16MiniAODv2_NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8_MINIAODSIM_106X_mcRun2_asymptotic_v17-v2_60000_file_index.json",
+      "number_files": 5,
+      "size": 6808986175
+    }
+  ],
+  "abstract": {
+    "description": "<p>Simulated dataset NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8 in MINIAODSIM format for 2016 collision data.</p><p>See the description of the simulated dataset names in: <a href=\"/about/CMS-Simulated-Dataset-Names\">About CMS simulated dataset names</a>.</p><p>These simulated datasets correspond to the collision data collected by the CMS experiment in 2016.</p>"
+  },
+  "accelerator": "CERN-LHC",
+  "availability": "partial",
+  "categories": {
+    "primary": "Supersymmetry",
+    "source": "CMS Collaboration"
+  },
+  "collaboration": {
+    "name": "CMS Collaboration"
+  },
+  "collections": [
+    "CMS-Simulated-Datasets"
+  ],
+  "collision_information": {
+    "energy": "13TeV",
+    "type": "pp"
+  },
+  "date_created": [
+    "2016"
+  ],
+  "date_published": "2024",
+  "date_reprocessed": "2022",
+  "distribution": {
+    "formats": [
+      "miniaodsim",
+      "root"
+    ],
+    "number_events": 183999,
+    "number_files": 26,
+    "size": 12044849850
+  },
+  "doi": "10.7483/OPENDATA.CMS.QV7D.TEMF",
+  "experiment": [
+    "CMS"
+  ],
+  "files": [],
+  "license": {
+    "attribution": "CC0-1.0"
+  },
+  "methodology": {
+    "description": "<p>These data were generated in several steps (see also <a href=\"/docs/cms-mc-production-overview\">CMS Monte Carlo production overview</a>):</p>",
+    "steps": [
+      {
+        "configuration_files": [
+          {
+            "script": "#!/bin/bash\n\n# GEN Script begin\nrm -f request_fragment_check.py\nwget -q https://raw.githubusercontent.com/cms-sw/genproductions/master/bin/utils/request_fragment_check.py\nchmod +x request_fragment_check.py\n./request_fragment_check.py --bypass_status --prepid HIG-RunIISummer20UL16wmLHEGEN-04669\nGEN_ERR=$?\nif [ $GEN_ERR -ne 0 ]; then\n  echo \"GEN Checking Script returned exit code $GEN_ERR which means there are $GEN_ERR errors\"\n  echo \"Validation WILL NOT RUN\"\n  echo \"Please correct errors in the request and run validation again\"\n  exit $GEN_ERR\nfi\necho \"Running VALIDATION. GEN Request Checking Script returned no errors\"\n# GEN Script end\n\n# Download fragment from McM\ncurl -s -k https://cms-pdmv-prod.web.cern.ch/mcm/public/restapi/requests/get_fragment/HIG-RunIISummer20UL16wmLHEGEN-04669 --retry 3 --create-dirs -o Configuration/GenProduction/python/HIG-RunIISummer20UL16wmLHEGEN-04669-fragment.py\n[ -s Configuration/GenProduction/python/HIG-RunIISummer20UL16wmLHEGEN-04669-fragment.py ] || exit $?;\n\n# Check if fragment contais gridpack path ant that it is in cvmfs\nif grep -q \"gridpacks\" Configuration/GenProduction/python/HIG-RunIISummer20UL16wmLHEGEN-04669-fragment.py; then\n  if ! grep -q \"/cvmfs/cms.cern.ch/phys_generator/gridpacks\" Configuration/GenProduction/python/HIG-RunIISummer20UL16wmLHEGEN-04669-fragment.py; then\n    echo \"Gridpack inside fragment is not in cvmfs.\"\n    exit -1\n  fi\nfi\n\n# Dump actual test code to a HIG-RunIISummer20UL16wmLHEGEN-04669_test.sh file that can be run in Singularity\ncat <<'EndOfTestFile' > HIG-RunIISummer20UL16wmLHEGEN-04669_test.sh\n#!/bin/bash\n\nexport SCRAM_ARCH=slc7_amd64_gcc700\n\nsource /cvmfs/cms.cern.ch/cmsset_default.sh\nif [ -r CMSSW_10_6_30_patch1/src ] ; then\n  echo release CMSSW_10_6_30_patch1 already exists\nelse\n  scram p CMSSW CMSSW_10_6_30_patch1\nfi\ncd CMSSW_10_6_30_patch1/src\neval `scram runtime -sh`\n\nmv ../../Configuration .\nscram b\ncd ../..\n\n# Maximum validation duration: 28800s\n# Margin for validation duration: 30%\n# Validation duration with margin: 28800 * (1 - 0.30) = 20160s\n# Time per event for each sequence: 3.3527s\n# Threads for each sequence: 1\n# Time per event for single thread for each sequence: 1 * 3.3527s = 3.3527s\n# Which adds up to 3.3527s per event\n# Single core events that fit in validation duration: 20160s / 3.3527s = 6012\n# Produced events limit in McM is 10000\n# According to 1.0000 efficiency, validation should run 10000 / 1.0000 = 10000 events to reach the limit of 10000\n# Take the minimum of 6012 and 10000, but more than 0 -> 6012\n# It is estimated that this validation will produce: 6012 * 1.0000 = 6012 events\nEVENTS=6012\n\n\n# cmsDriver command\ncmsDriver.py Configuration/GenProduction/python/HIG-RunIISummer20UL16wmLHEGEN-04669-fragment.py --python_filename HIG-RunIISummer20UL16wmLHEGEN-04669_1_cfg.py --eventcontent RAWSIM,LHE --customise Configuration/DataProcessing/Utils.addMonitoring --datatier GEN,LHE --fileout file:HIG-RunIISummer20UL16wmLHEGEN-04669.root --conditions 106X_mcRun2_asymptotic_v13 --beamspot Realistic25ns13TeV2016Collision --customise_commands process.source.numberEventsInLuminosityBlock=\"cms.untracked.uint32(100)\" --step LHE,GEN --geometry DB:Extended --era Run2_2016 --no_exec --mc -n $EVENTS || exit $? ;\n\n# Run generated config\nREPORT_NAME=HIG-RunIISummer20UL16wmLHEGEN-04669_report.xml\n# Run the cmsRun\ncmsRun -e -j $REPORT_NAME HIG-RunIISummer20UL16wmLHEGEN-04669_1_cfg.py || exit $? ;\n\n# Parse values from HIG-RunIISummer20UL16wmLHEGEN-04669_report.xml report\nprocessedEvents=$(grep -Po \"(?<=<Metric Name=\\\"NumberEvents\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nproducedEvents=$(grep -Po \"(?<=<TotalEvents>)(\\d*)(?=</TotalEvents>)\" $REPORT_NAME | tail -n 1)\nthreads=$(grep -Po \"(?<=<Metric Name=\\\"NumberOfThreads\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueRss=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueRss\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueVsize=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueVsize\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSize=$(grep -Po \"(?<=<Metric Name=\\\"Timing-tstoragefile-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSizeAlt=$(grep -Po \"(?<=<Metric Name=\\\"Timing-file-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobTime=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobCPU=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobCPU\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\neventThroughput=$(grep -Po \"(?<=<Metric Name=\\\"EventThroughput\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\navgEventTime=$(grep -Po \"(?<=<Metric Name=\\\"AvgEventTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nif [ -z \"$threads\" ]; then\n  echo \"Could not find NumberOfThreads in report, defaulting to 1\"\n  threads=1\nfi\nif [ -z \"$eventThroughput\" ]; then\n  eventThroughput=$(bc -l <<< \"scale=4; 1 / ($avgEventTime / $threads)\")\nfi\nif [ -z \"$totalSize\" ]; then\n  totalSize=$totalSizeAlt\nfi\nif [ -z \"$processedEvents\" ]; then\n  processedEvents=$EVENTS\nfi\necho \"Validation report of HIG-RunIISummer20UL16wmLHEGEN-04669 sequence 1/1\"\necho \"Processed events: $processedEvents\"\necho \"Produced events: $producedEvents\"\necho \"Threads: $threads\"\necho \"Peak value RSS: $peakValueRss MB\"\necho \"Peak value Vsize: $peakValueVsize MB\"\necho \"Total size: $totalSize MB\"\necho \"Total job time: $totalJobTime s\"\necho \"Total CPU time: $totalJobCPU s\"\necho \"Event throughput: $eventThroughput\"\necho \"CPU efficiency: \"$(bc -l <<< \"scale=2; ($totalJobCPU * 100) / ($threads * $totalJobTime)\")\" %\"\necho \"Size per event: \"$(bc -l <<< \"scale=4; ($totalSize * 1024 / $producedEvents)\")\" kB\"\necho \"Time per event: \"$(bc -l <<< \"scale=4; (1 / $eventThroughput)\")\" s\"\necho \"Filter efficiency percent: \"$(bc -l <<< \"scale=8; ($producedEvents * 100) / $processedEvents\")\" %\"\necho \"Filter efficiency fraction: \"$(bc -l <<< \"scale=10; ($producedEvents) / $processedEvents\")\n\n# End of HIG-RunIISummer20UL16wmLHEGEN-04669_test.sh file\nEndOfTestFile\n\n# Make file executable\nchmod +x HIG-RunIISummer20UL16wmLHEGEN-04669_test.sh\n\nif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:amd64\" ]; then\n  CONTAINER_NAME=\"el7:amd64\"\nelif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:x86_64\" ]; then\n  CONTAINER_NAME=\"el7:x86_64\"\nelse\n  echo \"Could not find amd64 or x86_64 for el7\"\n  exit 1\nfi\n# Run in singularity container\n# Mount afs, eos, cvmfs\n# Mount /etc/grid-security for xrootd\nexport SINGULARITY_CACHEDIR=\"/tmp/$(whoami)/singularity\"\nsingularity run -B /afs -B /eos -B /cvmfs -B /etc/grid-security -B /etc/pki/ca-trust --home $PWD:$PWD /cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/$CONTAINER_NAME $(echo $(pwd)/HIG-RunIISummer20UL16wmLHEGEN-04669_test.sh)\n",
+            "title": "Production script"
+          },
+          {
+            "script": "\nimport FWCore.ParameterSet.Config as cms\nexternalLHEProducer = cms.EDProducer(\"ExternalLHEProducer\",\n    args = cms.vstring('/cvmfs/cms.cern.ch/phys_generator/gridpacks/UL/13TeV/madgraph/V5_2.6.5/NMSSM_XYH/NMSSM_XToYH_MX_280_MY_150/v1/NMSSM_XToYH_MX_280_MY_150_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz'),\n    nEvents = cms.untracked.uint32(5000),\n    numberOfParameters = cms.uint32(1),\n    outputFile = cms.string('cmsgrid_final.lhe'),\n    scriptName = cms.FileInPath('GeneratorInterface/LHEInterface/data/run_generic_tarball_cvmfs.sh'),\n    generateConcurrently = cms.untracked.bool(True)\n)\n\n\nfrom Configuration.Generator.Pythia8CommonSettings_cfi import *\nfrom Configuration.Generator.MCTunes2017.PythiaCP5Settings_cfi import *\nfrom Configuration.Generator.PSweightsPythia.PythiaPSweightsSettings_cfi import *\n\ngenerator = cms.EDFilter(\"Pythia8ConcurrentHadronizerFilter\",\n    maxEventsToPrint = cms.untracked.int32(1),\n    pythiaPylistVerbosity = cms.untracked.int32(1),\n    filterEfficiency = cms.untracked.double(1.0),\n    pythiaHepMCVerbosity = cms.untracked.bool(False),\n    comEnergy = cms.double(13000.),\n    PythiaParameters = cms.PSet(\n        pythia8CommonSettingsBlock,\n        pythia8CP5SettingsBlock,\n        pythia8PSweightsSettingsBlock,\n        processParameters = cms.vstring(\n            '25:onMode = off', # Turn off all H decays\n            '25:oneChannel = 1 1 100 24 -24', # H->W+ W-\n            '25:onIfMatch = 24 -24',\n            '35:onMode = off',\n            '35:oneChannel = 1 1 100 5 -5',  # Y->b b~\n            '35:onIfMatch = 5 -5',\n            '15:onMode = on', # allow all tau decays. Leptonic and Hadronic\n            '24:mMin = 0.05', # the lower limit of the allowed mass range generated by the Breit-Wigner (in GeV)\n            '24:onMode = off', # Turn off all W decays\n            '24:onIfAny = 11 13 15', # Add W->enu, W->munu, W->taunu. Add W->qq decays\n            'ResonanceDecayFilter:filter = on',\n            'ResonanceDecayFilter:exclusive = on', #off: require at least the specified number of daughters, on: require exactly the specified number of daughters\n            'ResonanceDecayFilter:eMuTauAsEquivalent = on', #on: treat electrons, muons , and taus as equivalent\n            'ResonanceDecayFilter:allNuAsEquivalent  = on', #on: treat all three neutrino flavours as equivalent\n            'ResonanceDecayFilter:udscAsEquivalent  = on',  #on: treat udsc quarks as equivalent\n            'ResonanceDecayFilter:mothers = 35,25,24', #list of mothers not specified -> count all particles in hard process+resonance decays (better to avoid specifying mothers when including leptons from the lhe in counting, since intermediate resonances are not gauranteed to appear in general\n            'ResonanceDecayFilter:daughters = 5,5,11,12,11,12', # qq,lnu,lnu\n          ),\n        parameterSets = cms.vstring('pythia8CommonSettings',\n                                    'pythia8CP5Settings',\n                                    'pythia8PSweightsSettings',\n                                    'processParameters')\n    )\n)\n",
+            "title": "Hadronizer parameters",
+            "url": "https://cms-pdmv-prod.web.cern.ch/mcm/public/restapi/requests/get_fragment/HIG-RunIISummer20UL16wmLHEGEN-04669"
+          },
+          {
+            "cms_confdb_id": "debf8ac48376ed06141fba615edd2178",
+            "process": "GEN",
+            "title": "Configuration file"
+          },
+          {
+            "title": "Generator parameters: runcmsgrid.sh",
+            "url": "/eos/opendata/cms/lhe_generators/2016-sim/gridpacks/47628/runcmsgrid.sh"
+          },
+          {
+            "title": "Generator parameters: NMSSM_XToYH_MX_280_MY_150_customizecards.dat",
+            "url": "/eos/opendata/cms/lhe_generators/2016-sim/gridpacks/47628/InputCards/NMSSM_XToYH_MX_280_MY_150_customizecards.dat"
+          },
+          {
+            "title": "Generator parameters: NMSSM_XToYH_MX_280_MY_150_extramodels.dat",
+            "url": "/eos/opendata/cms/lhe_generators/2016-sim/gridpacks/47628/InputCards/NMSSM_XToYH_MX_280_MY_150_extramodels.dat"
+          },
+          {
+            "title": "Generator parameters: NMSSM_XToYH_MX_280_MY_150_proc_card.dat",
+            "url": "/eos/opendata/cms/lhe_generators/2016-sim/gridpacks/47628/InputCards/NMSSM_XToYH_MX_280_MY_150_proc_card.dat"
+          },
+          {
+            "title": "Generator parameters: NMSSM_XToYH_MX_280_MY_150_run_card.dat",
+            "url": "/eos/opendata/cms/lhe_generators/2016-sim/gridpacks/47628/InputCards/NMSSM_XToYH_MX_280_MY_150_run_card.dat"
+          }
+        ],
+        "generators": [
+          "Madgraph_2.6.5",
+          "",
+          "Pythia8"
+        ],
+        "global_tag": "106X_mcRun2_asymptotic_v13",
+        "release": "CMSSW_10_6_30_patch1",
+        "type": "LHE GEN"
+      },
+      {
+        "configuration_files": [
+          {
+            "script": "#!/bin/bash\n\n\n# Dump actual test code to a HIG-RunIISummer20UL16SIM-06095_test.sh file that can be run in Singularity\ncat <<'EndOfTestFile' > HIG-RunIISummer20UL16SIM-06095_test.sh\n#!/bin/bash\n\nexport SCRAM_ARCH=slc7_amd64_gcc700\n\nsource /cvmfs/cms.cern.ch/cmsset_default.sh\nif [ -r CMSSW_10_6_17_patch1/src ] ; then\n  echo release CMSSW_10_6_17_patch1 already exists\nelse\n  scram p CMSSW CMSSW_10_6_17_patch1\nfi\ncd CMSSW_10_6_17_patch1/src\neval `scram runtime -sh`\n\nmv ../../Configuration .\nscram b\ncd ../..\n\n# Maximum validation duration: 28800s\n# Margin for validation duration: 30%\n# Validation duration with margin: 28800 * (1 - 0.30) = 20160s\n# Time per event for each sequence: 13.3371s\n# Threads for each sequence: 4\n# Time per event for single thread for each sequence: 4 * 13.3371s = 53.3484s\n# Which adds up to 53.3484s per event\n# Single core events that fit in validation duration: 20160s / 53.3484s = 377\n# Produced events limit in McM is 10000\n# According to 1.0000 efficiency, validation should run 10000 / 1.0000 = 10000 events to reach the limit of 10000\n# Take the minimum of 377 and 10000, but more than 0 -> 377\n# It is estimated that this validation will produce: 377 * 1.0000 = 377 events\nEVENTS=377\n\n\n# cmsDriver command\ncmsDriver.py  --python_filename HIG-RunIISummer20UL16SIM-06095_1_cfg.py --eventcontent RAWSIM --customise Configuration/DataProcessing/Utils.addMonitoring --datatier GEN-SIM --fileout file:HIG-RunIISummer20UL16SIM-06095.root --conditions 106X_mcRun2_asymptotic_v13 --beamspot Realistic25ns13TeV2016Collision --step SIM --geometry DB:Extended --filein file:HIG-RunIISummer20UL16wmLHEGEN-04669.root --era Run2_2016 --runUnscheduled --no_exec --mc -n $EVENTS || exit $? ;\n\n# Run generated config\nREPORT_NAME=HIG-RunIISummer20UL16SIM-06095_report.xml\n# Run the cmsRun\ncmsRun -e -j $REPORT_NAME HIG-RunIISummer20UL16SIM-06095_1_cfg.py || exit $? ;\n\n# Parse values from HIG-RunIISummer20UL16SIM-06095_report.xml report\nprocessedEvents=$(grep -Po \"(?<=<Metric Name=\\\"NumberEvents\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nproducedEvents=$(grep -Po \"(?<=<TotalEvents>)(\\d*)(?=</TotalEvents>)\" $REPORT_NAME | tail -n 1)\nthreads=$(grep -Po \"(?<=<Metric Name=\\\"NumberOfThreads\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueRss=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueRss\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueVsize=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueVsize\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSize=$(grep -Po \"(?<=<Metric Name=\\\"Timing-tstoragefile-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSizeAlt=$(grep -Po \"(?<=<Metric Name=\\\"Timing-file-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobTime=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobCPU=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobCPU\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\neventThroughput=$(grep -Po \"(?<=<Metric Name=\\\"EventThroughput\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\navgEventTime=$(grep -Po \"(?<=<Metric Name=\\\"AvgEventTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nif [ -z \"$threads\" ]; then\n  echo \"Could not find NumberOfThreads in report, defaulting to 1\"\n  threads=1\nfi\nif [ -z \"$eventThroughput\" ]; then\n  eventThroughput=$(bc -l <<< \"scale=4; 1 / ($avgEventTime / $threads)\")\nfi\nif [ -z \"$totalSize\" ]; then\n  totalSize=$totalSizeAlt\nfi\nif [ -z \"$processedEvents\" ]; then\n  processedEvents=$EVENTS\nfi\necho \"Validation report of HIG-RunIISummer20UL16SIM-06095 sequence 1/1\"\necho \"Processed events: $processedEvents\"\necho \"Produced events: $producedEvents\"\necho \"Threads: $threads\"\necho \"Peak value RSS: $peakValueRss MB\"\necho \"Peak value Vsize: $peakValueVsize MB\"\necho \"Total size: $totalSize MB\"\necho \"Total job time: $totalJobTime s\"\necho \"Total CPU time: $totalJobCPU s\"\necho \"Event throughput: $eventThroughput\"\necho \"CPU efficiency: \"$(bc -l <<< \"scale=2; ($totalJobCPU * 100) / ($threads * $totalJobTime)\")\" %\"\necho \"Size per event: \"$(bc -l <<< \"scale=4; ($totalSize * 1024 / $producedEvents)\")\" kB\"\necho \"Time per event: \"$(bc -l <<< \"scale=4; (1 / $eventThroughput)\")\" s\"\necho \"Filter efficiency percent: \"$(bc -l <<< \"scale=8; ($producedEvents * 100) / $processedEvents\")\" %\"\necho \"Filter efficiency fraction: \"$(bc -l <<< \"scale=10; ($producedEvents) / $processedEvents\")\n\n# End of HIG-RunIISummer20UL16SIM-06095_test.sh file\nEndOfTestFile\n\n# Make file executable\nchmod +x HIG-RunIISummer20UL16SIM-06095_test.sh\n\nif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:amd64\" ]; then\n  CONTAINER_NAME=\"el7:amd64\"\nelif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:x86_64\" ]; then\n  CONTAINER_NAME=\"el7:x86_64\"\nelse\n  echo \"Could not find amd64 or x86_64 for el7\"\n  exit 1\nfi\n# Run in singularity container\n# Mount afs, eos, cvmfs\n# Mount /etc/grid-security for xrootd\nexport SINGULARITY_CACHEDIR=\"/tmp/$(whoami)/singularity\"\nsingularity run -B /afs -B /eos -B /cvmfs -B /etc/grid-security -B /etc/pki/ca-trust --home $PWD:$PWD /cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/$CONTAINER_NAME $(echo $(pwd)/HIG-RunIISummer20UL16SIM-06095_test.sh)\n",
+            "title": "Production script"
+          },
+          {
+            "cms_confdb_id": "e1b6fb8df55116d1f13080d8149cb9a5",
+            "process": "SIM",
+            "title": "Configuration file"
+          }
+        ],
+        "global_tag": "106X_mcRun2_asymptotic_v13",
+        "release": "CMSSW_10_6_17_patch1",
+        "type": "SIM"
+      },
+      {
+        "configuration_files": [
+          {
+            "script": "#!/bin/bash\n\n\n# Dump actual test code to a HIG-RunIISummer20UL16DIGIPremix-06090_test.sh file that can be run in Singularity\ncat <<'EndOfTestFile' > HIG-RunIISummer20UL16DIGIPremix-06090_test.sh\n#!/bin/bash\n\nexport SCRAM_ARCH=slc7_amd64_gcc700\n\nsource /cvmfs/cms.cern.ch/cmsset_default.sh\nif [ -r CMSSW_10_6_17_patch1/src ] ; then\n  echo release CMSSW_10_6_17_patch1 already exists\nelse\n  scram p CMSSW CMSSW_10_6_17_patch1\nfi\ncd CMSSW_10_6_17_patch1/src\neval `scram runtime -sh`\n\nmv ../../Configuration .\nscram b\ncd ../..\n\n# Maximum validation duration: 28800s\n# Margin for validation duration: 30%\n# Validation duration with margin: 28800 * (1 - 0.30) = 20160s\n# Time per event for each sequence: 8.9919s\n# Threads for each sequence: 4\n# Time per event for single thread for each sequence: 4 * 8.9919s = 35.9676s\n# Which adds up to 35.9676s per event\n# Single core events that fit in validation duration: 20160s / 35.9676s = 560\n# Produced events limit in McM is 10000\n# According to 1.0000 efficiency, validation should run 10000 / 1.0000 = 10000 events to reach the limit of 10000\n# Take the minimum of 560 and 10000, but more than 0 -> 560\n# It is estimated that this validation will produce: 560 * 1.0000 = 560 events\nEVENTS=560\n\n\n# cmsDriver command\ncmsDriver.py  --python_filename HIG-RunIISummer20UL16DIGIPremix-06090_1_cfg.py --eventcontent PREMIXRAW --customise Configuration/DataProcessing/Utils.addMonitoring --datatier GEN-SIM-DIGI --fileout file:HIG-RunIISummer20UL16DIGIPremix-06090.root --pileup_input \"dbs:/Neutrino_E-10_gun/RunIISummer20ULPrePremix-UL16_106X_mcRun2_asymptotic_v13-v1/PREMIX\" --conditions 106X_mcRun2_asymptotic_v13 --step DIGI,DATAMIX,L1,DIGI2RAW --procModifiers premix_stage2 --geometry DB:Extended --filein file:HIG-RunIISummer20UL16SIM-06095.root --datamix PreMix --era Run2_2016 --runUnscheduled --no_exec --mc -n $EVENTS || exit $? ;\n\n# Run generated config\nREPORT_NAME=HIG-RunIISummer20UL16DIGIPremix-06090_report.xml\n# Run the cmsRun\ncmsRun -e -j $REPORT_NAME HIG-RunIISummer20UL16DIGIPremix-06090_1_cfg.py || exit $? ;\n\n# Parse values from HIG-RunIISummer20UL16DIGIPremix-06090_report.xml report\nprocessedEvents=$(grep -Po \"(?<=<Metric Name=\\\"NumberEvents\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nproducedEvents=$(grep -Po \"(?<=<TotalEvents>)(\\d*)(?=</TotalEvents>)\" $REPORT_NAME | tail -n 1)\nthreads=$(grep -Po \"(?<=<Metric Name=\\\"NumberOfThreads\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueRss=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueRss\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueVsize=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueVsize\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSize=$(grep -Po \"(?<=<Metric Name=\\\"Timing-tstoragefile-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSizeAlt=$(grep -Po \"(?<=<Metric Name=\\\"Timing-file-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobTime=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobCPU=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobCPU\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\neventThroughput=$(grep -Po \"(?<=<Metric Name=\\\"EventThroughput\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\navgEventTime=$(grep -Po \"(?<=<Metric Name=\\\"AvgEventTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nif [ -z \"$threads\" ]; then\n  echo \"Could not find NumberOfThreads in report, defaulting to 1\"\n  threads=1\nfi\nif [ -z \"$eventThroughput\" ]; then\n  eventThroughput=$(bc -l <<< \"scale=4; 1 / ($avgEventTime / $threads)\")\nfi\nif [ -z \"$totalSize\" ]; then\n  totalSize=$totalSizeAlt\nfi\nif [ -z \"$processedEvents\" ]; then\n  processedEvents=$EVENTS\nfi\necho \"Validation report of HIG-RunIISummer20UL16DIGIPremix-06090 sequence 1/1\"\necho \"Processed events: $processedEvents\"\necho \"Produced events: $producedEvents\"\necho \"Threads: $threads\"\necho \"Peak value RSS: $peakValueRss MB\"\necho \"Peak value Vsize: $peakValueVsize MB\"\necho \"Total size: $totalSize MB\"\necho \"Total job time: $totalJobTime s\"\necho \"Total CPU time: $totalJobCPU s\"\necho \"Event throughput: $eventThroughput\"\necho \"CPU efficiency: \"$(bc -l <<< \"scale=2; ($totalJobCPU * 100) / ($threads * $totalJobTime)\")\" %\"\necho \"Size per event: \"$(bc -l <<< \"scale=4; ($totalSize * 1024 / $producedEvents)\")\" kB\"\necho \"Time per event: \"$(bc -l <<< \"scale=4; (1 / $eventThroughput)\")\" s\"\necho \"Filter efficiency percent: \"$(bc -l <<< \"scale=8; ($producedEvents * 100) / $processedEvents\")\" %\"\necho \"Filter efficiency fraction: \"$(bc -l <<< \"scale=10; ($producedEvents) / $processedEvents\")\n\n# End of HIG-RunIISummer20UL16DIGIPremix-06090_test.sh file\nEndOfTestFile\n\n# Make file executable\nchmod +x HIG-RunIISummer20UL16DIGIPremix-06090_test.sh\n\nif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:amd64\" ]; then\n  CONTAINER_NAME=\"el7:amd64\"\nelif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:x86_64\" ]; then\n  CONTAINER_NAME=\"el7:x86_64\"\nelse\n  echo \"Could not find amd64 or x86_64 for el7\"\n  exit 1\nfi\n# Run in singularity container\n# Mount afs, eos, cvmfs\n# Mount /etc/grid-security for xrootd\nexport SINGULARITY_CACHEDIR=\"/tmp/$(whoami)/singularity\"\nsingularity run -B /afs -B /eos -B /cvmfs -B /etc/grid-security -B /etc/pki/ca-trust --home $PWD:$PWD /cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/$CONTAINER_NAME $(echo $(pwd)/HIG-RunIISummer20UL16DIGIPremix-06090_test.sh)\n",
+            "title": "Production script"
+          },
+          {
+            "cms_confdb_id": "e1b6fb8df55116d1f13080d8149ddf48",
+            "process": "DIGI2RAW",
+            "title": "Configuration file"
+          }
+        ],
+        "global_tag": "106X_mcRun2_asymptotic_v13",
+        "release": "CMSSW_10_6_17_patch1",
+        "type": "DIGI2RAW"
+      },
+      {
+        "configuration_files": [
+          {
+            "script": "#!/bin/bash\n\n\n# Dump actual test code to a HIG-RunIISummer20UL16HLT-06095_test.sh file that can be run in Singularity\ncat <<'EndOfTestFile' > HIG-RunIISummer20UL16HLT-06095_test.sh\n#!/bin/bash\n\nexport SCRAM_ARCH=slc7_amd64_gcc530\n\nsource /cvmfs/cms.cern.ch/cmsset_default.sh\nif [ -r CMSSW_8_0_36_UL_patch1/src ] ; then\n  echo release CMSSW_8_0_36_UL_patch1 already exists\nelse\n  scram p CMSSW CMSSW_8_0_36_UL_patch1\nfi\ncd CMSSW_8_0_36_UL_patch1/src\neval `scram runtime -sh`\n\nmv ../../Configuration .\nscram b\ncd ../..\n\n# Maximum validation duration: 28800s\n# Margin for validation duration: 30%\n# Validation duration with margin: 28800 * (1 - 0.30) = 20160s\n# Time per event for each sequence: 4.3639s\n# Threads for each sequence: 4\n# Time per event for single thread for each sequence: 4 * 4.3639s = 17.4556s\n# Which adds up to 17.4556s per event\n# Single core events that fit in validation duration: 20160s / 17.4556s = 1154\n# Produced events limit in McM is 10000\n# According to 1.0000 efficiency, validation should run 10000 / 1.0000 = 10000 events to reach the limit of 10000\n# Take the minimum of 1154 and 10000, but more than 0 -> 1154\n# It is estimated that this validation will produce: 1154 * 1.0000 = 1154 events\nEVENTS=1154\n\n\n# cmsDriver command\ncmsDriver.py  --python_filename HIG-RunIISummer20UL16HLT-06095_1_cfg.py --eventcontent RAWSIM --outputCommand \"keep *_mix_*_*,keep *_genPUProtons_*_*\" --customise Configuration/DataProcessing/Utils.addMonitoring --datatier GEN-SIM-RAW --inputCommands \"keep *\",\"drop *_*_BMTF_*\",\"drop *PixelFEDChannel*_*_*_*\" --fileout file:HIG-RunIISummer20UL16HLT-06095.root --conditions 80X_mcRun2_asymptotic_2016_TrancheIV_v6 --customise_commands 'process.source.bypassVersionCheck = cms.untracked.bool(True)' --step HLT:25ns15e33_v4 --geometry DB:Extended --filein file:HIG-RunIISummer20UL16DIGIPremix-06090.root --era Run2_2016 --no_exec --mc -n $EVENTS || exit $? ;\n\n# Run generated config\nREPORT_NAME=HIG-RunIISummer20UL16HLT-06095_report.xml\n# Run the cmsRun\ncmsRun -e -j $REPORT_NAME HIG-RunIISummer20UL16HLT-06095_1_cfg.py || exit $? ;\n\n# Parse values from HIG-RunIISummer20UL16HLT-06095_report.xml report\nprocessedEvents=$(grep -Po \"(?<=<Metric Name=\\\"NumberEvents\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nproducedEvents=$(grep -Po \"(?<=<TotalEvents>)(\\d*)(?=</TotalEvents>)\" $REPORT_NAME | tail -n 1)\nthreads=$(grep -Po \"(?<=<Metric Name=\\\"NumberOfThreads\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueRss=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueRss\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueVsize=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueVsize\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSize=$(grep -Po \"(?<=<Metric Name=\\\"Timing-tstoragefile-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSizeAlt=$(grep -Po \"(?<=<Metric Name=\\\"Timing-file-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobTime=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobCPU=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobCPU\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\neventThroughput=$(grep -Po \"(?<=<Metric Name=\\\"EventThroughput\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\navgEventTime=$(grep -Po \"(?<=<Metric Name=\\\"AvgEventTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nif [ -z \"$threads\" ]; then\n  echo \"Could not find NumberOfThreads in report, defaulting to 1\"\n  threads=1\nfi\nif [ -z \"$eventThroughput\" ]; then\n  eventThroughput=$(bc -l <<< \"scale=4; 1 / ($avgEventTime / $threads)\")\nfi\nif [ -z \"$totalSize\" ]; then\n  totalSize=$totalSizeAlt\nfi\nif [ -z \"$processedEvents\" ]; then\n  processedEvents=$EVENTS\nfi\necho \"Validation report of HIG-RunIISummer20UL16HLT-06095 sequence 1/1\"\necho \"Processed events: $processedEvents\"\necho \"Produced events: $producedEvents\"\necho \"Threads: $threads\"\necho \"Peak value RSS: $peakValueRss MB\"\necho \"Peak value Vsize: $peakValueVsize MB\"\necho \"Total size: $totalSize MB\"\necho \"Total job time: $totalJobTime s\"\necho \"Total CPU time: $totalJobCPU s\"\necho \"Event throughput: $eventThroughput\"\necho \"CPU efficiency: \"$(bc -l <<< \"scale=2; ($totalJobCPU * 100) / ($threads * $totalJobTime)\")\" %\"\necho \"Size per event: \"$(bc -l <<< \"scale=4; ($totalSize * 1024 / $producedEvents)\")\" kB\"\necho \"Time per event: \"$(bc -l <<< \"scale=4; (1 / $eventThroughput)\")\" s\"\necho \"Filter efficiency percent: \"$(bc -l <<< \"scale=8; ($producedEvents * 100) / $processedEvents\")\" %\"\necho \"Filter efficiency fraction: \"$(bc -l <<< \"scale=10; ($producedEvents) / $processedEvents\")\n\n# End of HIG-RunIISummer20UL16HLT-06095_test.sh file\nEndOfTestFile\n\n# Make file executable\nchmod +x HIG-RunIISummer20UL16HLT-06095_test.sh\n\nif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:amd64\" ]; then\n  CONTAINER_NAME=\"el7:amd64\"\nelif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:x86_64\" ]; then\n  CONTAINER_NAME=\"el7:x86_64\"\nelse\n  echo \"Could not find amd64 or x86_64 for el7\"\n  exit 1\nfi\n# Run in singularity container\n# Mount afs, eos, cvmfs\n# Mount /etc/grid-security for xrootd\nexport SINGULARITY_CACHEDIR=\"/tmp/$(whoami)/singularity\"\nsingularity run -B /afs -B /eos -B /cvmfs -B /etc/grid-security -B /etc/pki/ca-trust --home $PWD:$PWD /cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/$CONTAINER_NAME $(echo $(pwd)/HIG-RunIISummer20UL16HLT-06095_test.sh)\n",
+            "title": "Production script"
+          },
+          {
+            "cms_confdb_id": "e1b6fb8df55116d1f13080d8149e80ea",
+            "process": "HLT",
+            "title": "Configuration file"
+          }
+        ],
+        "global_tag": "80X_mcRun2_asymptotic_2016_TrancheIV_v6",
+        "release": "CMSSW_8_0_36_UL_patch1",
+        "type": "HLT"
+      },
+      {
+        "configuration_files": [
+          {
+            "script": "#!/bin/bash\n\n\n# Dump actual test code to a HIG-RunIISummer20UL16RECO-06095_test.sh file that can be run in Singularity\ncat <<'EndOfTestFile' > HIG-RunIISummer20UL16RECO-06095_test.sh\n#!/bin/bash\n\nexport SCRAM_ARCH=slc7_amd64_gcc700\n\nsource /cvmfs/cms.cern.ch/cmsset_default.sh\nif [ -r CMSSW_10_6_17_patch1/src ] ; then\n  echo release CMSSW_10_6_17_patch1 already exists\nelse\n  scram p CMSSW CMSSW_10_6_17_patch1\nfi\ncd CMSSW_10_6_17_patch1/src\neval `scram runtime -sh`\n\nmv ../../Configuration .\nscram b\ncd ../..\n\n# Maximum validation duration: 28800s\n# Margin for validation duration: 30%\n# Validation duration with margin: 28800 * (1 - 0.30) = 20160s\n# Time per event for each sequence: 2.7827s\n# Threads for each sequence: 4\n# Time per event for single thread for each sequence: 4 * 2.7827s = 11.1308s\n# Which adds up to 11.1308s per event\n# Single core events that fit in validation duration: 20160s / 11.1308s = 1811\n# Produced events limit in McM is 10000\n# According to 1.0000 efficiency, validation should run 10000 / 1.0000 = 10000 events to reach the limit of 10000\n# Take the minimum of 1811 and 10000, but more than 0 -> 1811\n# It is estimated that this validation will produce: 1811 * 1.0000 = 1811 events\nEVENTS=1811\n\n\n# cmsDriver command\ncmsDriver.py  --python_filename HIG-RunIISummer20UL16RECO-06095_1_cfg.py --eventcontent AODSIM --customise Configuration/DataProcessing/Utils.addMonitoring --datatier AODSIM --fileout file:HIG-RunIISummer20UL16RECO-06095.root --conditions 106X_mcRun2_asymptotic_v13 --step RAW2DIGI,L1Reco,RECO,RECOSIM --geometry DB:Extended --filein file:HIG-RunIISummer20UL16HLT-06095.root --era Run2_2016 --runUnscheduled --no_exec --mc -n $EVENTS || exit $? ;\n\n# Run generated config\nREPORT_NAME=HIG-RunIISummer20UL16RECO-06095_report.xml\n# Run the cmsRun\ncmsRun -e -j $REPORT_NAME HIG-RunIISummer20UL16RECO-06095_1_cfg.py || exit $? ;\n\n# Parse values from HIG-RunIISummer20UL16RECO-06095_report.xml report\nprocessedEvents=$(grep -Po \"(?<=<Metric Name=\\\"NumberEvents\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nproducedEvents=$(grep -Po \"(?<=<TotalEvents>)(\\d*)(?=</TotalEvents>)\" $REPORT_NAME | tail -n 1)\nthreads=$(grep -Po \"(?<=<Metric Name=\\\"NumberOfThreads\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueRss=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueRss\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueVsize=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueVsize\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSize=$(grep -Po \"(?<=<Metric Name=\\\"Timing-tstoragefile-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSizeAlt=$(grep -Po \"(?<=<Metric Name=\\\"Timing-file-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobTime=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobCPU=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobCPU\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\neventThroughput=$(grep -Po \"(?<=<Metric Name=\\\"EventThroughput\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\navgEventTime=$(grep -Po \"(?<=<Metric Name=\\\"AvgEventTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nif [ -z \"$threads\" ]; then\n  echo \"Could not find NumberOfThreads in report, defaulting to 1\"\n  threads=1\nfi\nif [ -z \"$eventThroughput\" ]; then\n  eventThroughput=$(bc -l <<< \"scale=4; 1 / ($avgEventTime / $threads)\")\nfi\nif [ -z \"$totalSize\" ]; then\n  totalSize=$totalSizeAlt\nfi\nif [ -z \"$processedEvents\" ]; then\n  processedEvents=$EVENTS\nfi\necho \"Validation report of HIG-RunIISummer20UL16RECO-06095 sequence 1/1\"\necho \"Processed events: $processedEvents\"\necho \"Produced events: $producedEvents\"\necho \"Threads: $threads\"\necho \"Peak value RSS: $peakValueRss MB\"\necho \"Peak value Vsize: $peakValueVsize MB\"\necho \"Total size: $totalSize MB\"\necho \"Total job time: $totalJobTime s\"\necho \"Total CPU time: $totalJobCPU s\"\necho \"Event throughput: $eventThroughput\"\necho \"CPU efficiency: \"$(bc -l <<< \"scale=2; ($totalJobCPU * 100) / ($threads * $totalJobTime)\")\" %\"\necho \"Size per event: \"$(bc -l <<< \"scale=4; ($totalSize * 1024 / $producedEvents)\")\" kB\"\necho \"Time per event: \"$(bc -l <<< \"scale=4; (1 / $eventThroughput)\")\" s\"\necho \"Filter efficiency percent: \"$(bc -l <<< \"scale=8; ($producedEvents * 100) / $processedEvents\")\" %\"\necho \"Filter efficiency fraction: \"$(bc -l <<< \"scale=10; ($producedEvents) / $processedEvents\")\n\n# End of HIG-RunIISummer20UL16RECO-06095_test.sh file\nEndOfTestFile\n\n# Make file executable\nchmod +x HIG-RunIISummer20UL16RECO-06095_test.sh\n\nif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:amd64\" ]; then\n  CONTAINER_NAME=\"el7:amd64\"\nelif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:x86_64\" ]; then\n  CONTAINER_NAME=\"el7:x86_64\"\nelse\n  echo \"Could not find amd64 or x86_64 for el7\"\n  exit 1\nfi\n# Run in singularity container\n# Mount afs, eos, cvmfs\n# Mount /etc/grid-security for xrootd\nexport SINGULARITY_CACHEDIR=\"/tmp/$(whoami)/singularity\"\nsingularity run -B /afs -B /eos -B /cvmfs -B /etc/grid-security -B /etc/pki/ca-trust --home $PWD:$PWD /cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/$CONTAINER_NAME $(echo $(pwd)/HIG-RunIISummer20UL16RECO-06095_test.sh)\n",
+            "title": "Production script"
+          },
+          {
+            "cms_confdb_id": "e1b6fb8df55116d1f13080d8149f32c0",
+            "process": "RECO",
+            "title": "Configuration file"
+          }
+        ],
+        "global_tag": "106X_mcRun2_asymptotic_v13",
+        "output_dataset": "/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/RunIISummer20UL16RECO-106X_mcRun2_asymptotic_v13-v2/AODSIM",
+        "release": "CMSSW_10_6_17_patch1",
+        "type": "RECO"
+      },
+      {
+        "configuration_files": [
+          {
+            "script": "#!/bin/bash\n\n\n# Dump actual test code to a HIG-RunIISummer20UL16MiniAODv2-06086_test.sh file that can be run in Singularity\ncat <<'EndOfTestFile' > HIG-RunIISummer20UL16MiniAODv2-06086_test.sh\n#!/bin/bash\n\nexport SCRAM_ARCH=slc7_amd64_gcc700\n\nsource /cvmfs/cms.cern.ch/cmsset_default.sh\nif [ -r CMSSW_10_6_25/src ] ; then\n  echo release CMSSW_10_6_25 already exists\nelse\n  scram p CMSSW CMSSW_10_6_25\nfi\ncd CMSSW_10_6_25/src\neval `scram runtime -sh`\n\nmv ../../Configuration .\nscram b\ncd ../..\n\n# Maximum validation duration: 28800s\n# Margin for validation duration: 30%\n# Validation duration with margin: 28800 * (1 - 0.30) = 20160s\n# Time per event for each sequence: 0.6212s\n# Threads for each sequence: 4\n# Time per event for single thread for each sequence: 4 * 0.6212s = 2.4848s\n# Which adds up to 2.4848s per event\n# Single core events that fit in validation duration: 20160s / 2.4848s = 8113\n# Produced events limit in McM is 10000\n# According to 1.0000 efficiency, validation should run 10000 / 1.0000 = 10000 events to reach the limit of 10000\n# Take the minimum of 8113 and 10000, but more than 0 -> 8113\n# It is estimated that this validation will produce: 8113 * 1.0000 = 8113 events\nEVENTS=8113\n\n\n# cmsDriver command\ncmsDriver.py  --python_filename HIG-RunIISummer20UL16MiniAODv2-06086_1_cfg.py --eventcontent MINIAODSIM --customise Configuration/DataProcessing/Utils.addMonitoring --datatier MINIAODSIM --fileout file:HIG-RunIISummer20UL16MiniAODv2-06086.root --conditions 106X_mcRun2_asymptotic_v17 --step PAT --procModifiers run2_miniAOD_UL --geometry DB:Extended --filein \"dbs:/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/RunIISummer20UL16RECO-106X_mcRun2_asymptotic_v13-v1/AODSIM\" --era Run2_2016 --runUnscheduled --no_exec --mc -n $EVENTS || exit $? ;\n\n# Run generated config\nREPORT_NAME=HIG-RunIISummer20UL16MiniAODv2-06086_report.xml\n# Run the cmsRun\ncmsRun -e -j $REPORT_NAME HIG-RunIISummer20UL16MiniAODv2-06086_1_cfg.py || exit $? ;\n\n# Parse values from HIG-RunIISummer20UL16MiniAODv2-06086_report.xml report\nprocessedEvents=$(grep -Po \"(?<=<Metric Name=\\\"NumberEvents\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nproducedEvents=$(grep -Po \"(?<=<TotalEvents>)(\\d*)(?=</TotalEvents>)\" $REPORT_NAME | tail -n 1)\nthreads=$(grep -Po \"(?<=<Metric Name=\\\"NumberOfThreads\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueRss=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueRss\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueVsize=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueVsize\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSize=$(grep -Po \"(?<=<Metric Name=\\\"Timing-tstoragefile-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSizeAlt=$(grep -Po \"(?<=<Metric Name=\\\"Timing-file-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobTime=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobCPU=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobCPU\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\neventThroughput=$(grep -Po \"(?<=<Metric Name=\\\"EventThroughput\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\navgEventTime=$(grep -Po \"(?<=<Metric Name=\\\"AvgEventTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nif [ -z \"$threads\" ]; then\n  echo \"Could not find NumberOfThreads in report, defaulting to 1\"\n  threads=1\nfi\nif [ -z \"$eventThroughput\" ]; then\n  eventThroughput=$(bc -l <<< \"scale=4; 1 / ($avgEventTime / $threads)\")\nfi\nif [ -z \"$totalSize\" ]; then\n  totalSize=$totalSizeAlt\nfi\nif [ -z \"$processedEvents\" ]; then\n  processedEvents=$EVENTS\nfi\necho \"Validation report of HIG-RunIISummer20UL16MiniAODv2-06086 sequence 1/1\"\necho \"Processed events: $processedEvents\"\necho \"Produced events: $producedEvents\"\necho \"Threads: $threads\"\necho \"Peak value RSS: $peakValueRss MB\"\necho \"Peak value Vsize: $peakValueVsize MB\"\necho \"Total size: $totalSize MB\"\necho \"Total job time: $totalJobTime s\"\necho \"Total CPU time: $totalJobCPU s\"\necho \"Event throughput: $eventThroughput\"\necho \"CPU efficiency: \"$(bc -l <<< \"scale=2; ($totalJobCPU * 100) / ($threads * $totalJobTime)\")\" %\"\necho \"Size per event: \"$(bc -l <<< \"scale=4; ($totalSize * 1024 / $producedEvents)\")\" kB\"\necho \"Time per event: \"$(bc -l <<< \"scale=4; (1 / $eventThroughput)\")\" s\"\necho \"Filter efficiency percent: \"$(bc -l <<< \"scale=8; ($producedEvents * 100) / $processedEvents\")\" %\"\necho \"Filter efficiency fraction: \"$(bc -l <<< \"scale=10; ($producedEvents) / $processedEvents\")\n\n# End of HIG-RunIISummer20UL16MiniAODv2-06086_test.sh file\nEndOfTestFile\n\n# Make file executable\nchmod +x HIG-RunIISummer20UL16MiniAODv2-06086_test.sh\n\nif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:amd64\" ]; then\n  CONTAINER_NAME=\"el7:amd64\"\nelif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:x86_64\" ]; then\n  CONTAINER_NAME=\"el7:x86_64\"\nelse\n  echo \"Could not find amd64 or x86_64 for el7\"\n  exit 1\nfi\n# Run in singularity container\n# Mount afs, eos, cvmfs\n# Mount /etc/grid-security for xrootd\nexport SINGULARITY_CACHEDIR=\"/tmp/$(whoami)/singularity\"\nsingularity run -B /afs -B /eos -B /cvmfs -B /etc/grid-security -B /etc/pki/ca-trust --home $PWD:$PWD /cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/$CONTAINER_NAME $(echo $(pwd)/HIG-RunIISummer20UL16MiniAODv2-06086_test.sh)\n",
+            "title": "Production script"
+          },
+          {
+            "cms_confdb_id": "e1b6fb8df55116d1f13080d814a1bf1d",
+            "process": "PAT",
+            "title": "Configuration file"
+          }
+        ],
+        "global_tag": "106X_mcRun2_asymptotic_v17",
+        "output_dataset": "/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v2/MINIAODSIM",
+        "release": "CMSSW_10_6_25",
+        "type": "PAT"
+      },
+      {
+        "configuration_files": [
+          {
+            "script": "#!/bin/bash\n\n\n# Dump actual test code to a HIG-RunIISummer20UL16NanoAODv9-07276_test.sh file that can be run in Singularity\ncat <<'EndOfTestFile' > HIG-RunIISummer20UL16NanoAODv9-07276_test.sh\n#!/bin/bash\n\nexport SCRAM_ARCH=slc7_amd64_gcc700\n\nsource /cvmfs/cms.cern.ch/cmsset_default.sh\nif [ -r CMSSW_10_6_26/src ] ; then\n  echo release CMSSW_10_6_26 already exists\nelse\n  scram p CMSSW CMSSW_10_6_26\nfi\ncd CMSSW_10_6_26/src\neval `scram runtime -sh`\n\nmv ../../Configuration .\nscram b\ncd ../..\n\n# Maximum validation duration: 28800s\n# Margin for validation duration: 30%\n# Validation duration with margin: 28800 * (1 - 0.30) = 20160s\n# Time per event for each sequence: 0.3402s\n# Threads for each sequence: 2\n# Time per event for single thread for each sequence: 2 * 0.3402s = 0.6804s\n# Which adds up to 0.6804s per event\n# Single core events that fit in validation duration: 20160s / 0.6804s = 29629\n# Produced events limit in McM is 10000\n# According to 1.0000 efficiency, validation should run 10000 / 1.0000 = 10000 events to reach the limit of 10000\n# Take the minimum of 29629 and 10000, but more than 0 -> 10000\n# It is estimated that this validation will produce: 10000 * 1.0000 = 10000 events\nEVENTS=10000\n\n\n# cmsDriver command\ncmsDriver.py  --python_filename HIG-RunIISummer20UL16NanoAODv9-07276_1_cfg.py --eventcontent NANOEDMAODSIM --customise Configuration/DataProcessing/Utils.addMonitoring --datatier NANOAODSIM --fileout file:HIG-RunIISummer20UL16NanoAODv9-07276.root --conditions 106X_mcRun2_asymptotic_v17 --step NANO --filein \"dbs:/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v2/MINIAODSIM\" --era Run2_2016,run2_nanoAOD_106Xv2 --no_exec --mc -n $EVENTS || exit $? ;\n\n# Run generated config\nREPORT_NAME=HIG-RunIISummer20UL16NanoAODv9-07276_report.xml\n# Run the cmsRun\ncmsRun -e -j $REPORT_NAME HIG-RunIISummer20UL16NanoAODv9-07276_1_cfg.py || exit $? ;\n\n# Parse values from HIG-RunIISummer20UL16NanoAODv9-07276_report.xml report\nprocessedEvents=$(grep -Po \"(?<=<Metric Name=\\\"NumberEvents\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nproducedEvents=$(grep -Po \"(?<=<TotalEvents>)(\\d*)(?=</TotalEvents>)\" $REPORT_NAME | tail -n 1)\nthreads=$(grep -Po \"(?<=<Metric Name=\\\"NumberOfThreads\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueRss=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueRss\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\npeakValueVsize=$(grep -Po \"(?<=<Metric Name=\\\"PeakValueVsize\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSize=$(grep -Po \"(?<=<Metric Name=\\\"Timing-tstoragefile-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalSizeAlt=$(grep -Po \"(?<=<Metric Name=\\\"Timing-file-write-totalMegabytes\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobTime=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\ntotalJobCPU=$(grep -Po \"(?<=<Metric Name=\\\"TotalJobCPU\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\neventThroughput=$(grep -Po \"(?<=<Metric Name=\\\"EventThroughput\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\navgEventTime=$(grep -Po \"(?<=<Metric Name=\\\"AvgEventTime\\\" Value=\\\")(.*)(?=\\\"/>)\" $REPORT_NAME | tail -n 1)\nif [ -z \"$threads\" ]; then\n  echo \"Could not find NumberOfThreads in report, defaulting to 1\"\n  threads=1\nfi\nif [ -z \"$eventThroughput\" ]; then\n  eventThroughput=$(bc -l <<< \"scale=4; 1 / ($avgEventTime / $threads)\")\nfi\nif [ -z \"$totalSize\" ]; then\n  totalSize=$totalSizeAlt\nfi\nif [ -z \"$processedEvents\" ]; then\n  processedEvents=$EVENTS\nfi\necho \"Validation report of HIG-RunIISummer20UL16NanoAODv9-07276 sequence 1/1\"\necho \"Processed events: $processedEvents\"\necho \"Produced events: $producedEvents\"\necho \"Threads: $threads\"\necho \"Peak value RSS: $peakValueRss MB\"\necho \"Peak value Vsize: $peakValueVsize MB\"\necho \"Total size: $totalSize MB\"\necho \"Total job time: $totalJobTime s\"\necho \"Total CPU time: $totalJobCPU s\"\necho \"Event throughput: $eventThroughput\"\necho \"CPU efficiency: \"$(bc -l <<< \"scale=2; ($totalJobCPU * 100) / ($threads * $totalJobTime)\")\" %\"\necho \"Size per event: \"$(bc -l <<< \"scale=4; ($totalSize * 1024 / $producedEvents)\")\" kB\"\necho \"Time per event: \"$(bc -l <<< \"scale=4; (1 / $eventThroughput)\")\" s\"\necho \"Filter efficiency percent: \"$(bc -l <<< \"scale=8; ($producedEvents * 100) / $processedEvents\")\" %\"\necho \"Filter efficiency fraction: \"$(bc -l <<< \"scale=10; ($producedEvents) / $processedEvents\")\n\n# End of HIG-RunIISummer20UL16NanoAODv9-07276_test.sh file\nEndOfTestFile\n\n# Make file executable\nchmod +x HIG-RunIISummer20UL16NanoAODv9-07276_test.sh\n\nif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:amd64\" ]; then\n  CONTAINER_NAME=\"el7:amd64\"\nelif [ -e \"/cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/el7:x86_64\" ]; then\n  CONTAINER_NAME=\"el7:x86_64\"\nelse\n  echo \"Could not find amd64 or x86_64 for el7\"\n  exit 1\nfi\n# Run in singularity container\n# Mount afs, eos, cvmfs\n# Mount /etc/grid-security for xrootd\nexport SINGULARITY_CACHEDIR=\"/tmp/$(whoami)/singularity\"\nsingularity run -B /afs -B /eos -B /cvmfs -B /etc/grid-security -B /etc/pki/ca-trust --home $PWD:$PWD /cvmfs/unpacked.cern.ch/registry.hub.docker.com/cmssw/$CONTAINER_NAME $(echo $(pwd)/HIG-RunIISummer20UL16NanoAODv9-07276_test.sh)\n",
+            "title": "Production script"
+          },
+          {
+            "cms_confdb_id": "028d5ff66860d2b98e55596d7d305c1a",
+            "process": "NANO",
+            "title": "Configuration file"
+          }
+        ],
+        "global_tag": "106X_mcRun2_asymptotic_v17",
+        "output_dataset": "/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv9-106X_mcRun2_asymptotic_v17-v1/NANOAODSIM",
+        "release": "CMSSW_10_6_26",
+        "type": "NANO"
+      }
+    ]
+  },
+  "pids": {
+    "oai": {
+      "id": "oai:cernopendata.cern:47627"
+    }
+  },
+  "pileup": {
+    "description": "<p>To make these simulated data comparable with the collision data, <a href=\"/docs/cms-guide-pileup-simulation\">pile-up events</a> are added to the simulated event in the DIGI2RAW step.</p>",
+    "links": [
+      {
+        "recid": "30595",
+        "title": "/Neutrino_E-10_gun/RunIISummer20ULPrePremix-UL16_106X_mcRun2_asymptotic_v13-v1/PREMIX"
+      }
+    ]
+  },
+  "publisher": "CERN Open Data Portal",
+  "recid": "47627",
+  "relations": [
+    {
+      "description": "The corresponding NANOAODSIM dataset:",
+      "recid": "47628",
+      "type": "isChildOf"
+    }
+  ],
+  "run_period": [
+    "Run2016G",
+    "Run2016H"
+  ],
+  "system_details": {
+    "container_images": [
+      {
+        "name": "docker.io/cmsopendata/cmssw_10_6_30-slc7_amd64_gcc700:latest",
+        "registry": "dockerhub"
+      },
+      {
+        "name": "gitlab-registry.cern.ch/cms-cloud/cmssw-docker-opendata/cmssw_10_6_30-slc7_amd64_gcc700:latest",
+        "registry": "gitlab"
+      }
+    ],
+    "global_tag": "106X_mcRun2_asymptotic_v17",
+    "release": "CMSSW_10_6_30"
+  },
+  "title": "/NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v2/MINIAODSIM",
+  "title_additional": "Simulated dataset NMSSM_XToYHTo2B2WTo2B2L2Nu_MX-280_MY-150_TuneCP5_13TeV-madgraph-pythia8 in MINIAODSIM format for 2016 collision data",
+  "type": {
+    "primary": "Dataset",
+    "secondary": [
+      "Simulated"
+    ]
+  },
+  "usage": {
+    "description": "You can access these data through the CMS Open Data container or the CMS Virtual Machine. See the instructions for setting up one of the two alternative environments and getting started in",
+    "links": [
+      {
+        "description": "Running CMS analysis code using Docker",
+        "url": "/docs/cms-guide-docker#images"
+      },
+      {
+        "description": "How to install the CMS Virtual Machine",
+        "url": "/docs/cms-virtual-machine-cc7"
+      },
+      {
+        "description": "Getting started with CMS open data",
+        "url": "/docs/cms-getting-started-miniaod"
+      }
+    ]
+  },
+  "validation": {
+    "description": "The generation and simulation of Monte Carlo data has been validated through general CMS validation procedures."
+  }
+}
