@@ -394,7 +394,10 @@ mod tests {
             parse_checksum("adler32:1"),
             Some(Checksum::Adler32(h)) if h == "00000001"
         ));
-        assert!(matches!(parse_checksum("md5:abc123"), Some(Checksum::Md5(_))));
+        assert!(matches!(
+            parse_checksum("md5:abc123"),
+            Some(Checksum::Md5(_))
+        ));
         assert!(parse_checksum("crc32:abcd").is_none());
         assert!(parse_checksum("adler32:xyz").is_none());
         assert!(parse_checksum("adler32").is_none());

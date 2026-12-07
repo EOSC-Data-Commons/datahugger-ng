@@ -729,7 +729,10 @@ mod adler32_tests {
         // larger than NMAX so the modulo reduction between blocks is exercised
         let data: Vec<u8> = (0..20_000u32).map(|i| (i % 251) as u8).collect();
         let whole = adler_hex(&[&data]);
-        assert_eq!(whole, adler_hex(&[&data[..7], &data[7..9000], &data[9000..]]));
+        assert_eq!(
+            whole,
+            adler_hex(&[&data[..7], &data[7..9000], &data[9000..]])
+        );
         assert_eq!(whole, "44140d23");
     }
 
