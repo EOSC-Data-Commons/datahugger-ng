@@ -1,6 +1,7 @@
 pub mod error;
 
 mod repo;
+pub use crate::repo::Adler32;
 pub use crate::repo::Checksum;
 pub use crate::repo::CrawlPath;
 pub use crate::repo::Dataset;

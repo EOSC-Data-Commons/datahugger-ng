@@ -751,6 +751,7 @@ impl<'py> IntoPyObject<'py> for PyEntry {
                                     ("sha256".to_string(), v.clone())
                                 }
                                 datahugger::Checksum::Sha1(v) => ("sha1".to_string(), v.clone()),
+                                datahugger::Checksum::Adler32(v) => ("adler32".to_string(), v.clone()),
                             })
                             .collect::<Vec<_>>(),
                         mimetype: meta.mimetype().map(|mime| mime.to_string()),
@@ -781,6 +782,7 @@ impl<'py> IntoPyObject<'py> for PyEntry {
                                     ("sha256".to_string(), v.clone())
                                 }
                                 datahugger::Checksum::Sha1(v) => ("sha1".to_string(), v.clone()),
+                                datahugger::Checksum::Adler32(v) => ("adler32".to_string(), v.clone()),
                             })
                             .collect::<Vec<_>>(),
                         version: meta.version().map(|v| v.to_string()),
@@ -847,6 +849,7 @@ impl<'py> IntoPyObject<'py> for PyFileMeta {
                             datahugger::Checksum::Md5(v) => ("md5".to_string(), v.clone()),
                             datahugger::Checksum::Sha256(v) => ("sha256".to_string(), v.clone()),
                             datahugger::Checksum::Sha1(v) => ("sha1".to_string(), v.clone()),
+                            datahugger::Checksum::Adler32(v) => ("adler32".to_string(), v.clone()),
                         })
                         .collect::<Vec<_>>(),
                     mimetype: meta.mimetype().map(|mime| mime.to_string()),

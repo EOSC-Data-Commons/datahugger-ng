@@ -21,7 +21,7 @@ use std::{fs, path::Path};
 use tokio::{fs::OpenOptions, io::AsyncWriteExt};
 use tracing::{debug, instrument, warn};
 
-use crate::{Checksum, Hasher};
+use crate::{Adler32, Checksum, Hasher};
 
 impl Dataset {
     /// crawling and print the metadata of dirs and files
@@ -182,6 +182,9 @@ where
                     }
                     Checksum::Md5(value) => (Some(Hasher::Md5(md5::Md5::new())), Some(value)),
                     Checksum::Sha1(value) => (Some(Hasher::Sha1(sha1::Sha1::new())), Some(value)),
+                    Checksum::Adler32(value) => {
+                        (Some(Hasher::Adler32(Adler32::new())), Some(value))
+                    }
                 }
             } else {
                 warn!("unable to find expected checksum to verify");

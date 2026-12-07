@@ -12,7 +12,7 @@ use url::Url;
 use crate::helper::json_extract_opt;
 use crate::{
     repo::{Endpoint, FileMeta, RepoError},
-    DatasetBackend, DirMeta, Entry,
+    Checksum, DatasetBackend, DirMeta, Entry,
 };
 
 // CERN Open Data Portal, https://opendata.cern.ch/
@@ -35,6 +35,25 @@ fn uri_to_url(uri: &str) -> Option<(Url, bool)> {
     Some((url, http))
 }
 
+/// Parse CERN's `<algorithm>:<hex>` checksum, e.g. `adler32:a4254061`.
+///
+/// The value is normalised to lowercase hex (adler32 zero-padded to 8 digits) since it is
+/// compared as a string against `hex::encode` of the computed hash.
+fn parse_checksum(raw: &str) -> Option<Checksum> {
+    let (algo, value) = raw.split_once(':')?;
+    let value = value.trim().to_ascii_lowercase();
+    if value.is_empty() || !value.chars().all(|c| c.is_ascii_hexdigit()) {
+        return None;
+    }
+    match algo.trim().to_ascii_lowercase().as_str() {
+        "adler32" => Some(Checksum::Adler32(format!("{value:0>8}"))),
+        "md5" => Some(Checksum::Md5(value)),
+        "sha1" => Some(Checksum::Sha1(value)),
+        "sha256" => Some(Checksum::Sha256(value)),
+        _ => None,
+    }
+}
+
 /// Parse one file object. It is used for both `_files[*]` and `_file_indices[*].files[*]`.
 ///
 /// Every field is optional on the CERN side, so absent values never fail the crawl:
@@ -42,8 +61,8 @@ fn uri_to_url(uri: &str) -> Option<(Url, bool)> {
 /// - `size`, `version_id`, `file_id` are optional,
 /// - only a field with the *wrong type* is an error.
 ///
-/// `checksum` is `adler32:<hex>` at CERN, which `Checksum` can't represent, so no checksum is
-/// attached and no validation happens after download.
+/// `checksum` is `<algorithm>:<hex>` (`adler32:...` in practice). Unknown or malformed values are
+/// ignored, in which case the file is simply not validated after download.
 fn parse_file(
     filej: &JsonValue,
     dir: &DirMeta,
@@ -67,6 +86,10 @@ fn parse_file(
     let size = json_extract_opt::<u64>(filej, "size").or_raise(|| RepoError {
         message: format!("fail to extract 'size' as u64 from json at '{json_path}'"),
     })?;
+    let checksum: Vec<Checksum> = opt_str("checksum")?
+        .and_then(|c| parse_checksum(&c))
+        .into_iter()
+        .collect();
     let file_id = opt_str("file_id")?;
     let version = opt_str("version_id")?;
 
@@ -88,7 +111,7 @@ fn parse_file(
         endpoint,
         download_url,
         size,
-        vec![],
+        checksum,
         guess.first(),
         version,
         None,
@@ -302,7 +325,7 @@ mod tests {
             Some("9dfb3a71-e55d-4b02-b88e-0ed97e00b736")
         );
         assert!(f.is_downloadable());
-        assert!(f.checksum().is_empty());
+        assert!(matches!(f.checksum(), [Checksum::Adler32(h)] if h == "a4254061"));
         assert_eq!(
             f.download_url().as_str(),
             "https://opendata.cern.ch/eos/opendata/delphi/simulated-data/karlsruhe/hzha03pyth6156/v98e/188.6/hzha03pyth6156_hcqq_188.6_42.5_9776.xsdst"
@@ -359,6 +382,23 @@ mod tests {
         // neither source present: empty, not an error
         let empty = analyse_json(&serde_json::json!({}), &dir).unwrap();
         assert!(empty.is_empty());
+    }
+
+    #[test]
+    fn test_parse_checksum() {
+        assert!(matches!(
+            parse_checksum("adler32:A4254061"),
+            Some(Checksum::Adler32(h)) if h == "a4254061"
+        ));
+        assert!(matches!(
+            parse_checksum("adler32:1"),
+            Some(Checksum::Adler32(h)) if h == "00000001"
+        ));
+        assert!(matches!(parse_checksum("md5:abc123"), Some(Checksum::Md5(_))));
+        assert!(parse_checksum("crc32:abcd").is_none());
+        assert!(parse_checksum("adler32:xyz").is_none());
+        assert!(parse_checksum("adler32").is_none());
+        assert!(parse_checksum("adler32:").is_none());
     }
 
     #[tokio::test]
