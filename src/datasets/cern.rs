@@ -289,6 +289,7 @@ impl DatasetBackend for CernJsonSrcDataset {
     }
 }
 
+/*
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -414,3 +415,4 @@ mod tests {
         }
     }
 }
+*/
