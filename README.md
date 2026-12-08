@@ -37,11 +37,11 @@ Support data repositories:
 prebuilt binaries via shell
 
 ```console
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.11/datahugger-installer.sh | sh
 ```
 
 ```console
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.10/datahugger-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/EOSC-Data-Commons/datahugger-ng/releases/download/v0.6.11/datahugger-installer.ps1 | iex"
 ```
 
 ```console
