@@ -12,7 +12,7 @@ use url::Url;
 
 use crate::{
     datasets::{
-        Arxiv, DabarXmlSrcDataset, DaschJsonSrcDataset, DataDryad, Dataone, DataverseDataset,
+        Arxiv, Cern, DabarXmlSrcDataset, DaschJsonSrcDataset, DataDryad, Dataone, DataverseDataset,
         DataverseFile, GitHub, HalScience, HuggingFace, MaterialsCloud, Mdposit, OnedataDataset,
         SwissUbase, Zenodo, OSF,
     },
@@ -750,6 +750,22 @@ pub async fn resolve(link: &str) -> Result<Dataset, Exn<DispatchError>> {
             let dataset = Dataset::new(Zenodo::new(record_id));
             Ok(dataset)
         }
+        "opendata.cern.ch" => {
+            // example url: https://opendata.cern.ch/record/82204
+            // the last (non-empty) path segment is the record id
+            let record_id = link
+                .path_segments()
+                .ok_or_else(|| DispatchError {
+                    message: format!("cannot get path segments of url '{}'", link.as_str()),
+                })?
+                .rfind(|s| !s.is_empty())
+                .filter(|s| s.chars().all(|c| c.is_ascii_digit()))
+                .ok_or_else(|| DispatchError {
+                    message: format!("unable to parse cern record id from '{link}'"),
+                })?;
+            let dataset = Dataset::new(Cern::new(record_id));
+            Ok(dataset)
+        }
         "github.com" => {
             let (parsed, _url) = parse_github_link(link.as_ref()).map_err(|e| DispatchError {
                 message: e.to_string(),
@@ -956,6 +972,17 @@ mod tests {
         let qr = resolve(url).await.unwrap();
         let qr = qr.backend.as_any().downcast_ref::<Zenodo>().unwrap();
         assert_eq!(qr.id.as_str(), "17867222");
+
+        // cern
+        for url in [
+            "https://opendata.cern.ch/record/82204",
+            "https://opendata.cern.ch/record/82204/",
+        ] {
+            let qr = resolve(url).await.unwrap();
+            let qr = qr.backend.as_any().downcast_ref::<Cern>().unwrap();
+            assert_eq!(qr.id.as_str(), "82204");
+        }
+        assert!(resolve("https://opendata.cern.ch/record").await.is_err());
     }
 
     #[tokio::test]

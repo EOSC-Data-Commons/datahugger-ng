@@ -129,6 +129,50 @@ pub enum Hasher {
     Md5(md5::Md5),
     Sha256(sha2::Sha256),
     Sha1(sha1::Sha1),
+    Adler32(Adler32),
+}
+
+/// Minimal Adler-32 (RFC 1950), the checksum used by CERN Open Data.
+///
+/// `finalize` returns the checksum as 4 big-endian bytes, so `hex::encode` gives the usual
+/// 8 lowercase hex digits (e.g. `a4254061`), same as the other hashers.
+#[derive(Debug, Clone)]
+pub struct Adler32 {
+    a: u32,
+    b: u32,
+}
+
+impl Adler32 {
+    const MOD: u32 = 65521;
+    // Largest block for which `a` and `b` can't overflow a u32 before reducing modulo MOD.
+    const NMAX: usize = 5552;
+
+    #[must_use]
+    pub fn new() -> Self {
+        Adler32 { a: 1, b: 0 }
+    }
+
+    pub fn update(&mut self, data: &[u8]) {
+        for block in data.chunks(Self::NMAX) {
+            for &byte in block {
+                self.a += u32::from(byte);
+                self.b += self.a;
+            }
+            self.a %= Self::MOD;
+            self.b %= Self::MOD;
+        }
+    }
+
+    #[must_use]
+    pub fn finalize(self) -> [u8; 4] {
+        ((self.b << 16) | self.a).to_be_bytes()
+    }
+}
+
+impl Default for Adler32 {
+    fn default() -> Self {
+        Self::new()
+    }
 }
 
 impl Hasher {
@@ -137,6 +181,7 @@ impl Hasher {
             Hasher::Md5(h) => h.update(data),
             Hasher::Sha256(h) => h.update(data),
             Hasher::Sha1(h) => h.update(data),
+            Hasher::Adler32(h) => h.update(data),
         }
     }
 
@@ -146,6 +191,7 @@ impl Hasher {
             Hasher::Md5(h) => h.finalize().to_vec(),
             Hasher::Sha256(h) => h.finalize().to_vec(),
             Hasher::Sha1(h) => h.finalize().to_vec(),
+            Hasher::Adler32(h) => h.finalize().to_vec(),
         }
     }
 }
@@ -603,6 +649,7 @@ pub enum Checksum {
     Md5(String),
     Sha256(String),
     Sha1(String),
+    Adler32(String),
 }
 
 impl std::fmt::Display for Checksum {
@@ -611,6 +658,7 @@ impl std::fmt::Display for Checksum {
             Checksum::Md5(h) => write!(f, "(md5: {h})"),
             Checksum::Sha256(h) => write!(f, "(sha256: {h})"),
             Checksum::Sha1(h) => write!(f, "(sha1: {h})"),
+            Checksum::Adler32(h) => write!(f, "(adler32: {h})"),
         }
     }
 }
@@ -654,5 +702,44 @@ impl Dataset {
     #[must_use]
     pub fn root_dir(&self) -> DirMeta {
         self.backend.root_dir()
+    }
+}
+
+#[cfg(test)]
+mod adler32_tests {
+    use super::*;
+
+    fn adler_hex(chunks: &[&[u8]]) -> String {
+        let mut h = Adler32::new();
+        for c in chunks {
+            h.update(c);
+        }
+        hex::encode(h.finalize())
+    }
+
+    #[test]
+    fn test_adler32_known_vectors() {
+        // reference values from zlib.adler32
+        assert_eq!(adler_hex(&[b""]), "00000001");
+        assert_eq!(adler_hex(&[b"Wikipedia"]), "11e60398");
+    }
+
+    #[test]
+    fn test_adler32_chunking_does_not_matter() {
+        // larger than NMAX so the modulo reduction between blocks is exercised
+        let data: Vec<u8> = (0..20_000u32).map(|i| (i % 251) as u8).collect();
+        let whole = adler_hex(&[&data]);
+        assert_eq!(
+            whole,
+            adler_hex(&[&data[..7], &data[7..9000], &data[9000..]])
+        );
+        assert_eq!(whole, "44140d23");
+    }
+
+    #[test]
+    fn test_hasher_adler32() {
+        let mut h = Hasher::Adler32(Adler32::new());
+        h.update(b"Wikipedia");
+        assert_eq!(hex::encode(h.finalize()), "11e60398");
     }
 }

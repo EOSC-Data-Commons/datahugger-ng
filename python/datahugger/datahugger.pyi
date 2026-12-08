@@ -153,6 +153,24 @@ class DaschJsonSrcDataset(Dataset):
             RuntimeError
         """
 
+class CernJsonSrcDataset(Dataset):
+    """
+    A CERN Open Data JSON dataset backend that uses pre-fetched JSON content.
+    """
+
+    def __init__(self, id: str, content: str) -> None:
+        """
+        Create a new CernJsonSrcDataset.
+
+        Args:
+            id: The CERN Open Data record id, e.g., 82204.
+            content: The JSON of the record's `metadata` property as a string
+                (the full API response is accepted too).
+
+        Raises:
+            RuntimeError
+        """
+
 class Dataset(object):
     def download_with_validation(
         self,

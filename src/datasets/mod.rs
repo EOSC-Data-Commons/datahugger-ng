@@ -1,4 +1,5 @@
 mod arxiv;
+mod cern;
 mod dabar;
 mod dasch;
 mod dataone;
@@ -15,6 +16,7 @@ mod swissubase;
 mod zenodo;
 
 pub use arxiv::Arxiv;
+pub use cern::{Cern, CernJsonSrcDataset};
 pub use dabar::DabarXmlSrcDataset;
 pub use dasch::DaschJsonSrcDataset;
 pub use dataone::Dataone;

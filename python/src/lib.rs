@@ -17,7 +17,7 @@ pub fn main() {
     probe_ssl_certs();
 }
 
-use datahugger::datasets::{DabarXmlSrcDataset, DaschJsonSrcDataset, ZenodoJsonSrcDataset};
+use datahugger::datasets::{DabarXmlSrcDataset, DaschJsonSrcDataset, ZenodoJsonSrcDataset, CernJsonSrcDataset};
 use datahugger::datasets::{DataverseJsonSrcDataset, HalJsonSrcDataset, MdpositJsonSrcDataset};
 use datahugger::FileFilter;
 use datahugger::{
@@ -308,6 +308,39 @@ impl PyDaschJsonSrcDataset {
 
         let ds = Dataset {
             backend: Arc::new(DaschJsonSrcDataset::new(id, content)),
+        };
+        Ok(Self {
+            inner: PyDataset(ds),
+        })
+    }
+
+    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
+        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
+        let client = InnerClientBuilder::new()
+            .user_agent(user_agent)
+            .build()
+            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
+        let client = ClientBuilder::new(client).build();
+        let mp = NoProgress;
+
+        let stream = self.inner.0.clone().crawl_file(&client, mp);
+        let stream = PyFileMetaStream::new(stream);
+        Ok(stream)
+    }
+}
+
+#[pyclass]
+#[pyo3(name = "CernJsonSrcDataset")]
+struct PyCernJsonSrcDataset {
+    inner: PyDataset,
+}
+
+#[pymethods]
+impl PyCernJsonSrcDataset {
+    #[new]
+    fn new(id: String, content: String) -> PyResult<Self> {
+        let ds = Dataset {
+            backend: Arc::new(CernJsonSrcDataset::new(id, content)),
         };
         Ok(Self {
             inner: PyDataset(ds),
@@ -718,6 +751,7 @@ impl<'py> IntoPyObject<'py> for PyEntry {
                                     ("sha256".to_string(), v.clone())
                                 }
                                 datahugger::Checksum::Sha1(v) => ("sha1".to_string(), v.clone()),
+                                datahugger::Checksum::Adler32(v) => ("adler32".to_string(), v.clone()),
                             })
                             .collect::<Vec<_>>(),
                         mimetype: meta.mimetype().map(|mime| mime.to_string()),
@@ -748,6 +782,7 @@ impl<'py> IntoPyObject<'py> for PyEntry {
                                     ("sha256".to_string(), v.clone())
                                 }
                                 datahugger::Checksum::Sha1(v) => ("sha1".to_string(), v.clone()),
+                                datahugger::Checksum::Adler32(v) => ("adler32".to_string(), v.clone()),
                             })
                             .collect::<Vec<_>>(),
                         version: meta.version().map(|v| v.to_string()),
@@ -814,6 +849,7 @@ impl<'py> IntoPyObject<'py> for PyFileMeta {
                             datahugger::Checksum::Md5(v) => ("md5".to_string(), v.clone()),
                             datahugger::Checksum::Sha256(v) => ("sha256".to_string(), v.clone()),
                             datahugger::Checksum::Sha1(v) => ("sha1".to_string(), v.clone()),
+                            datahugger::Checksum::Adler32(v) => ("adler32".to_string(), v.clone()),
                         })
                         .collect::<Vec<_>>(),
                     mimetype: meta.mimetype().map(|mime| mime.to_string()),
@@ -937,6 +973,7 @@ fn datahuggerpy(py: Python, m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_class::<PyDabarXmlSrcDataset>()?;
     m.add_class::<PyMdpositJsonSrcDataset>()?;
     m.add_class::<PyDaschJsonSrcDataset>()?;
+    m.add_class::<PyCernJsonSrcDataset>()?;
 
     // Dir
     let dir = py.get_type::<PyDirEntry>();

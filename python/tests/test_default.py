@@ -1,4 +1,5 @@
 import asyncio
+import json
 import pathlib
 import pytest
 from pathlib import Path
@@ -12,6 +13,7 @@ from datahugger import (
     DabarXmlSrcDataset,
     MdpositJsonSrcDataset,
     DaschJsonSrcDataset,
+    CernJsonSrcDataset,
 )
 import requests
 
@@ -322,3 +324,21 @@ async def test_crawl_async():
 
     # run both concurrently
     _ = await asyncio.gather(crawl_task(), do_other_work())
+
+
+def test_cern_from_json():
+    try:
+        response = requests.get(
+            "https://opendata.cern.ch/api/records/82204",
+            timeout=60,
+        )
+        response.raise_for_status()
+        metadata = json.dumps(response.json()["metadata"])
+    except Exception as e:
+        print("fetching JSON failed")
+        raise e
+
+    ds = CernJsonSrcDataset("82204", metadata)
+
+    for i in ds.crawl_file():
+        print(i)
