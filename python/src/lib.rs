@@ -457,6 +457,48 @@ impl PyDataset {
         let stream = PyFileMetaStream::new(stream);
         Ok(stream)
     }
+
+    #[pyo3(signature = (limit=0, includes=None, excludes=None))]
+    fn dump_meta(
+        self_: PyRef<'_, Self>,
+        limit: usize,
+        includes: Option<Vec<String>>,
+        excludes: Option<Vec<String>>,
+    ) -> PyResult<String> {
+        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
+        let client = InnerClientBuilder::new()
+            .user_agent(user_agent)
+            .build()
+            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
+        let client = ClientBuilder::new(client).build();
+
+        // blocking call, not ideal, but just to sync with original API.
+        let rt = tokio::runtime::Runtime::new().expect("unable to create tokio runtime");
+        let filter: Option<FileFilter> = {
+            let includes = includes.unwrap_or_default();
+            let excludes = excludes.unwrap_or_default();
+
+            if includes.is_empty() && excludes.is_empty() {
+                None
+            } else {
+                Some(
+                    FileFilter::new(&includes, &excludes)
+                        .map_err(|err| PyRuntimeError::new_err(format!("{err}")))?,
+                )
+            }
+        };
+        let dump = rt
+            .block_on(async move {
+                self_
+                    .0
+                    .clone()
+                    .dump_meta(&client, limit, filter.as_ref())
+                    .await
+            })
+            .map_err(|err| PyRuntimeError::new_err(format!("{err}")))?;
+        serde_json::to_string_pretty(&dump)
+            .map_err(|err| PyRuntimeError::new_err(format!("serialize metadata to json: {err}")))
+    }
 }
 
 #[pyclass]

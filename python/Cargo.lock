@@ -379,6 +379,7 @@ dependencies = [
  "pyo3-async-runtimes",
  "reqwest",
  "reqwest-middleware",
+ "serde_json",
  "tokio",
 ]
 
