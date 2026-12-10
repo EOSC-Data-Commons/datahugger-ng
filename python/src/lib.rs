@@ -23,8 +23,8 @@ use datahugger::FileFilter;
 use datahugger::{
     crawl,
     crawler::{CrawlerError, ProgressManager},
-    resolve as inner_resolve, resolve_doi_to_url as inner_resolve_doi_to_url, CrawlExt, Dataset,
-    DownloadExt, Entry, FileMeta,
+    resolve_doi_to_url_with_client as inner_resolve_doi_to_url, resolve_with_client as inner_resolve,
+    CrawlExt, Dataset, DownloadExt, Entry, FileMeta,
 };
 use exn::Exn;
 use futures_core::stream::BoxStream;
@@ -36,9 +36,11 @@ use pyo3::{
 };
 use pyo3::{ffi::c_str, types::PyDict};
 use pyo3_async_runtimes::tokio::future_into_py;
+use reqwest::header::LOCATION;
 use reqwest::redirect::Policy;
 use reqwest::{Client, ClientBuilder as InnerClientBuilder, Url};
 use reqwest_middleware::{ClientBuilder, ClientWithMiddleware};
+use reqwest_vcr::{VCRMiddleware, VCRReplaySearch};
 use std::collections::HashMap;
 use std::time::Duration;
 use std::{path::PathBuf, sync::Arc};
@@ -95,6 +97,34 @@ impl ProgressManager for NoProgress {
     }
 }
 
+/// Build a client, optionally wrapping it with the VCR replay middleware.
+///
+/// When `DATAHUGGER_VCR_FIXTURE` points to a cassette file, HTTP requests are
+/// replayed from that cassette instead of hitting the network. Cassettes are
+/// only ever recorded by the Rust tests.
+fn build_client(builder: InnerClientBuilder) -> PyResult<ClientWithMiddleware> {
+    let client = builder
+        .build()
+        .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
+    let mut builder = ClientBuilder::new(client);
+
+    if let Ok(fixture) = std::env::var("DATAHUGGER_VCR_FIXTURE") {
+        let middleware = VCRMiddleware::try_from(PathBuf::from(fixture))
+            .map_err(|err| PyRuntimeError::new_err(format!("failed to create VCR middleware: {err}")))?
+            .with_search(VCRReplaySearch::SearchAll)
+            // Cassettes recorded by the Rust tests intentionally omit headers.
+            .with_modify_request(|request| request.headers.clear());
+        builder = builder.with(middleware);
+    }
+
+    Ok(builder.build())
+}
+
+fn http_client() -> PyResult<ClientWithMiddleware> {
+    let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
+    build_client(InnerClientBuilder::new().user_agent(user_agent))
+}
+
 #[pyclass]
 #[pyo3(name = "DataverseJsonSrcDataset")]
 struct PyDataverseJsonSrcDataset {
@@ -149,12 +179,7 @@ impl PyDataverseJsonSrcDataset {
         })
     }
     fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self.inner.0.clone().crawl_file(&client, mp);
@@ -182,12 +207,7 @@ impl PyZenodoJsonSrcDataset {
     }
 
     fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self.inner.0.clone().crawl_file(&client, mp);
@@ -215,12 +235,7 @@ impl PyHalJsonSrcDataset {
     }
 
     fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self.inner.0.clone().crawl_file(&client, mp);
@@ -248,12 +263,7 @@ impl PyDabarXmlSrcDataset {
     }
 
     fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self.inner.0.clone().crawl_file(&client, mp);
@@ -281,12 +291,7 @@ impl PyMdpositJsonSrcDataset {
     }
 
     fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self.inner.0.clone().crawl_file(&client, mp);
@@ -315,12 +320,7 @@ impl PyDaschJsonSrcDataset {
     }
 
     fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self.inner.0.clone().crawl_file(&client, mp);
@@ -348,12 +348,7 @@ impl PyCernJsonSrcDataset {
     }
 
     fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self.inner.0.clone().crawl_file(&client, mp);
@@ -372,12 +367,7 @@ impl PyDataset {
         includes: Option<Vec<String>>,
         excludes: Option<Vec<String>>,
     ) -> PyResult<usize> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         // blocking call to download, not ideal, but just to sync with original API.
@@ -431,12 +421,7 @@ impl PyDataset {
     }
 
     fn crawl(self_: PyRef<'_, Self>) -> PyResult<PyEntryStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self_.0.clone().crawl(&client, mp);
@@ -445,12 +430,7 @@ impl PyDataset {
     }
 
     fn crawl_file(self_: PyRef<'_, Self>) -> PyResult<PyFileMetaStream> {
-        let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
-        let client = InnerClientBuilder::new()
-            .user_agent(user_agent)
-            .build()
-            .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-        let client = ClientBuilder::new(client).build();
+        let client = http_client()?;
         let mp = NoProgress;
 
         let stream = self_.0.clone().crawl_file(&client, mp);
@@ -459,10 +439,59 @@ impl PyDataset {
     }
 }
 
+/// Follow redirects manually so the final URL is available during VCR replay.
+async fn follow_doi_redirects(
+    client: &ClientWithMiddleware,
+    url: &str,
+) -> PyResult<String> {
+    let mut current = Url::parse(url)
+        .map_err(|err| PyRuntimeError::new_err(format!("invalid redirect URL: {err}")))?;
+
+    for _ in 0..10 {
+        let response = client.head(current.clone()).send().await.map_err(|err| {
+            PyRuntimeError::new_err(format!("failed to follow redirect for '{current}': {err}"))
+        })?;
+
+        if !response.status().is_redirection() {
+            return Ok(current.to_string());
+        }
+
+        let location = response.headers().get(LOCATION).ok_or_else(|| {
+            PyRuntimeError::new_err(format!("redirect response for '{current}' has no location"))
+        })?;
+        let location = location.to_str().map_err(|err| {
+            PyRuntimeError::new_err(format!("invalid redirect location '{current}': {err}"))
+        })?;
+        current = current.join(location).map_err(|err| {
+            PyRuntimeError::new_err(format!("invalid redirect location '{location}': {err}"))
+        })?;
+    }
+
+    Err(PyRuntimeError::new_err(format!(
+        "too many redirects while resolving '{url}'"
+    )))
+}
+
+async fn resolve_doi(
+    client: &ClientWithMiddleware,
+    doi: &str,
+    follow_redirects: bool,
+) -> PyResult<String> {
+    let url = inner_resolve_doi_to_url(client, doi, false)
+        .await
+        .map_err(|err| PyRuntimeError::new_err(format!("{err}")))?;
+
+    if follow_redirects {
+        follow_doi_redirects(client, &url).await
+    } else {
+        Ok(url)
+    }
+}
+
 #[pyclass]
 struct DOIResolver {
     runtime: tokio::runtime::Runtime,
-    client: Client,
+    client: ClientWithMiddleware,
 }
 
 #[pymethods]
@@ -474,38 +503,31 @@ impl DOIResolver {
             runtime: tokio::runtime::Runtime::new().map_err(|err| {
                 PyRuntimeError::new_err(format!("failed to create runtime: {err}"))
             })?,
-            client: Client::builder()
-                .use_native_tls()
-                .timeout(Duration::from_secs(timeout))
-                .redirect(Policy::limited(5)) // limit number of redirects (relevant if follow_redirects is set to true)
-                .build()
-                .map_err(|err| {
-                    PyRuntimeError::new_err(format!("failed to create client: {err}"))
-                })?,
+            client: build_client(
+                Client::builder()
+                    .use_native_tls()
+                    .user_agent(format!("datahugger-py/{}", env!("CARGO_PKG_VERSION")))
+                    .timeout(Duration::from_secs(timeout))
+                    .redirect(Policy::none()),
+            )?,
         })
     }
 
     #[pyo3(signature = (doi, follow_redirects=true))]
     fn resolve(&self, doi: String, follow_redirects: bool) -> PyResult<String> {
         self.runtime
-            .block_on(inner_resolve_doi_to_url(
-                &self.client,
-                &doi,
-                follow_redirects,
-            ))
-            .map_err(|err| PyRuntimeError::new_err(format!("{err}")))
+            .block_on(resolve_doi(&self.client, &doi, follow_redirects))
     }
 
     #[pyo3(signature = (dois, follow_redirects=true))]
     fn resolve_many(&self, dois: Vec<String>, follow_redirects: bool) -> PyResult<Vec<String>> {
         let futures = dois
             .iter()
-            .map(|doi| inner_resolve_doi_to_url(&self.client, doi, follow_redirects));
+            .map(|doi| resolve_doi(&self.client, doi, follow_redirects));
         self.runtime
             .block_on(futures::future::join_all(futures))
             .into_iter()
-            .collect::<Result<Vec<String>, _>>()
-            .map_err(|err| PyRuntimeError::new_err(format!("{err}")))
+            .collect()
     }
 }
 
@@ -513,8 +535,9 @@ impl DOIResolver {
 #[pyo3(signature = (url, /))]
 fn resolve(_py: Python, url: &str) -> PyResult<PyDataset> {
     let rt = tokio::runtime::Runtime::new().unwrap(); // create a runtime
+    let client = http_client()?;
     let ds = rt
-        .block_on(inner_resolve(url))
+        .block_on(inner_resolve(&client, url))
         .map_err(|err| PyRuntimeError::new_err(format!("{err}")))?;
     Ok(PyDataset(ds))
 }
