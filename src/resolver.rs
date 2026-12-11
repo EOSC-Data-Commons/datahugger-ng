@@ -269,7 +269,7 @@ async fn github_get_default_branch_commit(
 }
 
 async fn resolve_doi_to_url_with_base(
-    client: &reqwest::Client,
+    client: &ClientWithMiddleware,
     doi: &str,
     base_url: Option<&str>,
     follow_redirects: bool,
@@ -358,6 +358,19 @@ pub async fn resolve_doi_to_url(
     doi: &str,
     follow_redirects: bool,
 ) -> Result<String, Exn<ResolveError>> {
+    let client = reqwest_middleware::ClientBuilder::new(client.clone()).build();
+    resolve_doi_to_url_with_client(&client, doi, follow_redirects).await
+}
+
+/// Resolve a DOI to its target URL using an existing middleware client.
+///
+/// Unlike [`resolve_doi_to_url`], this accepts a [`ClientWithMiddleware`] so
+/// callers can attach middleware such as VCR record/replay.
+pub async fn resolve_doi_to_url_with_client(
+    client: &ClientWithMiddleware,
+    doi: &str,
+    follow_redirects: bool,
+) -> Result<String, Exn<ResolveError>> {
     resolve_doi_to_url_with_base(client, doi, None, follow_redirects).await
 }
 
@@ -405,7 +418,7 @@ pub async fn dabar_dataset_resolve(
 }
 
 pub async fn dasch_dataset_resolve(
-    client: &reqwest::Client,
+    client: &ClientWithMiddleware,
     link: &Url,
 ) -> Result<Dataset, Exn<DispatchError>> {
     // https://ark.dasch.swiss/ark:/72163/1/0803/0KCLgPG6XM6qGje=0BC8tAC.20110414T075804Z
@@ -490,6 +503,20 @@ pub async fn dasch_dataset_resolve(
 /// ```
 #[allow(clippy::too_many_lines)]
 pub async fn resolve(link: &str) -> Result<Dataset, Exn<DispatchError>> {
+    let client = reqwest::Client::new();
+    let client = reqwest_middleware::ClientBuilder::new(client).build();
+    resolve_with_client(&client, link).await
+}
+
+/// Resolves a dataset URL into a [`Dataset`] using the provided HTTP client.
+///
+/// This is the same as [`resolve`], but lets the caller supply a client with
+/// custom middleware, for example VCR record/replay.
+#[allow(clippy::too_many_lines)]
+pub async fn resolve_with_client(
+    client: &ClientWithMiddleware,
+    link: &str,
+) -> Result<Dataset, Exn<DispatchError>> {
     let link = Url::from_str(link).or_raise(|| DispatchError {
         message: format!("'{link}' not a valid url"),
     })?;
@@ -575,8 +602,6 @@ pub async fn resolve(link: &str) -> Result<Dataset, Exn<DispatchError>> {
             && segments.first() == Some(&"share")
             && segments.len() == 2
         {
-            let client = ClientBuilder::new().build().unwrap();
-
             // unwrap safe since there is already a if-gaurd in the branch
             let domain = link.domain().unwrap();
             let id = segments[1];
@@ -626,9 +651,7 @@ pub async fn resolve(link: &str) -> Result<Dataset, Exn<DispatchError>> {
 
     {
         if domain.ends_with("ark.dasch.swiss") {
-            let client = ClientBuilder::new().build().unwrap();
-
-            return dasch_dataset_resolve(&client, &link).await;
+            return dasch_dataset_resolve(client, &link).await;
         }
     }
 
@@ -1016,6 +1039,7 @@ mod tests {
             .timeout(Duration::from_secs(5))
             .build()
             .unwrap();
+        let client = reqwest_middleware::ClientBuilder::new(client).build();
 
         let res = resolve_doi_to_url_with_base(
             &client,

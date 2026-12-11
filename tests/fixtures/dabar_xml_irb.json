@@ -1,0 +1,585 @@
+{
+  "http_interactions": [
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://data.fulir.irb.hr/oai/Resources/oai2.xsl\"?>\n<OAI-PMH xmlns=\"http://www.openarchives.org/OAI/2.0/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd\">\n  <responseDate>2026-12-10T21:00:38Z</responseDate>\n  <request verb=\"GetRecord\" metadataPrefix=\"mods\" identifier=\"oai:data.fulir.irb.hr:irb_106\">https://data.fulir.irb.hr/oai/</request>\n  <GetRecord>\n    <record>\n      <header>\n        <identifier>oai:data.fulir.irb.hr:irb_106</identifier>\n        <datestamp>2022-05-09</datestamp>\n      </header>\n      <metadata>\n        <modsCollection xmlns=\"http://www.loc.gov/mods/v3\" xmlns:dabar=\"http://dabar.srce.hr/standards/schema/1.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:etd=\"http://www.ndltd.org/standards/metadata/etdms/1.0\" xmlns:datacite=\"http://datacite.org/schema/kernel-4\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd http://dabar.srce.hr/standards/schema/1.0 https://dabar.srce.hr/standards/schema/1.0/dabar.xsd\">\n  <mods ID=\"master\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-6.xsd\">\n    <identifier type=\"local\">irb:106</identifier>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Vibor</namePart>\n      <namePart type=\"family\">Jelić</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Luka</namePart>\n      <namePart type=\"family\">Turić</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Lana</namePart>\n      <namePart type=\"family\">Ceraj</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ContactPerson</roleTerm>\n      </role>\n      <nameIdentifier type=\"croris\">7493</nameIdentifier>\n    </name>\n    <titleInfo lang=\"eng\" usage=\"primary\">\n      <title>Video of mosaiced Faraday cube of LoTSS-DR2 in the high-latitude outer Galaxy.</title>\n    </titleInfo>\n    <language>\n      <languageTerm type=\"code\" authority=\"iso639-2b\">eng</languageTerm>\n    </language>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"hrv\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">eksperimentalni podaci</genre>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"eng\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">experimental data</genre>\n    <genre authority=\"coar\" authorityURI=\"https://vocabularies.coar-repositories.org/resource_types/\" valueURI=\"http://purl.org/coar/resource_type/63NG-B465\">experimental data</genre>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/pbl\">publisher</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">izdavač</roleTerm>\n      </role>\n      <namePart lang=\"hrv\">Institut Ruđer Bošković</namePart>\n      <namePart lang=\"eng\">Ruđer Bošković Institute</namePart>\n    </name>\n    <abstract lang=\"eng\" type=\"primary\">Faraday tomographic cube derived from polarimetric images of LOFAR Two metre Sky Survey data release 2 (LoTTS-DR2) covering 3100 square degrees.</abstract>\n    <subject lang=\"eng\" usage=\"primary\">\n      <topic>ISM: general</topic>\n      <topic>ISM: structure</topic>\n      <topic>ISM: magnetic fields</topic>\n      <topic>radio continuum: ISM</topic>\n      <topic>techniques: polarimetric</topic>\n      <topic>techniques: interferometric</topic>\n    </subject>\n    <originInfo eventType=\"issue\" displayLabel=\"Datum objave\">\n      <dateOther type=\"issued\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <originInfo eventType=\"acceptance\" displayLabel=\"Datum prihvaćanja\">\n      <dateOther type=\"accepted\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <abstract type=\"methods\" lang=\"eng\">Erceg et al., 2022: Faraday tomography of LoTSS-DR2 data: I. Faraday moments in the high-latitude outer Galaxy and revealing Loop III in polarisation, Astronomy and Astrophysics, 663, A7</abstract>\n    <subject authority=\"nvzz.hr\" ID=\"1#1.02#1.02.06\">\n      <topic lang=\"hrv\">Prirodne znanosti</topic>\n      <topic lang=\"eng\">Natural Sciences</topic>\n      <topic lang=\"hrv\">Fizika</topic>\n      <topic lang=\"eng\">Physics</topic>\n      <topic lang=\"hrv\">astronomija i astrofizika</topic>\n      <topic lang=\"eng\">Astronomy and Astrophysics</topic>\n    </subject>\n    <relatedItem type=\"constituent\" displayLabel=\"project\">\n      <identifier type=\"local\">3582</identifier>\n      <identifier>IP-2018-01-2889</identifier>\n      <titleInfo lang=\"hrv\">\n        <title>Razumijevanje zračenja na niskim radio frekvencijama: ususret novoj generaciji radio teleskopa</title>\n      </titleInfo>\n      <name type=\"corporate\" authority=\"iso3166\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/jug\">jurisdiction governed</roleTerm>\n        </role>\n        <namePart>HR</namePart>\n      </name>\n      <name type=\"corporate\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/fnd\">funder</roleTerm>\n        </role>\n        <namePart displayLabel=\"funder name\">Hrvatska zaklada za znanost</namePart>\n      </name>\n      <note type=\"funding\" displayLabel=\"funder programme\">Research Projects</note>\n      <titleInfo type=\"abbreviated\">\n        <title>LowFreqCRO</title>\n      </titleInfo>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsSupplementedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"arxiv\">arXiv:2203.01351v2</identifier>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsCitedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"doi\">10.1051/0004-6361/202142244</identifier>\n    </relatedItem>\n    <note type=\"public\" lang=\"hrv\">Ovaj video služi kao dodatak članku Erceg et al., 2022.</note>\n    <note type=\"public\" lang=\"eng\">This video serves as supplementary material for the paper of Erceg et al., 2022.</note>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n    </physicalDescription>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <recordInfo>\n      <recordIdentifier>/mods:2026-03-26T14:46:22+01:00</recordIdentifier>\n      <recordCreationDate encoding=\"iso8601\">2022-05-09T14:29:02+02:00</recordCreationDate>\n      <recordContentSource authority=\"local\">irb</recordContentSource>\n      <recordContentSource>FULIR data</recordContentSource>\n      <recordChangeDate encoding=\"iso8601\">2026-03-26T14:46:22+01:00</recordChangeDate>\n    </recordInfo>\n    <name type=\"personal\">\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/dtc\">data contributor</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">Djelatnik</roleTerm>\n      </role>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Martina</namePart>\n      <namePart type=\"family\">Žugaj</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/edt\">editor</roleTerm>\n        <roleTerm type=\"text\">data editor</roleTerm>\n      </role>\n    </name>\n    <extension>\n      <dabar:kontaktZaCjelovitiTekst>vibor@irb.hr</dabar:kontaktZaCjelovitiTekst>\n    </extension>\n    <genre authority=\"dabar\" type=\"object type\">dataset</genre>\n    <location>\n      <url access=\"object in context\" usage=\"primary\" displayLabel=\"URN:NBN\">https://urn.nsk.hr/urn:nbn:hr:241:716154</url>\n    </location>\n    <identifier type=\"urn\">urn:nbn:hr:241:716154</identifier>\n  </mods>\n  <mods ID=\"FILE0\">\n    <location>\n      <url access=\"primary display\">https://data.fulir.irb.hr/object/irb:106/FILE0</url>\n    </location>\n    <artAbstract/>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n      <extent>25463309</extent>\n    </physicalDescription>\n    <abstract displayLabel=\"data description\" lang=\"eng\">A video of mosaiced Faraday cube, created using LoTTS-DR2 data.</abstract>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <identifier type=\"file\">primary file</identifier>\n  </mods>\n</modsCollection>\n      </metadata>\n    </record>\n  </GetRecord>\n</OAI-PMH>\n"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "date": [
+            "Thu, 10 Dec 2026 21:00:38 GMT"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "content-type": [
+            "text/xml;charset=UTF-8"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "vary": [
+            "Accept-Encoding"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Thu, 10 Dec 2026 21:00:38 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 418,
+          "message": "I'm a teapot"
+        },
+        "headers": {
+          "cache-control": [
+            "max-age=0, must-revalidate, no-cache, no-store, private"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "pragma": [
+            "no-cache"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "content-type": [
+            "text/html; charset=utf-8"
+          ],
+          "date": [
+            "Thu, 10 Dec 2026 21:00:38 GMT"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/object/irb:106/FILE0",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "head",
+        "headers": {}
+      },
+      "recorded_at": "Thu, 10 Dec 2026 21:00:38 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://data.fulir.irb.hr/oai/Resources/oai2.xsl\"?>\n<OAI-PMH xmlns=\"http://www.openarchives.org/OAI/2.0/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd\">\n  <responseDate>2026-12-11T08:10:55Z</responseDate>\n  <request verb=\"GetRecord\" metadataPrefix=\"mods\" identifier=\"oai:data.fulir.irb.hr:irb_106\">https://data.fulir.irb.hr/oai/</request>\n  <GetRecord>\n    <record>\n      <header>\n        <identifier>oai:data.fulir.irb.hr:irb_106</identifier>\n        <datestamp>2022-05-09</datestamp>\n      </header>\n      <metadata>\n        <modsCollection xmlns=\"http://www.loc.gov/mods/v3\" xmlns:dabar=\"http://dabar.srce.hr/standards/schema/1.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:etd=\"http://www.ndltd.org/standards/metadata/etdms/1.0\" xmlns:datacite=\"http://datacite.org/schema/kernel-4\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd http://dabar.srce.hr/standards/schema/1.0 https://dabar.srce.hr/standards/schema/1.0/dabar.xsd\">\n  <mods ID=\"master\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-6.xsd\">\n    <identifier type=\"local\">irb:106</identifier>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Vibor</namePart>\n      <namePart type=\"family\">Jelić</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Luka</namePart>\n      <namePart type=\"family\">Turić</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Lana</namePart>\n      <namePart type=\"family\">Ceraj</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ContactPerson</roleTerm>\n      </role>\n      <nameIdentifier type=\"croris\">7493</nameIdentifier>\n    </name>\n    <titleInfo lang=\"eng\" usage=\"primary\">\n      <title>Video of mosaiced Faraday cube of LoTSS-DR2 in the high-latitude outer Galaxy.</title>\n    </titleInfo>\n    <language>\n      <languageTerm type=\"code\" authority=\"iso639-2b\">eng</languageTerm>\n    </language>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"hrv\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">eksperimentalni podaci</genre>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"eng\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">experimental data</genre>\n    <genre authority=\"coar\" authorityURI=\"https://vocabularies.coar-repositories.org/resource_types/\" valueURI=\"http://purl.org/coar/resource_type/63NG-B465\">experimental data</genre>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/pbl\">publisher</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">izdavač</roleTerm>\n      </role>\n      <namePart lang=\"hrv\">Institut Ruđer Bošković</namePart>\n      <namePart lang=\"eng\">Ruđer Bošković Institute</namePart>\n    </name>\n    <abstract lang=\"eng\" type=\"primary\">Faraday tomographic cube derived from polarimetric images of LOFAR Two metre Sky Survey data release 2 (LoTTS-DR2) covering 3100 square degrees.</abstract>\n    <subject lang=\"eng\" usage=\"primary\">\n      <topic>ISM: general</topic>\n      <topic>ISM: structure</topic>\n      <topic>ISM: magnetic fields</topic>\n      <topic>radio continuum: ISM</topic>\n      <topic>techniques: polarimetric</topic>\n      <topic>techniques: interferometric</topic>\n    </subject>\n    <originInfo eventType=\"issue\" displayLabel=\"Datum objave\">\n      <dateOther type=\"issued\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <originInfo eventType=\"acceptance\" displayLabel=\"Datum prihvaćanja\">\n      <dateOther type=\"accepted\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <abstract type=\"methods\" lang=\"eng\">Erceg et al., 2022: Faraday tomography of LoTSS-DR2 data: I. Faraday moments in the high-latitude outer Galaxy and revealing Loop III in polarisation, Astronomy and Astrophysics, 663, A7</abstract>\n    <subject authority=\"nvzz.hr\" ID=\"1#1.02#1.02.06\">\n      <topic lang=\"hrv\">Prirodne znanosti</topic>\n      <topic lang=\"eng\">Natural Sciences</topic>\n      <topic lang=\"hrv\">Fizika</topic>\n      <topic lang=\"eng\">Physics</topic>\n      <topic lang=\"hrv\">astronomija i astrofizika</topic>\n      <topic lang=\"eng\">Astronomy and Astrophysics</topic>\n    </subject>\n    <relatedItem type=\"constituent\" displayLabel=\"project\">\n      <identifier type=\"local\">3582</identifier>\n      <identifier>IP-2018-01-2889</identifier>\n      <titleInfo lang=\"hrv\">\n        <title>Razumijevanje zračenja na niskim radio frekvencijama: ususret novoj generaciji radio teleskopa</title>\n      </titleInfo>\n      <name type=\"corporate\" authority=\"iso3166\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/jug\">jurisdiction governed</roleTerm>\n        </role>\n        <namePart>HR</namePart>\n      </name>\n      <name type=\"corporate\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/fnd\">funder</roleTerm>\n        </role>\n        <namePart displayLabel=\"funder name\">Hrvatska zaklada za znanost</namePart>\n      </name>\n      <note type=\"funding\" displayLabel=\"funder programme\">Research Projects</note>\n      <titleInfo type=\"abbreviated\">\n        <title>LowFreqCRO</title>\n      </titleInfo>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsSupplementedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"arxiv\">arXiv:2203.01351v2</identifier>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsCitedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"doi\">10.1051/0004-6361/202142244</identifier>\n    </relatedItem>\n    <note type=\"public\" lang=\"hrv\">Ovaj video služi kao dodatak članku Erceg et al., 2022.</note>\n    <note type=\"public\" lang=\"eng\">This video serves as supplementary material for the paper of Erceg et al., 2022.</note>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n    </physicalDescription>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <recordInfo>\n      <recordIdentifier>/mods:2026-03-26T14:46:22+01:00</recordIdentifier>\n      <recordCreationDate encoding=\"iso8601\">2022-05-09T14:29:02+02:00</recordCreationDate>\n      <recordContentSource authority=\"local\">irb</recordContentSource>\n      <recordContentSource>FULIR data</recordContentSource>\n      <recordChangeDate encoding=\"iso8601\">2026-03-26T14:46:22+01:00</recordChangeDate>\n    </recordInfo>\n    <name type=\"personal\">\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/dtc\">data contributor</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">Djelatnik</roleTerm>\n      </role>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Martina</namePart>\n      <namePart type=\"family\">Žugaj</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/edt\">editor</roleTerm>\n        <roleTerm type=\"text\">data editor</roleTerm>\n      </role>\n    </name>\n    <extension>\n      <dabar:kontaktZaCjelovitiTekst>vibor@irb.hr</dabar:kontaktZaCjelovitiTekst>\n    </extension>\n    <genre authority=\"dabar\" type=\"object type\">dataset</genre>\n    <location>\n      <url access=\"object in context\" usage=\"primary\" displayLabel=\"URN:NBN\">https://urn.nsk.hr/urn:nbn:hr:241:716154</url>\n    </location>\n    <identifier type=\"urn\">urn:nbn:hr:241:716154</identifier>\n  </mods>\n  <mods ID=\"FILE0\">\n    <location>\n      <url access=\"primary display\">https://data.fulir.irb.hr/object/irb:106/FILE0</url>\n    </location>\n    <artAbstract/>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n      <extent>25463309</extent>\n    </physicalDescription>\n    <abstract displayLabel=\"data description\" lang=\"eng\">A video of mosaiced Faraday cube, created using LoTTS-DR2 data.</abstract>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <identifier type=\"file\">primary file</identifier>\n  </mods>\n</modsCollection>\n      </metadata>\n    </record>\n  </GetRecord>\n</OAI-PMH>\n"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "vary": [
+            "Accept-Encoding"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "content-type": [
+            "text/xml;charset=UTF-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:10:55 GMT"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:10:54 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 418,
+          "message": "I'm a teapot"
+        },
+        "headers": {
+          "pragma": [
+            "no-cache"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:10:55 GMT"
+          ],
+          "cache-control": [
+            "max-age=0, must-revalidate, no-cache, no-store, private"
+          ],
+          "content-type": [
+            "text/html; charset=utf-8"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/object/irb:106/FILE0",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "head",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:10:54 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://data.fulir.irb.hr/oai/Resources/oai2.xsl\"?>\n<OAI-PMH xmlns=\"http://www.openarchives.org/OAI/2.0/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd\">\n  <responseDate>2026-12-11T08:11:12Z</responseDate>\n  <request verb=\"GetRecord\" metadataPrefix=\"mods\" identifier=\"oai:data.fulir.irb.hr:irb_106\">https://data.fulir.irb.hr/oai/</request>\n  <GetRecord>\n    <record>\n      <header>\n        <identifier>oai:data.fulir.irb.hr:irb_106</identifier>\n        <datestamp>2022-05-09</datestamp>\n      </header>\n      <metadata>\n        <modsCollection xmlns=\"http://www.loc.gov/mods/v3\" xmlns:dabar=\"http://dabar.srce.hr/standards/schema/1.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:etd=\"http://www.ndltd.org/standards/metadata/etdms/1.0\" xmlns:datacite=\"http://datacite.org/schema/kernel-4\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd http://dabar.srce.hr/standards/schema/1.0 https://dabar.srce.hr/standards/schema/1.0/dabar.xsd\">\n  <mods ID=\"master\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-6.xsd\">\n    <identifier type=\"local\">irb:106</identifier>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Vibor</namePart>\n      <namePart type=\"family\">Jelić</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Luka</namePart>\n      <namePart type=\"family\">Turić</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Lana</namePart>\n      <namePart type=\"family\">Ceraj</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ContactPerson</roleTerm>\n      </role>\n      <nameIdentifier type=\"croris\">7493</nameIdentifier>\n    </name>\n    <titleInfo lang=\"eng\" usage=\"primary\">\n      <title>Video of mosaiced Faraday cube of LoTSS-DR2 in the high-latitude outer Galaxy.</title>\n    </titleInfo>\n    <language>\n      <languageTerm type=\"code\" authority=\"iso639-2b\">eng</languageTerm>\n    </language>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"hrv\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">eksperimentalni podaci</genre>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"eng\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">experimental data</genre>\n    <genre authority=\"coar\" authorityURI=\"https://vocabularies.coar-repositories.org/resource_types/\" valueURI=\"http://purl.org/coar/resource_type/63NG-B465\">experimental data</genre>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/pbl\">publisher</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">izdavač</roleTerm>\n      </role>\n      <namePart lang=\"hrv\">Institut Ruđer Bošković</namePart>\n      <namePart lang=\"eng\">Ruđer Bošković Institute</namePart>\n    </name>\n    <abstract lang=\"eng\" type=\"primary\">Faraday tomographic cube derived from polarimetric images of LOFAR Two metre Sky Survey data release 2 (LoTTS-DR2) covering 3100 square degrees.</abstract>\n    <subject lang=\"eng\" usage=\"primary\">\n      <topic>ISM: general</topic>\n      <topic>ISM: structure</topic>\n      <topic>ISM: magnetic fields</topic>\n      <topic>radio continuum: ISM</topic>\n      <topic>techniques: polarimetric</topic>\n      <topic>techniques: interferometric</topic>\n    </subject>\n    <originInfo eventType=\"issue\" displayLabel=\"Datum objave\">\n      <dateOther type=\"issued\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <originInfo eventType=\"acceptance\" displayLabel=\"Datum prihvaćanja\">\n      <dateOther type=\"accepted\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <abstract type=\"methods\" lang=\"eng\">Erceg et al., 2022: Faraday tomography of LoTSS-DR2 data: I. Faraday moments in the high-latitude outer Galaxy and revealing Loop III in polarisation, Astronomy and Astrophysics, 663, A7</abstract>\n    <subject authority=\"nvzz.hr\" ID=\"1#1.02#1.02.06\">\n      <topic lang=\"hrv\">Prirodne znanosti</topic>\n      <topic lang=\"eng\">Natural Sciences</topic>\n      <topic lang=\"hrv\">Fizika</topic>\n      <topic lang=\"eng\">Physics</topic>\n      <topic lang=\"hrv\">astronomija i astrofizika</topic>\n      <topic lang=\"eng\">Astronomy and Astrophysics</topic>\n    </subject>\n    <relatedItem type=\"constituent\" displayLabel=\"project\">\n      <identifier type=\"local\">3582</identifier>\n      <identifier>IP-2018-01-2889</identifier>\n      <titleInfo lang=\"hrv\">\n        <title>Razumijevanje zračenja na niskim radio frekvencijama: ususret novoj generaciji radio teleskopa</title>\n      </titleInfo>\n      <name type=\"corporate\" authority=\"iso3166\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/jug\">jurisdiction governed</roleTerm>\n        </role>\n        <namePart>HR</namePart>\n      </name>\n      <name type=\"corporate\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/fnd\">funder</roleTerm>\n        </role>\n        <namePart displayLabel=\"funder name\">Hrvatska zaklada za znanost</namePart>\n      </name>\n      <note type=\"funding\" displayLabel=\"funder programme\">Research Projects</note>\n      <titleInfo type=\"abbreviated\">\n        <title>LowFreqCRO</title>\n      </titleInfo>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsSupplementedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"arxiv\">arXiv:2203.01351v2</identifier>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsCitedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"doi\">10.1051/0004-6361/202142244</identifier>\n    </relatedItem>\n    <note type=\"public\" lang=\"hrv\">Ovaj video služi kao dodatak članku Erceg et al., 2022.</note>\n    <note type=\"public\" lang=\"eng\">This video serves as supplementary material for the paper of Erceg et al., 2022.</note>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n    </physicalDescription>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <recordInfo>\n      <recordIdentifier>/mods:2026-03-26T14:46:22+01:00</recordIdentifier>\n      <recordCreationDate encoding=\"iso8601\">2022-05-09T14:29:02+02:00</recordCreationDate>\n      <recordContentSource authority=\"local\">irb</recordContentSource>\n      <recordContentSource>FULIR data</recordContentSource>\n      <recordChangeDate encoding=\"iso8601\">2026-03-26T14:46:22+01:00</recordChangeDate>\n    </recordInfo>\n    <name type=\"personal\">\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/dtc\">data contributor</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">Djelatnik</roleTerm>\n      </role>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Martina</namePart>\n      <namePart type=\"family\">Žugaj</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/edt\">editor</roleTerm>\n        <roleTerm type=\"text\">data editor</roleTerm>\n      </role>\n    </name>\n    <extension>\n      <dabar:kontaktZaCjelovitiTekst>vibor@irb.hr</dabar:kontaktZaCjelovitiTekst>\n    </extension>\n    <genre authority=\"dabar\" type=\"object type\">dataset</genre>\n    <location>\n      <url access=\"object in context\" usage=\"primary\" displayLabel=\"URN:NBN\">https://urn.nsk.hr/urn:nbn:hr:241:716154</url>\n    </location>\n    <identifier type=\"urn\">urn:nbn:hr:241:716154</identifier>\n  </mods>\n  <mods ID=\"FILE0\">\n    <location>\n      <url access=\"primary display\">https://data.fulir.irb.hr/object/irb:106/FILE0</url>\n    </location>\n    <artAbstract/>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n      <extent>25463309</extent>\n    </physicalDescription>\n    <abstract displayLabel=\"data description\" lang=\"eng\">A video of mosaiced Faraday cube, created using LoTTS-DR2 data.</abstract>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <identifier type=\"file\">primary file</identifier>\n  </mods>\n</modsCollection>\n      </metadata>\n    </record>\n  </GetRecord>\n</OAI-PMH>\n"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "vary": [
+            "Accept-Encoding"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "content-type": [
+            "text/xml;charset=UTF-8"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:11:11 GMT"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:11:10 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 418,
+          "message": "I'm a teapot"
+        },
+        "headers": {
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "cache-control": [
+            "max-age=0, must-revalidate, no-cache, no-store, private"
+          ],
+          "content-type": [
+            "text/html; charset=utf-8"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "pragma": [
+            "no-cache"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:11:12 GMT"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/object/irb:106/FILE0",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "head",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:11:10 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://data.fulir.irb.hr/oai/Resources/oai2.xsl\"?>\n<OAI-PMH xmlns=\"http://www.openarchives.org/OAI/2.0/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd\">\n  <responseDate>2026-12-11T08:12:58Z</responseDate>\n  <request verb=\"GetRecord\" metadataPrefix=\"mods\" identifier=\"oai:data.fulir.irb.hr:irb_106\">https://data.fulir.irb.hr/oai/</request>\n  <GetRecord>\n    <record>\n      <header>\n        <identifier>oai:data.fulir.irb.hr:irb_106</identifier>\n        <datestamp>2022-05-09</datestamp>\n      </header>\n      <metadata>\n        <modsCollection xmlns=\"http://www.loc.gov/mods/v3\" xmlns:dabar=\"http://dabar.srce.hr/standards/schema/1.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:etd=\"http://www.ndltd.org/standards/metadata/etdms/1.0\" xmlns:datacite=\"http://datacite.org/schema/kernel-4\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd http://dabar.srce.hr/standards/schema/1.0 https://dabar.srce.hr/standards/schema/1.0/dabar.xsd\">\n  <mods ID=\"master\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-6.xsd\">\n    <identifier type=\"local\">irb:106</identifier>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Vibor</namePart>\n      <namePart type=\"family\">Jelić</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Luka</namePart>\n      <namePart type=\"family\">Turić</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Lana</namePart>\n      <namePart type=\"family\">Ceraj</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ContactPerson</roleTerm>\n      </role>\n      <nameIdentifier type=\"croris\">7493</nameIdentifier>\n    </name>\n    <titleInfo lang=\"eng\" usage=\"primary\">\n      <title>Video of mosaiced Faraday cube of LoTSS-DR2 in the high-latitude outer Galaxy.</title>\n    </titleInfo>\n    <language>\n      <languageTerm type=\"code\" authority=\"iso639-2b\">eng</languageTerm>\n    </language>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"hrv\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">eksperimentalni podaci</genre>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"eng\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">experimental data</genre>\n    <genre authority=\"coar\" authorityURI=\"https://vocabularies.coar-repositories.org/resource_types/\" valueURI=\"http://purl.org/coar/resource_type/63NG-B465\">experimental data</genre>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/pbl\">publisher</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">izdavač</roleTerm>\n      </role>\n      <namePart lang=\"hrv\">Institut Ruđer Bošković</namePart>\n      <namePart lang=\"eng\">Ruđer Bošković Institute</namePart>\n    </name>\n    <abstract lang=\"eng\" type=\"primary\">Faraday tomographic cube derived from polarimetric images of LOFAR Two metre Sky Survey data release 2 (LoTTS-DR2) covering 3100 square degrees.</abstract>\n    <subject lang=\"eng\" usage=\"primary\">\n      <topic>ISM: general</topic>\n      <topic>ISM: structure</topic>\n      <topic>ISM: magnetic fields</topic>\n      <topic>radio continuum: ISM</topic>\n      <topic>techniques: polarimetric</topic>\n      <topic>techniques: interferometric</topic>\n    </subject>\n    <originInfo eventType=\"issue\" displayLabel=\"Datum objave\">\n      <dateOther type=\"issued\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <originInfo eventType=\"acceptance\" displayLabel=\"Datum prihvaćanja\">\n      <dateOther type=\"accepted\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <abstract type=\"methods\" lang=\"eng\">Erceg et al., 2022: Faraday tomography of LoTSS-DR2 data: I. Faraday moments in the high-latitude outer Galaxy and revealing Loop III in polarisation, Astronomy and Astrophysics, 663, A7</abstract>\n    <subject authority=\"nvzz.hr\" ID=\"1#1.02#1.02.06\">\n      <topic lang=\"hrv\">Prirodne znanosti</topic>\n      <topic lang=\"eng\">Natural Sciences</topic>\n      <topic lang=\"hrv\">Fizika</topic>\n      <topic lang=\"eng\">Physics</topic>\n      <topic lang=\"hrv\">astronomija i astrofizika</topic>\n      <topic lang=\"eng\">Astronomy and Astrophysics</topic>\n    </subject>\n    <relatedItem type=\"constituent\" displayLabel=\"project\">\n      <identifier type=\"local\">3582</identifier>\n      <identifier>IP-2018-01-2889</identifier>\n      <titleInfo lang=\"hrv\">\n        <title>Razumijevanje zračenja na niskim radio frekvencijama: ususret novoj generaciji radio teleskopa</title>\n      </titleInfo>\n      <name type=\"corporate\" authority=\"iso3166\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/jug\">jurisdiction governed</roleTerm>\n        </role>\n        <namePart>HR</namePart>\n      </name>\n      <name type=\"corporate\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/fnd\">funder</roleTerm>\n        </role>\n        <namePart displayLabel=\"funder name\">Hrvatska zaklada za znanost</namePart>\n      </name>\n      <note type=\"funding\" displayLabel=\"funder programme\">Research Projects</note>\n      <titleInfo type=\"abbreviated\">\n        <title>LowFreqCRO</title>\n      </titleInfo>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsSupplementedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"arxiv\">arXiv:2203.01351v2</identifier>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsCitedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"doi\">10.1051/0004-6361/202142244</identifier>\n    </relatedItem>\n    <note type=\"public\" lang=\"hrv\">Ovaj video služi kao dodatak članku Erceg et al., 2022.</note>\n    <note type=\"public\" lang=\"eng\">This video serves as supplementary material for the paper of Erceg et al., 2022.</note>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n    </physicalDescription>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <recordInfo>\n      <recordIdentifier>/mods:2026-03-26T14:46:22+01:00</recordIdentifier>\n      <recordCreationDate encoding=\"iso8601\">2022-05-09T14:29:02+02:00</recordCreationDate>\n      <recordContentSource authority=\"local\">irb</recordContentSource>\n      <recordContentSource>FULIR data</recordContentSource>\n      <recordChangeDate encoding=\"iso8601\">2026-03-26T14:46:22+01:00</recordChangeDate>\n    </recordInfo>\n    <name type=\"personal\">\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/dtc\">data contributor</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">Djelatnik</roleTerm>\n      </role>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Martina</namePart>\n      <namePart type=\"family\">Žugaj</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/edt\">editor</roleTerm>\n        <roleTerm type=\"text\">data editor</roleTerm>\n      </role>\n    </name>\n    <extension>\n      <dabar:kontaktZaCjelovitiTekst>vibor@irb.hr</dabar:kontaktZaCjelovitiTekst>\n    </extension>\n    <genre authority=\"dabar\" type=\"object type\">dataset</genre>\n    <location>\n      <url access=\"object in context\" usage=\"primary\" displayLabel=\"URN:NBN\">https://urn.nsk.hr/urn:nbn:hr:241:716154</url>\n    </location>\n    <identifier type=\"urn\">urn:nbn:hr:241:716154</identifier>\n  </mods>\n  <mods ID=\"FILE0\">\n    <location>\n      <url access=\"primary display\">https://data.fulir.irb.hr/object/irb:106/FILE0</url>\n    </location>\n    <artAbstract/>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n      <extent>25463309</extent>\n    </physicalDescription>\n    <abstract displayLabel=\"data description\" lang=\"eng\">A video of mosaiced Faraday cube, created using LoTTS-DR2 data.</abstract>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <identifier type=\"file\">primary file</identifier>\n  </mods>\n</modsCollection>\n      </metadata>\n    </record>\n  </GetRecord>\n</OAI-PMH>\n"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:12:58 GMT"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "content-type": [
+            "text/xml;charset=UTF-8"
+          ],
+          "vary": [
+            "Accept-Encoding"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:12:56 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 418,
+          "message": "I'm a teapot"
+        },
+        "headers": {
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "pragma": [
+            "no-cache"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:12:58 GMT"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "cache-control": [
+            "max-age=0, must-revalidate, no-cache, no-store, private"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "content-type": [
+            "text/html; charset=utf-8"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/object/irb:106/FILE0",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "head",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:12:57 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://data.fulir.irb.hr/oai/Resources/oai2.xsl\"?>\n<OAI-PMH xmlns=\"http://www.openarchives.org/OAI/2.0/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd\">\n  <responseDate>2026-12-11T08:13:53Z</responseDate>\n  <request verb=\"GetRecord\" metadataPrefix=\"mods\" identifier=\"oai:data.fulir.irb.hr:irb_106\">https://data.fulir.irb.hr/oai/</request>\n  <GetRecord>\n    <record>\n      <header>\n        <identifier>oai:data.fulir.irb.hr:irb_106</identifier>\n        <datestamp>2022-05-09</datestamp>\n      </header>\n      <metadata>\n        <modsCollection xmlns=\"http://www.loc.gov/mods/v3\" xmlns:dabar=\"http://dabar.srce.hr/standards/schema/1.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:etd=\"http://www.ndltd.org/standards/metadata/etdms/1.0\" xmlns:datacite=\"http://datacite.org/schema/kernel-4\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd http://dabar.srce.hr/standards/schema/1.0 https://dabar.srce.hr/standards/schema/1.0/dabar.xsd\">\n  <mods ID=\"master\" xsi:schemaLocation=\"http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-6.xsd\">\n    <identifier type=\"local\">irb:106</identifier>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/aut\">author</roleTerm>\n      </role>\n      <namePart type=\"given\">Vibor</namePart>\n      <namePart type=\"family\">Jelić</namePart>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n      <affiliation lang=\"hr\">Institut Ruđer Bošković / Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Luka</namePart>\n      <namePart type=\"family\">Turić</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Lana</namePart>\n      <namePart type=\"family\">Ceraj</namePart>\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ProjectMember</roleTerm>\n      </role>\n      <affiliation lang=\"hrv\">Institut Ruđer Bošković</affiliation>\n      <affiliation lang=\"eng\">Ruđer Bošković Institute</affiliation>\n    </name>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm authority=\"HRZVO-KR-UlogaSuradnika\">ContactPerson</roleTerm>\n      </role>\n      <nameIdentifier type=\"croris\">7493</nameIdentifier>\n    </name>\n    <titleInfo lang=\"eng\" usage=\"primary\">\n      <title>Video of mosaiced Faraday cube of LoTSS-DR2 in the high-latitude outer Galaxy.</title>\n    </titleInfo>\n    <language>\n      <languageTerm type=\"code\" authority=\"iso639-2b\">eng</languageTerm>\n    </language>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"hrv\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">eksperimentalni podaci</genre>\n    <genre authority=\"HRZVO-KR-Vrsta-podataka\" lang=\"eng\" valueURI=\"HRZVO-KR-Vrsta-podataka:3\">experimental data</genre>\n    <genre authority=\"coar\" authorityURI=\"https://vocabularies.coar-repositories.org/resource_types/\" valueURI=\"http://purl.org/coar/resource_type/63NG-B465\">experimental data</genre>\n    <name type=\"corporate\">\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/pbl\">publisher</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">izdavač</roleTerm>\n      </role>\n      <namePart lang=\"hrv\">Institut Ruđer Bošković</namePart>\n      <namePart lang=\"eng\">Ruđer Bošković Institute</namePart>\n    </name>\n    <abstract lang=\"eng\" type=\"primary\">Faraday tomographic cube derived from polarimetric images of LOFAR Two metre Sky Survey data release 2 (LoTTS-DR2) covering 3100 square degrees.</abstract>\n    <subject lang=\"eng\" usage=\"primary\">\n      <topic>ISM: general</topic>\n      <topic>ISM: structure</topic>\n      <topic>ISM: magnetic fields</topic>\n      <topic>radio continuum: ISM</topic>\n      <topic>techniques: polarimetric</topic>\n      <topic>techniques: interferometric</topic>\n    </subject>\n    <originInfo eventType=\"issue\" displayLabel=\"Datum objave\">\n      <dateOther type=\"issued\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <originInfo eventType=\"acceptance\" displayLabel=\"Datum prihvaćanja\">\n      <dateOther type=\"accepted\" encoding=\"iso8601\">2026</dateOther>\n    </originInfo>\n    <abstract type=\"methods\" lang=\"eng\">Erceg et al., 2022: Faraday tomography of LoTSS-DR2 data: I. Faraday moments in the high-latitude outer Galaxy and revealing Loop III in polarisation, Astronomy and Astrophysics, 663, A7</abstract>\n    <subject authority=\"nvzz.hr\" ID=\"1#1.02#1.02.06\">\n      <topic lang=\"hrv\">Prirodne znanosti</topic>\n      <topic lang=\"eng\">Natural Sciences</topic>\n      <topic lang=\"hrv\">Fizika</topic>\n      <topic lang=\"eng\">Physics</topic>\n      <topic lang=\"hrv\">astronomija i astrofizika</topic>\n      <topic lang=\"eng\">Astronomy and Astrophysics</topic>\n    </subject>\n    <relatedItem type=\"constituent\" displayLabel=\"project\">\n      <identifier type=\"local\">3582</identifier>\n      <identifier>IP-2018-01-2889</identifier>\n      <titleInfo lang=\"hrv\">\n        <title>Razumijevanje zračenja na niskim radio frekvencijama: ususret novoj generaciji radio teleskopa</title>\n      </titleInfo>\n      <name type=\"corporate\" authority=\"iso3166\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/jug\">jurisdiction governed</roleTerm>\n        </role>\n        <namePart>HR</namePart>\n      </name>\n      <name type=\"corporate\">\n        <role>\n          <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/fnd\">funder</roleTerm>\n        </role>\n        <namePart displayLabel=\"funder name\">Hrvatska zaklada za znanost</namePart>\n      </name>\n      <note type=\"funding\" displayLabel=\"funder programme\">Research Projects</note>\n      <titleInfo type=\"abbreviated\">\n        <title>LowFreqCRO</title>\n      </titleInfo>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsSupplementedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"arxiv\">arXiv:2203.01351v2</identifier>\n    </relatedItem>\n    <relatedItem displayLabel=\"related object\" otherType=\"IsCitedBy\" otherTypeAuth=\"OpenAIRE\">\n      <identifier type=\"doi\">10.1051/0004-6361/202142244</identifier>\n    </relatedItem>\n    <note type=\"public\" lang=\"hrv\">Ovaj video služi kao dodatak članku Erceg et al., 2022.</note>\n    <note type=\"public\" lang=\"eng\">This video serves as supplementary material for the paper of Erceg et al., 2022.</note>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n    </physicalDescription>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <recordInfo>\n      <recordIdentifier>/mods:2026-03-26T14:46:22+01:00</recordIdentifier>\n      <recordCreationDate encoding=\"iso8601\">2022-05-09T14:29:02+02:00</recordCreationDate>\n      <recordContentSource authority=\"local\">irb</recordContentSource>\n      <recordContentSource>FULIR data</recordContentSource>\n      <recordChangeDate encoding=\"iso8601\">2026-03-26T14:46:22+01:00</recordChangeDate>\n    </recordInfo>\n    <name type=\"personal\">\n      <namePart type=\"given\">Ana</namePart>\n      <namePart type=\"family\">Erceg</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/dtc\">data contributor</roleTerm>\n        <roleTerm type=\"text\" lang=\"hrv\">Djelatnik</roleTerm>\n      </role>\n    </name>\n    <name type=\"personal\">\n      <namePart type=\"given\">Martina</namePart>\n      <namePart type=\"family\">Žugaj</namePart>\n      <role>\n        <roleTerm type=\"text\" authority=\"loc\" authorityURI=\"https://id.loc.gov/vocabulary/relators\" valueURI=\"http://id.loc.gov/vocabulary/relators/edt\">editor</roleTerm>\n        <roleTerm type=\"text\">data editor</roleTerm>\n      </role>\n    </name>\n    <extension>\n      <dabar:kontaktZaCjelovitiTekst>vibor@irb.hr</dabar:kontaktZaCjelovitiTekst>\n    </extension>\n    <genre authority=\"dabar\" type=\"object type\">dataset</genre>\n    <location>\n      <url access=\"object in context\" usage=\"primary\" displayLabel=\"URN:NBN\">https://urn.nsk.hr/urn:nbn:hr:241:716154</url>\n    </location>\n    <identifier type=\"urn\">urn:nbn:hr:241:716154</identifier>\n  </mods>\n  <mods ID=\"FILE0\">\n    <location>\n      <url access=\"primary display\">https://data.fulir.irb.hr/object/irb:106/FILE0</url>\n    </location>\n    <artAbstract/>\n    <physicalDescription>\n      <internetMediaType>application/zip</internetMediaType>\n      <extent>25463309</extent>\n    </physicalDescription>\n    <abstract displayLabel=\"data description\" lang=\"eng\">A video of mosaiced Faraday cube, created using LoTTS-DR2 data.</abstract>\n    <accessCondition type=\"restriction on access\" authority=\"HRZVO-KR-PravaPristupa\">openAccess</accessCondition>\n    <accessCondition type=\"use and reproduction\">http://creativecommons.org/licenses/by-nc-nd/4.0/</accessCondition>\n    <identifier type=\"file\">primary file</identifier>\n  </mods>\n</modsCollection>\n      </metadata>\n    </record>\n  </GetRecord>\n</OAI-PMH>\n"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-type": [
+            "text/xml;charset=UTF-8"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:13:53 GMT"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "vary": [
+            "Accept-Encoding"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:13:52 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 418,
+          "message": "I'm a teapot"
+        },
+        "headers": {
+          "cache-control": [
+            "max-age=0, must-revalidate, no-cache, no-store, private"
+          ],
+          "content-type": [
+            "text/html; charset=utf-8"
+          ],
+          "x-backend-server": [
+            "web-2.dabar"
+          ],
+          "strict-transport-security": [
+            "max-age=31536000; includeSubDomains"
+          ],
+          "referrer-policy": [
+            "strict-origin"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "pragma": [
+            "no-cache"
+          ],
+          "x-frame-options": [
+            "SAMEORIGIN"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "x-xss-protection": [
+            "1; mode=block"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:13:53 GMT"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://data.fulir.irb.hr/object/irb:106/FILE0",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "head",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:13:52 +0000"
+    }
+  ],
+  "recorded_with": "rVCR 0.4.0"
+}

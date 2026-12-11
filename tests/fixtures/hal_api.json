@@ -1,0 +1,250 @@
+{
+  "http_interactions": [
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\n  \"response\":{\n    \"numFound\":1,\n    \"start\":0,\n    \"maxScore\":5.961232,\n    \"numFoundExact\":true,\n    \"docs\":[{\n      \"halId_s\":\"hal-02661316\",\n      \"version_i\":1,\n      \"modifiedDate_tdate\":\"2025-03-21T15:12:17Z\",\n      \"producedDate_tdate\":\"2006-01-01T00:00:00Z\",\n      \"fileMain_s\":\"https://hal.inrae.fr/hal-02661316/document\",\n      \"files_s\":[\"https://hal.inrae.fr/hal-02661316/file/CT2006_Observation_art33.pdf\"],\n      \"fileType_s\":[\"file\"]\n    }]\n  }\n}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "served-by": [
+            "192.168.176.71 D=118432"
+          ],
+          "strict-transport-security": [
+            "max-age=63072000"
+          ],
+          "server": [
+            "Apache/2.4.71 (Debian)"
+          ],
+          "date": [
+            "Thu, 10 Dec 2026 21:00:45 GMT"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "environment": [
+            "production"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Thu, 10 Dec 2026 21:00:45 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\n  \"response\":{\n    \"numFound\":1,\n    \"start\":0,\n    \"maxScore\":5.964997,\n    \"numFoundExact\":true,\n    \"docs\":[{\n      \"halId_s\":\"hal-02661316\",\n      \"version_i\":1,\n      \"modifiedDate_tdate\":\"2025-03-21T15:12:17Z\",\n      \"producedDate_tdate\":\"2006-01-01T00:00:00Z\",\n      \"fileMain_s\":\"https://hal.inrae.fr/hal-02661316/document\",\n      \"files_s\":[\"https://hal.inrae.fr/hal-02661316/file/CT2006_Observation_art33.pdf\"],\n      \"fileType_s\":[\"file\"]\n    }]\n  }\n}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "served-by": [
+            "192.168.176.69 D=156992"
+          ],
+          "environment": [
+            "production"
+          ],
+          "strict-transport-security": [
+            "max-age=63072000"
+          ],
+          "server": [
+            "Apache/2.4.71 (Debian)"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:10:55 GMT"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:10:54 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\n  \"response\":{\n    \"numFound\":1,\n    \"start\":0,\n    \"maxScore\":5.964997,\n    \"numFoundExact\":true,\n    \"docs\":[{\n      \"halId_s\":\"hal-02661316\",\n      \"version_i\":1,\n      \"modifiedDate_tdate\":\"2025-03-21T15:12:17Z\",\n      \"producedDate_tdate\":\"2006-01-01T00:00:00Z\",\n      \"fileMain_s\":\"https://hal.inrae.fr/hal-02661316/document\",\n      \"files_s\":[\"https://hal.inrae.fr/hal-02661316/file/CT2006_Observation_art33.pdf\"],\n      \"fileType_s\":[\"file\"]\n    }]\n  }\n}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "server": [
+            "Apache/2.4.71 (Debian)"
+          ],
+          "served-by": [
+            "192.168.176.70 D=97159"
+          ],
+          "strict-transport-security": [
+            "max-age=63072000"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:11:11 GMT"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "environment": [
+            "production"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:11:10 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\n  \"response\":{\n    \"numFound\":1,\n    \"start\":0,\n    \"maxScore\":5.9616394,\n    \"numFoundExact\":true,\n    \"docs\":[{\n      \"halId_s\":\"hal-02661316\",\n      \"version_i\":1,\n      \"modifiedDate_tdate\":\"2025-03-21T15:12:17Z\",\n      \"producedDate_tdate\":\"2006-01-01T00:00:00Z\",\n      \"fileMain_s\":\"https://hal.inrae.fr/hal-02661316/document\",\n      \"files_s\":[\"https://hal.inrae.fr/hal-02661316/file/CT2006_Observation_art33.pdf\"],\n      \"fileType_s\":[\"file\"]\n    }]\n  }\n}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "strict-transport-security": [
+            "max-age=63072000"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:12:58 GMT"
+          ],
+          "served-by": [
+            "192.168.176.69 D=172210"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "server": [
+            "Apache/2.4.71 (Debian)"
+          ],
+          "environment": [
+            "production"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:12:57 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\n  \"response\":{\n    \"numFound\":1,\n    \"start\":0,\n    \"maxScore\":5.9616394,\n    \"numFoundExact\":true,\n    \"docs\":[{\n      \"halId_s\":\"hal-02661316\",\n      \"version_i\":1,\n      \"modifiedDate_tdate\":\"2025-03-21T15:12:17Z\",\n      \"producedDate_tdate\":\"2006-01-01T00:00:00Z\",\n      \"fileMain_s\":\"https://hal.inrae.fr/hal-02661316/document\",\n      \"files_s\":[\"https://hal.inrae.fr/hal-02661316/file/CT2006_Observation_art33.pdf\"],\n      \"fileType_s\":[\"file\"]\n    }]\n  }\n}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-type": [
+            "application/json; charset=utf-8"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "served-by": [
+            "192.168.176.71 D=144327"
+          ],
+          "environment": [
+            "production"
+          ],
+          "strict-transport-security": [
+            "max-age=63072000"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:13:53 GMT"
+          ],
+          "server": [
+            "Apache/2.4.71 (Debian)"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:13:52 +0000"
+    }
+  ],
+  "recorded_with": "rVCR 0.4.0"
+}

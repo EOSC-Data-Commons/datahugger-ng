@@ -1,0 +1,280 @@
+{
+  "http_interactions": [
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"status\":\"OK\",\"data\":{\"label\":\"Markov_learning.py\",\"restricted\":false,\"version\":1,\"datasetVersionId\":128339,\"dataFile\":{\"id\":3048906,\"persistentId\":\"doi:10.7910/DVN/KBHLOD/DHJ45U\",\"pidURL\":\"https://doi.org/10.7910/DVN/KBHLOD/DHJ45U\",\"filename\":\"Markov_learning.py\",\"contentType\":\"text/x-python-script\",\"friendlyType\":\"Python Source Code\",\"filesize\":31304,\"storageIdentifier\":\"s3://dvn-cloud:15e0cf2c943-e1e45a569ddf\",\"rootDataFileId\":-1,\"md5\":\"8e6ff6e451f66fc14a666907ea24aaf7\",\"checksum\":{\"type\":\"MD5\",\"value\":\"8e6ff6e451f66fc14a666907ea24aaf7\"},\"tabularData\":false,\"creationDate\":\"2017-08-22\",\"publicationDate\":\"2017-08-22\",\"lastUpdateTime\":\"2017-08-23T02:39:35Z\",\"fileAccessRequest\":false}}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-length": [
+            "695"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "access-control-allow-headers": [
+            "Accept, Content-Type, X-Dataverse-key, Range"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "access-control-allow-methods": [
+            "GET, POST, OPTIONS, PUT, DELETE"
+          ],
+          "set-cookie": [
+            "JSESSIONID=1c21f46b0528bb2597e734dd2267; Path=/; Secure; HttpOnly;SameSite=Lax"
+          ],
+          "content-type": [
+            "application/json;charset=UTF-8"
+          ],
+          "access-control-expose-headers": [
+            "Accept-Ranges, Content-Range, Content-Encoding"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "date": [
+            "Thu, 10 Dec 2026 21:00:41 GMT"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://dataverse.harvard.edu/api/files/:persistentId/versions/:latest-published?persistentId=doi%3A10.7910%2FDVN%2FKBHLOD%2FDHJ45U",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Thu, 10 Dec 2026 21:00:41 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"status\":\"OK\",\"data\":{\"label\":\"Markov_learning.py\",\"restricted\":false,\"version\":1,\"datasetVersionId\":128339,\"dataFile\":{\"id\":3048906,\"persistentId\":\"doi:10.7910/DVN/KBHLOD/DHJ45U\",\"pidURL\":\"https://doi.org/10.7910/DVN/KBHLOD/DHJ45U\",\"filename\":\"Markov_learning.py\",\"contentType\":\"text/x-python-script\",\"friendlyType\":\"Python Source Code\",\"filesize\":31304,\"storageIdentifier\":\"s3://dvn-cloud:15e0cf2c943-e1e45a569ddf\",\"rootDataFileId\":-1,\"md5\":\"8e6ff6e451f66fc14a666907ea24aaf7\",\"checksum\":{\"type\":\"MD5\",\"value\":\"8e6ff6e451f66fc14a666907ea24aaf7\"},\"tabularData\":false,\"creationDate\":\"2017-08-22\",\"publicationDate\":\"2017-08-22\",\"lastUpdateTime\":\"2017-08-23T02:39:35Z\",\"fileAccessRequest\":false}}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Fri, 11 Dec 2026 08:10:55 GMT"
+          ],
+          "set-cookie": [
+            "JSESSIONID=427bd91ca52271b83e637725aff4; Path=/; Secure; HttpOnly;SameSite=Lax"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "access-control-allow-methods": [
+            "GET, POST, OPTIONS, PUT, DELETE"
+          ],
+          "access-control-expose-headers": [
+            "Accept-Ranges, Content-Range, Content-Encoding"
+          ],
+          "access-control-allow-headers": [
+            "Accept, Content-Type, X-Dataverse-key, Range"
+          ],
+          "content-length": [
+            "695"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "content-type": [
+            "application/json;charset=UTF-8"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://dataverse.harvard.edu/api/files/:persistentId/versions/:latest-published?persistentId=doi%3A10.7910%2FDVN%2FKBHLOD%2FDHJ45U",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:10:54 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"status\":\"OK\",\"data\":{\"label\":\"Markov_learning.py\",\"restricted\":false,\"version\":1,\"datasetVersionId\":128339,\"dataFile\":{\"id\":3048906,\"persistentId\":\"doi:10.7910/DVN/KBHLOD/DHJ45U\",\"pidURL\":\"https://doi.org/10.7910/DVN/KBHLOD/DHJ45U\",\"filename\":\"Markov_learning.py\",\"contentType\":\"text/x-python-script\",\"friendlyType\":\"Python Source Code\",\"filesize\":31304,\"storageIdentifier\":\"s3://dvn-cloud:15e0cf2c943-e1e45a569ddf\",\"rootDataFileId\":-1,\"md5\":\"8e6ff6e451f66fc14a666907ea24aaf7\",\"checksum\":{\"type\":\"MD5\",\"value\":\"8e6ff6e451f66fc14a666907ea24aaf7\"},\"tabularData\":false,\"creationDate\":\"2017-08-22\",\"publicationDate\":\"2017-08-22\",\"lastUpdateTime\":\"2017-08-23T02:39:35Z\",\"fileAccessRequest\":false}}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "server": [
+            "Apache"
+          ],
+          "access-control-allow-methods": [
+            "GET, POST, OPTIONS, PUT, DELETE"
+          ],
+          "content-type": [
+            "application/json;charset=UTF-8"
+          ],
+          "access-control-expose-headers": [
+            "Accept-Ranges, Content-Range, Content-Encoding"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "content-length": [
+            "695"
+          ],
+          "access-control-allow-headers": [
+            "Accept, Content-Type, X-Dataverse-key, Range"
+          ],
+          "set-cookie": [
+            "JSESSIONID=427fdd3cb7e32c9f710354c2d286; Path=/; Secure; HttpOnly;SameSite=Lax"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:11:12 GMT"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://dataverse.harvard.edu/api/files/:persistentId/versions/:latest-published?persistentId=doi%3A10.7910%2FDVN%2FKBHLOD%2FDHJ45U",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:11:11 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"status\":\"OK\",\"data\":{\"label\":\"Markov_learning.py\",\"restricted\":false,\"version\":1,\"datasetVersionId\":128339,\"dataFile\":{\"id\":3048906,\"persistentId\":\"doi:10.7910/DVN/KBHLOD/DHJ45U\",\"pidURL\":\"https://doi.org/10.7910/DVN/KBHLOD/DHJ45U\",\"filename\":\"Markov_learning.py\",\"contentType\":\"text/x-python-script\",\"friendlyType\":\"Python Source Code\",\"filesize\":31304,\"storageIdentifier\":\"s3://dvn-cloud:15e0cf2c943-e1e45a569ddf\",\"rootDataFileId\":-1,\"md5\":\"8e6ff6e451f66fc14a666907ea24aaf7\",\"checksum\":{\"type\":\"MD5\",\"value\":\"8e6ff6e451f66fc14a666907ea24aaf7\"},\"tabularData\":false,\"creationDate\":\"2017-08-22\",\"publicationDate\":\"2017-08-22\",\"lastUpdateTime\":\"2017-08-23T02:39:35Z\",\"fileAccessRequest\":false}}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "server": [
+            "Apache"
+          ],
+          "content-type": [
+            "application/json;charset=UTF-8"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "set-cookie": [
+            "JSESSIONID=4299c6cffa566811501f86e64929; Path=/; Secure; HttpOnly;SameSite=Lax"
+          ],
+          "access-control-expose-headers": [
+            "Accept-Ranges, Content-Range, Content-Encoding"
+          ],
+          "content-length": [
+            "695"
+          ],
+          "access-control-allow-headers": [
+            "Accept, Content-Type, X-Dataverse-key, Range"
+          ],
+          "access-control-allow-methods": [
+            "GET, POST, OPTIONS, PUT, DELETE"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:12:58 GMT"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://dataverse.harvard.edu/api/files/:persistentId/versions/:latest-published?persistentId=doi%3A10.7910%2FDVN%2FKBHLOD%2FDHJ45U",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:12:57 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"status\":\"OK\",\"data\":{\"label\":\"Markov_learning.py\",\"restricted\":false,\"version\":1,\"datasetVersionId\":128339,\"dataFile\":{\"id\":3048906,\"persistentId\":\"doi:10.7910/DVN/KBHLOD/DHJ45U\",\"pidURL\":\"https://doi.org/10.7910/DVN/KBHLOD/DHJ45U\",\"filename\":\"Markov_learning.py\",\"contentType\":\"text/x-python-script\",\"friendlyType\":\"Python Source Code\",\"filesize\":31304,\"storageIdentifier\":\"s3://dvn-cloud:15e0cf2c943-e1e45a569ddf\",\"rootDataFileId\":-1,\"md5\":\"8e6ff6e451f66fc14a666907ea24aaf7\",\"checksum\":{\"type\":\"MD5\",\"value\":\"8e6ff6e451f66fc14a666907ea24aaf7\"},\"tabularData\":false,\"creationDate\":\"2017-08-22\",\"publicationDate\":\"2017-08-22\",\"lastUpdateTime\":\"2017-08-23T02:39:35Z\",\"fileAccessRequest\":false}}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Fri, 11 Dec 2026 08:13:53 GMT"
+          ],
+          "content-length": [
+            "695"
+          ],
+          "set-cookie": [
+            "JSESSIONID=42a73bb41c2260eb9e76304eb3df; Path=/; Secure; HttpOnly;SameSite=Lax"
+          ],
+          "connection": [
+            "keep-alive"
+          ],
+          "access-control-allow-headers": [
+            "Accept, Content-Type, X-Dataverse-key, Range"
+          ],
+          "server": [
+            "Apache"
+          ],
+          "access-control-expose-headers": [
+            "Accept-Ranges, Content-Range, Content-Encoding"
+          ],
+          "access-control-allow-methods": [
+            "GET, POST, OPTIONS, PUT, DELETE"
+          ],
+          "content-type": [
+            "application/json;charset=UTF-8"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://dataverse.harvard.edu/api/files/:persistentId/versions/:latest-published?persistentId=doi%3A10.7910%2FDVN%2FKBHLOD%2FDHJ45U",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:13:52 +0000"
+    }
+  ],
+  "recorded_with": "rVCR 0.4.0"
+}
