@@ -8,6 +8,7 @@ use std::path::PathBuf;
 use std::str::FromStr;
 use std::sync::atomic::{AtomicUsize, Ordering};
 use std::sync::Arc;
+use std::time::Duration;
 use tokio::sync::Mutex;
 use url::Url;
 
@@ -23,6 +24,7 @@ use datahugger::{
 };
 use exn::{Exn, ResultExt};
 use indicatif::ProgressBar;
+use reqwest::{retry, StatusCode};
 use reqwest_middleware::{ClientBuilder, ClientWithMiddleware};
 use reqwest_vcr::{VCRMiddleware, VCRMode};
 use wiremock::matchers::method;
@@ -140,8 +142,27 @@ async fn dataverse() {
 
 #[tokio::test]
 async fn zenodo() {
+    let retry_policy = retry::for_host("zenodo.org")
+        .max_retries_per_request(3)
+        .classify_fn(|req_rep| match req_rep.status() {
+            Some(StatusCode::TOO_MANY_REQUESTS) => req_rep.retryable(),
+            Some(s) if s.is_server_error() => req_rep.retryable(),
+            _ if req_rep.error().is_some() => req_rep.retryable(),
+            _ => req_rep.success(),
+        });
+
     // use https://zenodo.org/records/17867222
-    let client = vcr_client(reqwest::Client::new(), "zenodo_api");
+    let base_client = reqwest::Client::builder()
+        .user_agent(format!("datahugger-py/{}", env!("CARGO_PKG_VERSION")))
+        .timeout(Duration::from_secs(60))
+        .connect_timeout(Duration::from_secs(60))
+        .read_timeout(Duration::from_secs(60))
+        .retry(retry_policy)
+        .build()
+        .unwrap();
+
+    let client = vcr_client(base_client, "zenodo_api");
+
     let dataset = Dataset::new(Zenodo {
         id: "17867222".to_string(),
     });

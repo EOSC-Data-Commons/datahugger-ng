@@ -4,7 +4,7 @@
       "response": {
         "body": {
           "encoding": null,
-          "string": "{\"enabled\": true, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files\", \"archive\": \"https://zenodo.org/api/records/17867222/files-archive\"}, \"entries\": [{\"created\": \"2025-12-09T13:26:19.135257+00:00\", \"updated\": \"2025-12-09T13:26:19.194479+00:00\", \"mimetype\": \"application/zip\", \"version_id\": \"192a2ddd-d620-44e4-8361-9dc68b4f0154\", \"file_id\": \"734fc96c-e47a-4b9c-9ee8-5660f7b012fe\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/Note15.zip\", \"content\": \"https://zenodo.org/api/records/17867222/files/Note15.zip/content\"}, \"key\": \"Note15.zip\", \"size\": 1489692, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:692bb920f68974a7f93c65de96a42f13\", \"storage_class\": \"L\"}, {\"created\": \"2025-12-09T13:26:19.229997+00:00\", \"updated\": \"2025-12-09T13:26:19.262465+00:00\", \"mimetype\": \"application/pdf\", \"version_id\": \"2cd3b89a-01d3-45e9-b8ac-7d8a49c34e89\", \"file_id\": \"a54ead91-4535-4d37-87f6-01ca841a5f90\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {\"width\": 595, \"height\": 842}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf\", \"content\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf/content\", \"iiif_canvas\": \"https://zenodo.org/api/iiif/record:17867222/canvas/note15_revised.pdf\", \"iiif_base\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf\", \"iiif_info\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/info.json\", \"iiif_api\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/full/full/0/default.png\"}, \"key\": \"note15_revised.pdf\", \"size\": 212511, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:a83ddfed231c7cb66cbb94074eeddc7b\", \"storage_class\": \"L\"}], \"default_preview\": \"note15_revised.pdf\", \"order\": []}"
+          "string": "{\"enabled\": true, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files\"}, \"entries\": [{\"created\": \"2025-12-09T13:26:19.135257+00:00\", \"updated\": \"2025-12-09T13:26:19.194479+00:00\", \"mimetype\": \"application/zip\", \"version_id\": \"192a2ddd-d620-44e4-8361-9dc68b4f0154\", \"file_id\": \"734fc96c-e47a-4b9c-9ee8-5660f7b012fe\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/Note15.zip\", \"content\": \"https://zenodo.org/api/records/17867222/files/Note15.zip/content\", \"container\": \"https://zenodo.org/api/records/17867222/files/Note15.zip/container\"}, \"key\": \"Note15.zip\", \"size\": 1489692, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:692bb920f68974a7f93c65de96a42f13\", \"storage_class\": \"L\"}, {\"created\": \"2025-12-09T13:26:19.229997+00:00\", \"updated\": \"2025-12-09T13:26:19.262465+00:00\", \"mimetype\": \"application/pdf\", \"version_id\": \"2cd3b89a-01d3-45e9-b8ac-7d8a49c34e89\", \"file_id\": \"a54ead91-4535-4d37-87f6-01ca841a5f90\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {\"width\": 595, \"height\": 842}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf\", \"content\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf/content\", \"iiif_canvas\": \"https://zenodo.org/api/iiif/record:17867222/canvas/note15_revised.pdf\", \"iiif_base\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf\", \"iiif_info\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/info.json\", \"iiif_api\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/full/full/0/default.png\"}, \"key\": \"note15_revised.pdf\", \"size\": 212511, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:a83ddfed231c7cb66cbb94074eeddc7b\", \"storage_class\": \"L\"}], \"default_preview\": \"note15_revised.pdf\", \"order\": []}"
         },
         "http_version": "1.1",
         "status": {
@@ -12,62 +12,59 @@
           "message": "OK"
         },
         "headers": {
-          "content-security-policy": [
-            "default-src 'self' fonts.googleapis.com *.gstatic.com data: 'unsafe-inline' 'unsafe-eval' blob: zenodo-broker.web.cern.ch zenodo-broker-qa.web.cern.ch maxcdn.bootstrapcdn.com cdnjs.cloudflare.com ajax.googleapis.com webanalytics.web.cern.ch"
+          "x-ratelimit-remaining": [
+            "132"
+          ],
+          "x-content-type-options": [
+            "nosniff"
           ],
           "access-control-allow-origin": [
             "*"
           ],
-          "x-ratelimit-remaining": [
-            "132"
-          ],
-          "date": [
-            "Fri, 05 Jun 2026 09:45:24 GMT"
+          "content-length": [
+            "1943"
           ],
           "x-frame-options": [
             "sameorigin"
           ],
-          "x-source": [
-            "api"
-          ],
-          "server": [
-            "nginx"
-          ],
-          "content-type": [
-            "application/json"
-          ],
-          "permissions-policy": [
-            "interest-cohort=()"
+          "content-security-policy": [
+            "default-src 'self' fonts.googleapis.com *.gstatic.com data: 'unsafe-inline' 'unsafe-eval' blob: zenodo-broker.web.cern.ch zenodo-broker-qa.web.cern.ch maxcdn.bootstrapcdn.com cdnjs.cloudflare.com ajax.googleapis.com webanalytics.web.cern.ch"
           ],
           "vary": [
             "Accept-Encoding"
           ],
+          "access-control-expose-headers": [
+            "Content-Type, ETag, Link, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset"
+          ],
           "x-ratelimit-limit": [
             "133"
           ],
-          "content-length": [
-            "1928"
+          "x-ratelimit-reset": [
+            "1797418908"
+          ],
+          "x-source": [
+            "api"
           ],
           "x-xss-protection": [
             "1; mode=block"
           ],
+          "date": [
+            "Wed, 16 Dec 2026 11:00:47 GMT"
+          ],
+          "content-type": [
+            "application/json"
+          ],
+          "server": [
+            "nginx"
+          ],
           "strict-transport-security": [
             "max-age=31556926; includeSubDomains"
-          ],
-          "x-ratelimit-reset": [
-            "1780652785"
-          ],
-          "access-control-expose-headers": [
-            "Content-Type, ETag, Link, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset"
           ],
           "retry-after": [
             "60"
           ],
           "referrer-policy": [
             "strict-origin-when-cross-origin"
-          ],
-          "x-content-type-options": [
-            "nosniff"
           ]
         }
       },
@@ -80,13 +77,13 @@
         "method": "get",
         "headers": {}
       },
-      "recorded_at": "Fri, 5 Jun 2026 09:45:24 +0000"
+      "recorded_at": "Wed, 16 Dec 2026 11:00:47 +0000"
     },
     {
       "response": {
         "body": {
           "encoding": null,
-          "string": "{\"enabled\": true, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files\", \"archive\": \"https://zenodo.org/api/records/17867222/files-archive\"}, \"entries\": [{\"created\": \"2025-12-09T13:26:19.135257+00:00\", \"updated\": \"2025-12-09T13:26:19.194479+00:00\", \"mimetype\": \"application/zip\", \"version_id\": \"192a2ddd-d620-44e4-8361-9dc68b4f0154\", \"file_id\": \"734fc96c-e47a-4b9c-9ee8-5660f7b012fe\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/Note15.zip\", \"content\": \"https://zenodo.org/api/records/17867222/files/Note15.zip/content\"}, \"key\": \"Note15.zip\", \"size\": 1489692, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:692bb920f68974a7f93c65de96a42f13\", \"storage_class\": \"L\"}, {\"created\": \"2025-12-09T13:26:19.229997+00:00\", \"updated\": \"2025-12-09T13:26:19.262465+00:00\", \"mimetype\": \"application/pdf\", \"version_id\": \"2cd3b89a-01d3-45e9-b8ac-7d8a49c34e89\", \"file_id\": \"a54ead91-4535-4d37-87f6-01ca841a5f90\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {\"width\": 595, \"height\": 842}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf\", \"content\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf/content\", \"iiif_canvas\": \"https://zenodo.org/api/iiif/record:17867222/canvas/note15_revised.pdf\", \"iiif_base\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf\", \"iiif_info\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/info.json\", \"iiif_api\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/full/full/0/default.png\"}, \"key\": \"note15_revised.pdf\", \"size\": 212511, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:a83ddfed231c7cb66cbb94074eeddc7b\", \"storage_class\": \"L\"}], \"default_preview\": \"note15_revised.pdf\", \"order\": []}"
+          "string": "{\"enabled\": true, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files\"}, \"entries\": [{\"created\": \"2025-12-09T13:26:19.135257+00:00\", \"updated\": \"2025-12-09T13:26:19.194479+00:00\", \"mimetype\": \"application/zip\", \"version_id\": \"192a2ddd-d620-44e4-8361-9dc68b4f0154\", \"file_id\": \"734fc96c-e47a-4b9c-9ee8-5660f7b012fe\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/Note15.zip\", \"content\": \"https://zenodo.org/api/records/17867222/files/Note15.zip/content\", \"container\": \"https://zenodo.org/api/records/17867222/files/Note15.zip/container\"}, \"key\": \"Note15.zip\", \"size\": 1489692, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:692bb920f68974a7f93c65de96a42f13\", \"storage_class\": \"L\"}, {\"created\": \"2025-12-09T13:26:19.229997+00:00\", \"updated\": \"2025-12-09T13:26:19.262465+00:00\", \"mimetype\": \"application/pdf\", \"version_id\": \"2cd3b89a-01d3-45e9-b8ac-7d8a49c34e89\", \"file_id\": \"a54ead91-4535-4d37-87f6-01ca841a5f90\", \"bucket_id\": \"7347ca0b-23e3-438c-be68-0d5d1e2cece5\", \"metadata\": {\"width\": 595, \"height\": 842}, \"access\": {\"hidden\": false}, \"links\": {\"self\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf\", \"content\": \"https://zenodo.org/api/records/17867222/files/note15_revised.pdf/content\", \"iiif_canvas\": \"https://zenodo.org/api/iiif/record:17867222/canvas/note15_revised.pdf\", \"iiif_base\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf\", \"iiif_info\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/info.json\", \"iiif_api\": \"https://zenodo.org/api/iiif/record:17867222:note15_revised.pdf/full/full/0/default.png\"}, \"key\": \"note15_revised.pdf\", \"size\": 212511, \"transfer\": {\"type\": \"L\"}, \"status\": \"completed\", \"checksum\": \"md5:a83ddfed231c7cb66cbb94074eeddc7b\", \"storage_class\": \"L\"}], \"default_preview\": \"note15_revised.pdf\", \"order\": []}"
         },
         "http_version": "1.1",
         "status": {
@@ -94,99 +91,59 @@
           "message": "OK"
         },
         "headers": {
-          "x-ratelimit-reset": [
-            "1780652785"
-          ],
-          "server": [
-            "nginx"
-          ],
-          "x-frame-options": [
-            "sameorigin"
-          ],
-          "permissions-policy": [
-            "interest-cohort=()"
-          ],
-          "x-content-type-options": [
-            "nosniff"
-          ],
-          "retry-after": [
-            "52"
-          ],
-          "access-control-allow-origin": [
-            "*"
-          ],
-          "strict-transport-security": [
-            "max-age=31556926; includeSubDomains"
-          ],
-          "x-ratelimit-limit": [
-            "133"
-          ],
-          "x-source": [
-            "api"
-          ],
-          "content-length": [
-            "1928"
-          ],
-          "content-security-policy": [
-            "default-src 'self' fonts.googleapis.com *.gstatic.com data: 'unsafe-inline' 'unsafe-eval' blob: zenodo-broker.web.cern.ch zenodo-broker-qa.web.cern.ch maxcdn.bootstrapcdn.com cdnjs.cloudflare.com ajax.googleapis.com webanalytics.web.cern.ch"
+          "x-ratelimit-remaining": [
+            "132"
           ],
           "vary": [
             "Accept-Encoding"
           ],
-          "referrer-policy": [
-            "strict-origin-when-cross-origin"
+          "content-type": [
+            "application/json"
+          ],
+          "access-control-allow-origin": [
+            "*"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "date": [
+            "Wed, 16 Dec 2026 11:08:51 GMT"
           ],
           "x-xss-protection": [
             "1; mode=block"
           ],
-          "date": [
-            "Fri, 05 Jun 2026 09:45:32 GMT"
+          "server": [
+            "nginx"
           ],
-          "content-type": [
-            "application/json"
+          "x-ratelimit-reset": [
+            "1797419392"
           ],
-          "x-ratelimit-remaining": [
-            "131"
+          "x-frame-options": [
+            "sameorigin"
+          ],
+          "strict-transport-security": [
+            "max-age=31556926; includeSubDomains"
+          ],
+          "x-source": [
+            "api"
           ],
           "access-control-expose-headers": [
             "Content-Type, ETag, Link, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset"
-          ]
-        }
-      },
-      "request": {
-        "uri": "https://zenodo.org/api/records/17867222/files",
-        "body": {
-          "encoding": null,
-          "string": ""
-        },
-        "method": "get",
-        "headers": {}
-      },
-      "recorded_at": "Fri, 5 Jun 2026 09:45:32 +0000"
-    },
-    {
-      "response": {
-        "body": {
-          "encoding": null,
-          "string": "\n          <html>\n          <head><title>403 Forbidden</title></head>\n          <body style=\"max-width: 600px; margin: 40px auto; padding: 0 20px; line-height: 1.6;\">\n          <h1>403 Forbidden</h1>\n          <hr>\n          <p>Access to this resource has been restricted due to unusual traffic from your network.</p>\n          <p>If you believe this is a mistake, please <a href=\"/support?ref=9ecb30cfa5e7b4c88724e170cdab9c90&category=problem-report\">contact our support line</a> and we will look into your request.</p>\n          <p>\n          <strong>Reference:</strong> <code>9ecb30cfa5e7b4c88724e170cdab9c90</code><br>\n          <strong>Timestamp:</strong> <code>2026-12-11T09:10:55+01:00</code><br>\n          </p>\n          </body>\n          </html>\n        "
-        },
-        "http_version": "1.1",
-        "status": {
-          "code": 403,
-          "message": "Forbidden"
-        },
-        "headers": {
-          "date": [
-            "Fri, 11 Dec 2026 08:10:55 GMT"
           ],
-          "server": [
-            "nginx"
+          "x-ratelimit-limit": [
+            "133"
           ],
-          "content-type": [
-            "text/html; charset=utf-8"
+          "content-security-policy": [
+            "default-src 'self' fonts.googleapis.com *.gstatic.com data: 'unsafe-inline' 'unsafe-eval' blob: zenodo-broker.web.cern.ch zenodo-broker-qa.web.cern.ch maxcdn.bootstrapcdn.com cdnjs.cloudflare.com ajax.googleapis.com webanalytics.web.cern.ch"
+          ],
+          "retry-after": [
+            "60"
           ],
           "content-length": [
-            "763"
+            "1943"
+          ],
+          "referrer-policy": [
+            "strict-origin-when-cross-origin"
           ]
         }
       },
@@ -199,81 +156,7 @@
         "method": "get",
         "headers": {}
       },
-      "recorded_at": "Fri, 11 Dec 2026 08:10:54 +0000"
-    },
-    {
-      "response": {
-        "body": {
-          "encoding": null,
-          "string": "\n          <html>\n          <head><title>403 Forbidden</title></head>\n          <body style=\"max-width: 600px; margin: 40px auto; padding: 0 20px; line-height: 1.6;\">\n          <h1>403 Forbidden</h1>\n          <hr>\n          <p>Access to this resource has been restricted due to unusual traffic from your network.</p>\n          <p>If you believe this is a mistake, please <a href=\"/support?ref=4c0f429f3f10ee2fe2533117616f3070&category=problem-report\">contact our support line</a> and we will look into your request.</p>\n          <p>\n          <strong>Reference:</strong> <code>4c0f429f3f10ee2fe2533117616f3070</code><br>\n          <strong>Timestamp:</strong> <code>2026-12-11T09:11:11+01:00</code><br>\n          </p>\n          </body>\n          </html>\n        "
-        },
-        "http_version": "1.1",
-        "status": {
-          "code": 403,
-          "message": "Forbidden"
-        },
-        "headers": {
-          "content-type": [
-            "text/html; charset=utf-8"
-          ],
-          "content-length": [
-            "763"
-          ],
-          "date": [
-            "Fri, 11 Dec 2026 08:11:11 GMT"
-          ],
-          "server": [
-            "nginx"
-          ]
-        }
-      },
-      "request": {
-        "uri": "https://zenodo.org/api/records/17867222/files",
-        "body": {
-          "encoding": null,
-          "string": ""
-        },
-        "method": "get",
-        "headers": {}
-      },
-      "recorded_at": "Fri, 11 Dec 2026 08:11:10 +0000"
-    },
-    {
-      "response": {
-        "body": {
-          "encoding": null,
-          "string": "\n          <html>\n          <head><title>403 Forbidden</title></head>\n          <body style=\"max-width: 600px; margin: 40px auto; padding: 0 20px; line-height: 1.6;\">\n          <h1>403 Forbidden</h1>\n          <hr>\n          <p>Access to this resource has been restricted due to unusual traffic from your network.</p>\n          <p>If you believe this is a mistake, please <a href=\"/support?ref=c201bc65b375f624e671801d2bfa8af6&category=problem-report\">contact our support line</a> and we will look into your request.</p>\n          <p>\n          <strong>Reference:</strong> <code>c201bc65b375f624e671801d2bfa8af6</code><br>\n          <strong>Timestamp:</strong> <code>2026-12-11T09:12:58+01:00</code><br>\n          </p>\n          </body>\n          </html>\n        "
-        },
-        "http_version": "1.1",
-        "status": {
-          "code": 403,
-          "message": "Forbidden"
-        },
-        "headers": {
-          "date": [
-            "Fri, 11 Dec 2026 08:12:58 GMT"
-          ],
-          "content-length": [
-            "763"
-          ],
-          "server": [
-            "nginx"
-          ],
-          "content-type": [
-            "text/html; charset=utf-8"
-          ]
-        }
-      },
-      "request": {
-        "uri": "https://zenodo.org/api/records/17867222/files",
-        "body": {
-          "encoding": null,
-          "string": ""
-        },
-        "method": "get",
-        "headers": {}
-      },
-      "recorded_at": "Fri, 11 Dec 2026 08:12:56 +0000"
+      "recorded_at": "Wed, 16 Dec 2026 11:08:51 +0000"
     }
   ],
   "recorded_with": "rVCR 0.4.0"
