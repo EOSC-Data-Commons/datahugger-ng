@@ -106,16 +106,18 @@ fn build_client(builder: InnerClientBuilder) -> PyResult<ClientWithMiddleware> {
     let client = builder
         .build()
         .map_err(|err| PyRuntimeError::new_err(format!("http client fail: {err}")))?;
-    let mut builder = ClientBuilder::new(client);
+    let builder = ClientBuilder::new(client);
 
-    if let Ok(fixture) = std::env::var("DATAHUGGER_VCR_FIXTURE") {
+    let builder = if let Ok(fixture) = std::env::var("DATAHUGGER_VCR_FIXTURE") {
         let middleware = VCRMiddleware::try_from(PathBuf::from(fixture))
             .map_err(|err| PyRuntimeError::new_err(format!("failed to create VCR middleware: {err}")))?
             .with_search(VCRReplaySearch::SearchAll)
             // Cassettes recorded by the Rust tests intentionally omit headers.
             .with_modify_request(|request| request.headers.clear());
-        builder = builder.with(middleware);
-    }
+        builder.with(middleware)
+    } else {
+        builder
+    };
 
     Ok(builder.build())
 }
