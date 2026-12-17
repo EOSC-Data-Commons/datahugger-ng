@@ -370,6 +370,9 @@ Subsequent test runs without `VCR_RECORD` will replay these recorded fixtures in
 
 To keep the recorded data in sync with the API (since deterministic results cannot always be guaranteed, even if the data repository aims to provide them), we re-record the fixtures by running `VCR_RECORD=1` for every minor release.
 
+The Python test suite shares the same cassettes in `tests/fixtures`.
+
+To run the Python tests locally, build the extension with `maturin develop` (the VCR replay middleware is always compiled into the Python bindings, so no extra feature flag is needed).
 
 ### Make new Release
 

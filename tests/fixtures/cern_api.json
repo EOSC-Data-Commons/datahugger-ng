@@ -1,0 +1,175 @@
+{
+  "http_interactions": [
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"metadata\":{\n  \"_files\": [\n    {\n      \"availability\": \"online\",\n      \"bucket\": \"test-bucket\",\n      \"checksum\": \"adler32:a4254061\",\n      \"file_id\": \"cern-test-file\",\n      \"key\": \"example.txt\",\n      \"size\": 1,\n      \"tags\": {},\n      \"uri\": \"root://eospublic.cern.ch//eos/opendata/example.txt\",\n      \"version_id\": \"test-version\"\n    }\n  ]\n}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-type": [
+            "application/json"
+          ],
+          "date": [
+            "Thu, 10 Dec 2026 21:00:37 GMT"
+          ],
+          "content-length": [
+            "347"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://opendata.cern.ch/api/records/82204",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Thu, 10 Dec 2026 21:00:37 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"metadata\":{\n  \"_files\": [\n    {\n      \"availability\": \"online\",\n      \"bucket\": \"test-bucket\",\n      \"checksum\": \"adler32:a4254061\",\n      \"file_id\": \"cern-test-file\",\n      \"key\": \"example.txt\",\n      \"size\": 1,\n      \"tags\": {},\n      \"uri\": \"root://eospublic.cern.ch//eos/opendata/example.txt\",\n      \"version_id\": \"test-version\"\n    }\n  ]\n}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Fri, 11 Dec 2026 08:10:54 GMT"
+          ],
+          "content-length": [
+            "347"
+          ],
+          "content-type": [
+            "application/json"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://opendata.cern.ch/api/records/82204",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:10:54 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"metadata\":{\n  \"_files\": [\n    {\n      \"availability\": \"online\",\n      \"bucket\": \"test-bucket\",\n      \"checksum\": \"adler32:a4254061\",\n      \"file_id\": \"cern-test-file\",\n      \"key\": \"example.txt\",\n      \"size\": 1,\n      \"tags\": {},\n      \"uri\": \"root://eospublic.cern.ch//eos/opendata/example.txt\",\n      \"version_id\": \"test-version\"\n    }\n  ]\n}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Fri, 11 Dec 2026 08:11:10 GMT"
+          ],
+          "content-length": [
+            "347"
+          ],
+          "content-type": [
+            "application/json"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://opendata.cern.ch/api/records/82204",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:11:10 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"metadata\":{\n  \"_files\": [\n    {\n      \"availability\": \"online\",\n      \"bucket\": \"test-bucket\",\n      \"checksum\": \"adler32:a4254061\",\n      \"file_id\": \"cern-test-file\",\n      \"key\": \"example.txt\",\n      \"size\": 1,\n      \"tags\": {},\n      \"uri\": \"root://eospublic.cern.ch//eos/opendata/example.txt\",\n      \"version_id\": \"test-version\"\n    }\n  ]\n}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Fri, 11 Dec 2026 08:12:56 GMT"
+          ],
+          "content-length": [
+            "347"
+          ],
+          "content-type": [
+            "application/json"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://opendata.cern.ch/api/records/82204",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:12:56 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"metadata\":{\n  \"_files\": [\n    {\n      \"availability\": \"online\",\n      \"bucket\": \"test-bucket\",\n      \"checksum\": \"adler32:a4254061\",\n      \"file_id\": \"cern-test-file\",\n      \"key\": \"example.txt\",\n      \"size\": 1,\n      \"tags\": {},\n      \"uri\": \"root://eospublic.cern.ch//eos/opendata/example.txt\",\n      \"version_id\": \"test-version\"\n    }\n  ]\n}}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-type": [
+            "application/json"
+          ],
+          "content-length": [
+            "347"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:13:51 GMT"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://opendata.cern.ch/api/records/82204",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:13:51 +0000"
+    }
+  ],
+  "recorded_with": "rVCR 0.4.0"
+}

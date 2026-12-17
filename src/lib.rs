@@ -20,6 +20,8 @@ mod resolver;
 pub use crate::resolver::dabar_dataset_resolve;
 pub use crate::resolver::resolve;
 pub use crate::resolver::resolve_doi_to_url;
+pub use crate::resolver::resolve_doi_to_url_with_client;
+pub use crate::resolver::resolve_with_client;
 
 pub mod crawler;
 pub use crawler::crawl;

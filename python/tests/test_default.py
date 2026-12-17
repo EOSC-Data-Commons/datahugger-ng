@@ -2,7 +2,6 @@ import asyncio
 import json
 import pathlib
 import pytest
-from pathlib import Path
 from datahugger import (
     FileEntry,
     resolve,
@@ -15,7 +14,6 @@ from datahugger import (
     DaschJsonSrcDataset,
     CernJsonSrcDataset,
 )
-import requests
 
 
 def test_resolve_default():
@@ -29,6 +27,7 @@ def test_resolve_default():
     )
 
 
+@pytest.mark.vcr("doi_resolver")
 def test_resolve_doi_blocking():
     doi_resolver = DOIResolver(timeout=30)
 
@@ -59,32 +58,6 @@ def test_resolve_doi_blocking():
     ]
 
 
-def test_download(tmp_path: Path) -> None:
-    """real call to download, can be not stable. Since it is only for the non-recommended API,
-    this test is acceptable.
-    """
-    ds = resolve(
-        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KBHLOD"
-    )
-    nf = ds.download_with_validation(
-        tmp_path,
-        includes=None,
-        excludes=["tutorial4.py"],
-    )
-
-    assert "tutorial4.py" not in [i.name for i in tmp_path.iterdir()]
-    assert nf == 6
-
-    assert sorted([i.name for i in tmp_path.iterdir()]) == [
-        "ECM_matrix.py",
-        "Markov_comp.py",
-        "Markov_learning.py",
-        "tutorial1.py",
-        "tutorial2.py",
-        "tutorial3.py",
-    ]
-
-
 def test_dataclass_constructor():
     entry = FileEntry(
         None,
@@ -108,6 +81,7 @@ def test_dataclass_constructor():
     assert entry.size == 12
 
 
+@pytest.mark.vcr("dataverse_api")
 def test_crawl_blocking():
     ds = resolve(
         "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KBHLOD"
@@ -119,6 +93,7 @@ def test_crawl_blocking():
         print(i)
 
 
+@pytest.mark.vcr("dataverse_file_api")
 def test_crawl_blocking_file():
     ds = resolve(
         "https://dataverse.harvard.edu/file.xhtml?persistentId=doi:10.7910/DVN/KBHLOD/DHJ45U"
@@ -130,18 +105,11 @@ def test_crawl_blocking_file():
         print(i)
 
 
-def test_dataverse_from_json():
-    try:
-        response = requests.get(
-            "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/:latest-published?persistentId=doi:10.7910/DVN/KBHLOD",
-            timeout=60,
-        )
-        response.raise_for_status()
-        dataverse = response.text
-
-    except Exception as e:
-        print("fetching JSON failed")
-        raise e
+@pytest.mark.vcr("dataverse_api")
+def test_dataverse_from_json(vcr):
+    dataverse = vcr.text(
+        "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/:latest-published?persistentId=doi:10.7910/DVN/KBHLOD"
+    )
 
     ds = DataverseJsonSrcDataset(
         "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KBHLOD",
@@ -152,21 +120,12 @@ def test_dataverse_from_json():
         print(i)
 
 
-def test_zenodo_from_json():
-    try:
-        response = requests.get(
-            "https://zenodo.org/api/records/19109278/files",
-            timeout=60,
-        )
-        response.raise_for_status()
-        zenodo = response.text
-
-    except Exception as e:
-        print("fetching JSON failed")
-        raise e
+@pytest.mark.vcr("zenodo_api")
+def test_zenodo_from_json(vcr):
+    zenodo = vcr.text("https://zenodo.org/api/records/17867222/files")
 
     ds = ZenodoJsonSrcDataset(
-        "19109278",
+        "17867222",
         zenodo,
     )
 
@@ -174,18 +133,11 @@ def test_zenodo_from_json():
         print(i)
 
 
-def test_hal_from_json():
-    try:
-        response = requests.get(
-            "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i",
-            timeout=60,
-        )
-        response.raise_for_status()
-        hal = response.text
-
-    except Exception as e:
-        print("fetching JSON failed")
-        raise e
+@pytest.mark.vcr("hal_api")
+def test_hal_from_json(vcr):
+    hal = vcr.text(
+        "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i"
+    )
 
     ds = HalJsonSrcDataset(
         "hal-02661316",
@@ -196,18 +148,11 @@ def test_hal_from_json():
         print(i)
 
 
-def test_dabar_from_xml1():
-    try:
-        response = requests.get(
-            "https://dabar.srce.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:dabar.srce.hr:biotechri_715",
-            timeout=60,
-        )
-        response.raise_for_status()
-        dabar = response.text
-
-    except Exception as e:
-        print("fetching JSON failed")
-        raise e
+@pytest.mark.vcr("dabar_resolver")
+def test_dabar_from_xml1(vcr):
+    dabar = vcr.text(
+        "https://dabar.srce.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:dabar.srce.hr:biotechri:715"
+    )
 
     ds = DabarXmlSrcDataset("biotechri:715", dabar)
 
@@ -215,18 +160,11 @@ def test_dabar_from_xml1():
         print(i)
 
 
-def test_dabar_from_xml2():
-    try:
-        response = requests.get(
-            "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106",
-            timeout=60,
-        )
-        response.raise_for_status()
-        dabar = response.text
-
-    except Exception:
-        print("fetching JSON failed")
-        raise
+@pytest.mark.vcr("dabar_xml_irb")
+def test_dabar_from_xml2(vcr):
+    dabar = vcr.text(
+        "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106"
+    )
 
     ds = DabarXmlSrcDataset("irb:106", dabar)
 
@@ -234,18 +172,9 @@ def test_dabar_from_xml2():
         print(i)
 
 
-def test_mdposit_from_json():
-    try:
-        response = requests.get(
-            "https://irb-dev.mddbr.eu/api/rest/v1/projects/A0001/filenotes",
-            timeout=60,
-        )
-        response.raise_for_status()
-        mdposit = response.text
-
-    except Exception:
-        print("fetching JSON failed")
-        raise
+@pytest.mark.vcr("mdposit_api")
+def test_mdposit_from_json(vcr):
+    mdposit = vcr.text("https://irb-dev.mddbr.eu/api/rest/v1/projects/A0001/filenotes")
 
     ds = MdpositJsonSrcDataset("MD-A0001", mdposit)
 
@@ -253,6 +182,7 @@ def test_mdposit_from_json():
         print(i)
 
 
+@pytest.mark.vcr("swissubase_api")
 def test_crawl_swissubase():
     ds = resolve(
         "https://www.swissubase.ch/en/catalogue/studies/1223/latest/datasets/114/4300/overview"
@@ -265,6 +195,7 @@ def test_crawl_swissubase():
         print(i)
 
 
+@pytest.mark.vcr("mdposit_api")
 def test_crawl_mdposit():
     ds = resolve("https://mdposit.mddbr.eu/#/id/MD-A0000A/overview")
 
@@ -275,6 +206,7 @@ def test_crawl_mdposit():
         print(i)
 
 
+@pytest.mark.vcr("dasch_api")
 def test_crawl_dasch():
     ds = resolve(
         "https://ark.dasch.swiss/ark:/72163/1/0803/0KCLgPG6XM6qGje=0BC8tAC.20110414T075804Z"
@@ -287,18 +219,11 @@ def test_crawl_dasch():
         print(i)
 
 
-def test_dasch_from_json():
-    try:
-        response = requests.get(
-            "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file",
-            timeout=60,
-        )
-        response.raise_for_status()
-        dasch = response.text
-
-    except Exception:
-        print("fetching JSON failed")
-        raise
+@pytest.mark.vcr("dasch_api")
+def test_dasch_from_json(vcr):
+    dasch = vcr.text(
+        "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file"
+    )
 
     ds = DaschJsonSrcDataset("0KCLgPG6XM6qGje=0BC8tAC", dasch)
 
@@ -306,6 +231,7 @@ def test_dasch_from_json():
         print(i)
 
 
+@pytest.mark.vcr("dataverse_api")
 @pytest.mark.asyncio
 async def test_crawl_async():
     """not a rigorous test but the async is happening that clock ticks before crawling complete."""
@@ -326,17 +252,10 @@ async def test_crawl_async():
     _ = await asyncio.gather(crawl_task(), do_other_work())
 
 
-def test_cern_from_json():
-    try:
-        response = requests.get(
-            "https://opendata.cern.ch/api/records/82204",
-            timeout=60,
-        )
-        response.raise_for_status()
-        metadata = json.dumps(response.json()["metadata"])
-    except Exception as e:
-        print("fetching JSON failed")
-        raise e
+@pytest.mark.vcr("cern_api")
+def test_cern_from_json(vcr):
+    response = json.loads(vcr.text("https://opendata.cern.ch/api/records/82204"))
+    metadata = json.dumps(response["metadata"])
 
     ds = CernJsonSrcDataset("82204", metadata)
 

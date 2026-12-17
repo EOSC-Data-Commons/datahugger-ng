@@ -1,0 +1,250 @@
+{
+  "http_interactions": [
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"fileId\":\"0KCLgPG6XM6qGje=0BC8tAC\",\"fileName\":\"IBB_1_002755521_0003_r.tif\",\"downloadUrl\":\"https://ingest.dasch.swiss/projects/0803/assets/FflLccxf2wl-E6QygeFGQEB/original\",\"fileSize\":57182934,\"checksum\":\"761fd760df73ad92178cb386ca831a73c4bc34caeaa5aee7d23bac412ee69273\",\"checksumAlgorithm\":\"SHA-256\",\"mimeType\":\"image/tiff\",\"version\":1,\"dateCreated\":\"2011-04-14T07:58:04Z\",\"dateModified\":\"2011-04-14T07:58:04Z\"}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "tracestate": [
+            ""
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "content-security-policy": [
+            "base-uri 'self'; object-src 'none'"
+          ],
+          "date": [
+            "Thu, 10 Dec 2026 21:00:38 GMT"
+          ],
+          "content-type": [
+            "application/json"
+          ],
+          "traceparent": [
+            "00-eb0654959dadcaa492461ebf01b81fe3-f106e5f2bbfa1d2f-01"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "vary": [
+            "accept-encoding"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Thu, 10 Dec 2026 21:00:38 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"fileId\":\"0KCLgPG6XM6qGje=0BC8tAC\",\"fileName\":\"IBB_1_002755521_0003_r.tif\",\"downloadUrl\":\"https://ingest.dasch.swiss/projects/0803/assets/FflLccxf2wl-E6QygeFGQEB/original\",\"fileSize\":57182934,\"checksum\":\"761fd760df73ad92178cb386ca831a73c4bc34caeaa5aee7d23bac412ee69273\",\"checksumAlgorithm\":\"SHA-256\",\"mimeType\":\"image/tiff\",\"version\":1,\"dateCreated\":\"2011-04-14T07:58:04Z\",\"dateModified\":\"2011-04-14T07:58:04Z\"}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "traceparent": [
+            "00-eb0723c5b7b6cc0a48c4debaf12a968b-aee40ea3b2d6520d-01"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:10:55 GMT"
+          ],
+          "content-type": [
+            "application/json"
+          ],
+          "vary": [
+            "accept-encoding"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "tracestate": [
+            ""
+          ],
+          "content-security-policy": [
+            "base-uri 'self'; object-src 'none'"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:10:54 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"fileId\":\"0KCLgPG6XM6qGje=0BC8tAC\",\"fileName\":\"IBB_1_002755521_0003_r.tif\",\"downloadUrl\":\"https://ingest.dasch.swiss/projects/0803/assets/FflLccxf2wl-E6QygeFGQEB/original\",\"fileSize\":57182934,\"checksum\":\"761fd760df73ad92178cb386ca831a73c4bc34caeaa5aee7d23bac412ee69273\",\"checksumAlgorithm\":\"SHA-256\",\"mimeType\":\"image/tiff\",\"version\":1,\"dateCreated\":\"2011-04-14T07:58:04Z\",\"dateModified\":\"2011-04-14T07:58:04Z\"}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "date": [
+            "Fri, 11 Dec 2026 08:11:11 GMT"
+          ],
+          "content-type": [
+            "application/json"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "content-security-policy": [
+            "base-uri 'self'; object-src 'none'"
+          ],
+          "traceparent": [
+            "00-b8400e989cfc255e3a7dc1e210b5594f-14d176aa569a7a65-01"
+          ],
+          "vary": [
+            "accept-encoding"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "tracestate": [
+            ""
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:11:10 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"fileId\":\"0KCLgPG6XM6qGje=0BC8tAC\",\"fileName\":\"IBB_1_002755521_0003_r.tif\",\"downloadUrl\":\"https://ingest.dasch.swiss/projects/0803/assets/FflLccxf2wl-E6QygeFGQEB/original\",\"fileSize\":57182934,\"checksum\":\"761fd760df73ad92178cb386ca831a73c4bc34caeaa5aee7d23bac412ee69273\",\"checksumAlgorithm\":\"SHA-256\",\"mimeType\":\"image/tiff\",\"version\":1,\"dateCreated\":\"2011-04-14T07:58:04Z\",\"dateModified\":\"2011-04-14T07:58:04Z\"}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "content-type": [
+            "application/json"
+          ],
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "content-security-policy": [
+            "base-uri 'self'; object-src 'none'"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "traceparent": [
+            "00-3186b7950b251441383d02e86bfdf8df-e66413b2cb5bdea4-01"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:12:58 GMT"
+          ],
+          "vary": [
+            "accept-encoding"
+          ],
+          "tracestate": [
+            ""
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:12:56 +0000"
+    },
+    {
+      "response": {
+        "body": {
+          "encoding": null,
+          "string": "{\"fileId\":\"0KCLgPG6XM6qGje=0BC8tAC\",\"fileName\":\"IBB_1_002755521_0003_r.tif\",\"downloadUrl\":\"https://ingest.dasch.swiss/projects/0803/assets/FflLccxf2wl-E6QygeFGQEB/original\",\"fileSize\":57182934,\"checksum\":\"761fd760df73ad92178cb386ca831a73c4bc34caeaa5aee7d23bac412ee69273\",\"checksumAlgorithm\":\"SHA-256\",\"mimeType\":\"image/tiff\",\"version\":1,\"dateCreated\":\"2011-04-14T07:58:04Z\",\"dateModified\":\"2011-04-14T07:58:04Z\"}"
+        },
+        "http_version": "1.1",
+        "status": {
+          "code": 200,
+          "message": "OK"
+        },
+        "headers": {
+          "transfer-encoding": [
+            "chunked"
+          ],
+          "traceparent": [
+            "00-2d5666ebdcbba8136441b8d63bcf112c-e2ae732fdf79ca8e-01"
+          ],
+          "content-type": [
+            "application/json"
+          ],
+          "vary": [
+            "accept-encoding"
+          ],
+          "x-content-type-options": [
+            "nosniff"
+          ],
+          "content-security-policy": [
+            "base-uri 'self'; object-src 'none'"
+          ],
+          "date": [
+            "Fri, 11 Dec 2026 08:13:53 GMT"
+          ],
+          "tracestate": [
+            ""
+          ]
+        }
+      },
+      "request": {
+        "uri": "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file",
+        "body": {
+          "encoding": null,
+          "string": ""
+        },
+        "method": "get",
+        "headers": {}
+      },
+      "recorded_at": "Fri, 11 Dec 2026 08:13:51 +0000"
+    }
+  ],
+  "recorded_with": "rVCR 0.4.0"
+}

@@ -1,6 +1,6 @@
 use reqwest::Client;
 use reqwest_middleware::{ClientBuilder, ClientWithMiddleware};
-use reqwest_vcr::{VCRMiddleware, VCRMode};
+use reqwest_vcr::{VCRMiddleware, VCRMode, VCRReplaySearch};
 use std::path::PathBuf;
 
 pub fn vcr_client(client: Client, cassette_name: &str) -> ClientWithMiddleware {
@@ -16,7 +16,8 @@ pub fn vcr_client(client: Client, cassette_name: &str) -> ClientWithMiddleware {
 
     let middleware = VCRMiddleware::try_from(path)
         .expect("failed to create VCR middleware")
-        .with_mode(mode);
+        .with_mode(mode)
+        .with_search(VCRReplaySearch::SearchAll);
 
     ClientBuilder::new(client).with(middleware).build()
 }
