@@ -1,9 +1,11 @@
 from dataclasses import dataclass
 import pathlib
 
-from typing import Protocol, TypeVar, AsyncIterator, Iterator
+from typing import Literal, Protocol, TypeVar, AsyncIterator, Iterator
 
 T = TypeVar("T", covariant=True)
+
+Spec = Literal["dataverse", "zenodo", "hal", "dabar", "mdposit", "dasch", "cern"]
 
 class SyncAsyncIterator(Protocol[T]):
     def __aiter__(self) -> AsyncIterator[T]: ...
@@ -51,126 +53,6 @@ class ZipEntry(Entry):
     last_modification_date: str | None
     files: list[FileInZipEntry]
 
-class DataverseJsonSrcDataset(Dataset):
-    """
-    A Dataverse dataset backend that uses pre-fetched JSON content.
-    """
-
-    def __init__(self, url: str, content: str) -> None:
-        """
-        Create a new DataverseJsonSrcDataset.
-
-        Args:
-            url: The Dataverse dataset URL (e.g., "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/...")
-            content: The JSON content as a string
-
-        Raises:
-            RuntimeError: If the URL is invalid or missing required components
-        """
-
-class ZenodoJsonSrcDataset(Dataset):
-    """
-    A Zenodo dataset backend that uses pre-fetched JSON content.
-    """
-
-    def __init__(self, id: str, content: str) -> None:
-        """
-        Create a new ZenodoJsonSrcDataset.
-
-        Args:
-            id: The Zenodo dataset ID, e.g., 931707
-            content: The JSON content as a string
-
-        Raises:
-            RuntimeError
-        """
-
-class HalJsonSrcDataset(Dataset):
-    """
-    A HAL dataset backend that uses pre-fetched JSON content.
-    """
-
-    def __init__(self, id: str, content: str) -> None:
-        """
-        Create a new HalJsonSrcDataset.
-
-        Args:
-            id: The HAL dataset ID, e.g., hal-02661316
-            content: The JSON content as a string
-
-        Raises:
-            RuntimeError
-        """
-
-class DabarXmlSrcDataset(Dataset):
-    """
-    A DABAR MODS dataset backend that uses pre-fetched XML content.
-    """
-
-    def __init__(self, id: str, content: str) -> None:
-        """
-        Create a new DabarXmlSrcDataset.
-
-        Args:
-            id: The DABAR dataset ID, e.g., agr:2814
-            content: The XML content as a string
-
-        Raises:
-            RuntimeError
-        """
-
-class MdpositJsonSrcDataset(Dataset):
-    """
-    A MDposit JSON dataset backend that uses pre-fetched JSON content.
-    """
-
-    def __init__(self, id: str, content: str) -> None:
-        """
-        Create a new MdpositJsonSrcDataset.
-
-        Args:
-            id: The MDposit dataset ID, e.g., MD-A00001.
-            content: The JSON content as a string
-
-        Raises:
-            RuntimeError
-        """
-
-class DaschJsonSrcDataset(Dataset):
-    """
-    A DaSCH JSON dataset backend that uses pre-fetched JSON content.
-    """
-
-    def __init__(self, id: str, content: str) -> None:
-        """
-        Create a new DaschJsonSrcDataset.
-
-        Args:
-            id: The DaSCH dataset ID, e.g., 0KCLgPG6XM6qGje.
-            content: The JSON content as a string
-
-        Raises:
-            RuntimeError
-        """
-
-class CernJsonSrcDataset(Dataset):
-    """
-    A CERN Open Data JSON dataset backend that uses pre-fetched JSON content.
-    """
-
-    def __init__(self, id: str, content: str) -> None:
-        """
-        Create a new CernJsonSrcDataset.
-
-        Args:
-            id: The CERN Open Data record id, e.g., 82204.
-            content: The JSON of the record's `metadata` property as a string
-                (the full API response is accepted too).
-
-        Raises:
-            RuntimeError
-        """
-
 class Dataset(object):
     def download_with_validation(
         self,
@@ -185,6 +67,65 @@ class Dataset(object):
     def crawl(self) -> SyncAsyncIterator[FileEntry | DirEntry | ZipEntry]:
         """returns a stream that can be either sync or async iterator over `FileEntry | DirEntry`"""
     def root_url(self) -> str: ...
+
+def analyze(
+    content: str,
+    spec: Spec,
+    id: str | None = None,
+    url: str | None = None,
+) -> Dataset:
+    """Analyze metadata that was fetched elsewhere. Makes no metadata request.
+
+    `content` is the unmodified response body of the provider's API, `spec` names
+    the API type. `id` and `url` complete the information that the content lacks;
+    which of them is needed depends on the spec:
+
+    Specs:
+
+        dataverse
+            content  JSON of /api/datasets/:persistentId/versions/:latest-published
+            id       required, the persistent id, e.g. "doi:10.7910/DVN/KBHLOD"
+            url      required, any URL on the instance; only its host is used
+
+        zenodo
+            content  JSON of /api/records/<id>/files
+            id       required, e.g. "931707"
+            url      optional, host must be zenodo.org
+
+        hal
+            content  JSON of search/?q=halId_s:<id>
+            id       required, e.g. "hal-02661316"
+            url      optional, host must be api.archives-ouvertes.fr
+
+        cern
+            content  JSON of /api/records/<id> (the "metadata" part is enough)
+            id       required, e.g. "82204"
+            url      optional, host must be opendata.cern.ch
+
+        mdposit
+            content  JSON of /api/rest/v2/projects/<id>/filenotes
+            id       required, the file links are built from it, e.g. "MD-A0001"
+            url      optional, host must be mdposit.mddbr.eu
+
+        dasch
+            content  JSON of /dpe/records/<project>/<record>/file
+            id       optional, not used
+            url      optional, host must be repository.dasch.swiss
+
+        dabar
+            content  OAI-PMH GetRecord response, MODS XML
+            id       optional, not used
+            url      optional, not checked
+
+    Only the host of `url` is used, so the configured base endpoint of an instance
+    (or any URL on it) can be passed as-is. For the fixed-host specs a different host
+    is rejected. DABAR crawling still sends a HEAD request per file to learn the file name.
+
+    Raises:
+        ValueError: unknown spec, a required argument is missing, or `url` is
+            invalid or does not belong to the spec.
+        RuntimeError: raised later, while crawling, if the content cannot be parsed.
+    """
 
 def resolve(url: str, /) -> Dataset:
     """returns a dataset for the given domain"""

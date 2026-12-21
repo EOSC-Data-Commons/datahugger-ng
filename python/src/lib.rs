@@ -17,8 +17,10 @@ pub fn main() {
     probe_ssl_certs();
 }
 
-use datahugger::datasets::{DabarXmlSrcDataset, DaschJsonSrcDataset, ZenodoJsonSrcDataset, CernJsonSrcDataset};
-use datahugger::datasets::{DataverseJsonSrcDataset, HalJsonSrcDataset, MdpositJsonSrcDataset};
+use datahugger::datasets::{
+    CernJsonSrcDataset, DabarXmlSrcDataset, DaschJsonSrcDataset, DataverseJsonSrcDataset,
+    HalJsonSrcDataset, MdpositJsonSrcDataset, ZenodoJsonSrcDataset,
+};
 use datahugger::FileFilter;
 use datahugger::{
     crawl,
@@ -31,7 +33,7 @@ use futures_core::stream::BoxStream;
 use futures_util::StreamExt;
 use indicatif::ProgressBar;
 use pyo3::{
-    exceptions::{PyRuntimeError, PyStopAsyncIteration, PyStopIteration},
+    exceptions::{PyRuntimeError, PyStopAsyncIteration, PyStopIteration, PyValueError},
     prelude::*,
 };
 use pyo3::{ffi::c_str, types::PyDict};
@@ -41,7 +43,6 @@ use reqwest::redirect::Policy;
 use reqwest::{Client, ClientBuilder as InnerClientBuilder, Url};
 use reqwest_middleware::{ClientBuilder, ClientWithMiddleware};
 use reqwest_vcr::{VCRMiddleware, VCRReplaySearch};
-use std::collections::HashMap;
 use std::time::Duration;
 use std::{path::PathBuf, sync::Arc};
 use tokio::sync::Mutex;
@@ -125,238 +126,6 @@ fn build_client(builder: InnerClientBuilder) -> PyResult<ClientWithMiddleware> {
 fn http_client() -> PyResult<ClientWithMiddleware> {
     let user_agent = format!("datahugger-py/{}", env!("CARGO_PKG_VERSION"));
     build_client(InnerClientBuilder::new().user_agent(user_agent))
-}
-
-#[pyclass]
-#[pyo3(name = "DataverseJsonSrcDataset")]
-struct PyDataverseJsonSrcDataset {
-    inner: PyDataset,
-}
-
-#[pymethods]
-impl PyDataverseJsonSrcDataset {
-    #[new]
-    fn new(url: String, content: String) -> PyResult<Self> {
-        let url =
-            Url::parse(&url).map_err(|e| PyRuntimeError::new_err(format!("Invalid URL: {}", e)))?;
-
-        let mut segments = url
-            .path_segments()
-            .ok_or_else(|| PyRuntimeError::new_err(format!("'{}' cannot be base", url)))?;
-
-        let typ = segments
-            .next()
-            .ok_or_else(|| PyRuntimeError::new_err(format!("'{}' no segments found", url)))?;
-
-        let queries = url.query_pairs().collect::<HashMap<_, _>>();
-
-        let id = queries
-            .get("persistentId")
-            .ok_or_else(|| PyRuntimeError::new_err("query doesn't contain 'persistentId'"))?
-            .to_string();
-
-        let _typ = typ
-            .strip_suffix(".xhtml")
-            .ok_or_else(|| PyRuntimeError::new_err("segment not in format *.xhtml"))?;
-
-        let scheme = url.scheme();
-        let host_str = url
-            .host_str()
-            .ok_or_else(|| PyRuntimeError::new_err("URL has no host"))?;
-
-        let base_url_str = format!("{}://{}", scheme, host_str);
-        let base_url = Url::parse(&base_url_str).map_err(|e| {
-            PyRuntimeError::new_err(format!("'{}' is not valid url: {}", base_url_str, e))
-        })?;
-
-        let version = ":latest-published".to_string();
-
-        let ds = Dataset {
-            backend: Arc::new(DataverseJsonSrcDataset::new(
-                id, &base_url, version, content,
-            )),
-        };
-        Ok(Self {
-            inner: PyDataset(ds),
-        })
-    }
-    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let client = http_client()?;
-        let mp = NoProgress;
-
-        let stream = self.inner.0.clone().crawl_file(&client, mp);
-        let stream = PyFileMetaStream::new(stream);
-        Ok(stream)
-    }
-}
-
-#[pyclass]
-#[pyo3(name = "ZenodoJsonSrcDataset")]
-struct PyZenodoJsonSrcDataset {
-    inner: PyDataset,
-}
-
-#[pymethods]
-impl PyZenodoJsonSrcDataset {
-    #[new]
-    fn new(id: String, content: String) -> PyResult<Self> {
-        let ds = Dataset {
-            backend: Arc::new(ZenodoJsonSrcDataset::new(id, content)),
-        };
-        Ok(Self {
-            inner: PyDataset(ds),
-        })
-    }
-
-    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let client = http_client()?;
-        let mp = NoProgress;
-
-        let stream = self.inner.0.clone().crawl_file(&client, mp);
-        let stream = PyFileMetaStream::new(stream);
-        Ok(stream)
-    }
-}
-
-#[pyclass]
-#[pyo3(name = "HalJsonSrcDataset")]
-struct PyHalJsonSrcDataset {
-    inner: PyDataset,
-}
-
-#[pymethods]
-impl PyHalJsonSrcDataset {
-    #[new]
-    fn new(id: String, content: String) -> PyResult<Self> {
-        let ds = Dataset {
-            backend: Arc::new(HalJsonSrcDataset::new(id, content)),
-        };
-        Ok(Self {
-            inner: PyDataset(ds),
-        })
-    }
-
-    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let client = http_client()?;
-        let mp = NoProgress;
-
-        let stream = self.inner.0.clone().crawl_file(&client, mp);
-        let stream = PyFileMetaStream::new(stream);
-        Ok(stream)
-    }
-}
-
-#[pyclass]
-#[pyo3(name = "DabarXmlSrcDataset")]
-struct PyDabarXmlSrcDataset {
-    inner: PyDataset,
-}
-
-#[pymethods]
-impl PyDabarXmlSrcDataset {
-    #[new]
-    fn new(id: String, content: String) -> PyResult<Self> {
-        let ds = Dataset {
-            backend: Arc::new(DabarXmlSrcDataset::new(id, content)),
-        };
-        Ok(Self {
-            inner: PyDataset(ds),
-        })
-    }
-
-    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let client = http_client()?;
-        let mp = NoProgress;
-
-        let stream = self.inner.0.clone().crawl_file(&client, mp);
-        let stream = PyFileMetaStream::new(stream);
-        Ok(stream)
-    }
-}
-
-#[pyclass]
-#[pyo3(name = "MdpositJsonSrcDataset")]
-struct PyMdpositJsonSrcDataset {
-    inner: PyDataset,
-}
-
-#[pymethods]
-impl PyMdpositJsonSrcDataset {
-    #[new]
-    fn new(id: String, content: String) -> PyResult<Self> {
-        let ds = Dataset {
-            backend: Arc::new(MdpositJsonSrcDataset::new(id, content)),
-        };
-        Ok(Self {
-            inner: PyDataset(ds),
-        })
-    }
-
-    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let client = http_client()?;
-        let mp = NoProgress;
-
-        let stream = self.inner.0.clone().crawl_file(&client, mp);
-        let stream = PyFileMetaStream::new(stream);
-        Ok(stream)
-    }
-}
-
-#[pyclass]
-#[pyo3(name = "DaschJsonSrcDataset")]
-struct PyDaschJsonSrcDataset {
-    inner: PyDataset,
-}
-
-#[pymethods]
-impl PyDaschJsonSrcDataset {
-    #[new]
-    fn new(id: String, content: String) -> PyResult<Self> {
-
-        let ds = Dataset {
-            backend: Arc::new(DaschJsonSrcDataset::new(id, content)),
-        };
-        Ok(Self {
-            inner: PyDataset(ds),
-        })
-    }
-
-    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let client = http_client()?;
-        let mp = NoProgress;
-
-        let stream = self.inner.0.clone().crawl_file(&client, mp);
-        let stream = PyFileMetaStream::new(stream);
-        Ok(stream)
-    }
-}
-
-#[pyclass]
-#[pyo3(name = "CernJsonSrcDataset")]
-struct PyCernJsonSrcDataset {
-    inner: PyDataset,
-}
-
-#[pymethods]
-impl PyCernJsonSrcDataset {
-    #[new]
-    fn new(id: String, content: String) -> PyResult<Self> {
-        let ds = Dataset {
-            backend: Arc::new(CernJsonSrcDataset::new(id, content)),
-        };
-        Ok(Self {
-            inner: PyDataset(ds),
-        })
-    }
-
-    fn crawl_file(&self) -> PyResult<PyFileMetaStream> {
-        let client = http_client()?;
-        let mp = NoProgress;
-
-        let stream = self.inner.0.clone().crawl_file(&client, mp);
-        let stream = PyFileMetaStream::new(stream);
-        Ok(stream)
-    }
 }
 
 #[pymethods]
@@ -541,6 +310,119 @@ fn resolve(_py: Python, url: &str) -> PyResult<PyDataset> {
     let ds = rt
         .block_on(inner_resolve(&client, url))
         .map_err(|err| PyRuntimeError::new_err(format!("{err}")))?;
+    Ok(PyDataset(ds))
+}
+
+/// Specs (API types) that `analyze` understands.
+const ANALYZE_SPECS: &str = "dataverse, zenodo, hal, dabar, mdposit, dasch, cern";
+
+fn invalid(msg: String) -> PyErr {
+    PyValueError::new_err(msg)
+}
+
+fn required_id(spec: &str, id: Option<String>) -> PyResult<String> {
+    id.filter(|id| !id.is_empty())
+        .ok_or_else(|| invalid(format!("spec '{spec}' requires 'id'")))
+}
+
+/// Fail if `url` points to another host than the one the spec is served from.
+fn check_host(spec: &str, url: Option<&Url>, expected: &str) -> PyResult<()> {
+    let Some(url) = url else { return Ok(()) };
+
+    match url.host_str() {
+        Some(host) if host.eq_ignore_ascii_case(expected) => Ok(()),
+        Some(host) => Err(invalid(format!(
+            "url host '{host}' does not match '{expected}' expected for spec '{spec}'"
+        ))),
+        None => Err(invalid(format!("url '{url}' has no host"))),
+    }
+}
+
+/// Analyze metadata that was fetched elsewhere, without doing any (metadata) network request.
+///
+/// `content` is the response body of the provider's API, `spec` names the
+/// API type, `id` the record identifier and `url` the base endpoint of the
+/// instance. Which of `id` and `url` is needed depends on the spec.
+#[pyfunction]
+#[pyo3(signature = (content, spec, id=None, url=None))]
+fn analyze(
+    content: String,
+    spec: &str,
+    id: Option<String>,
+    url: Option<&str>,
+) -> PyResult<PyDataset> {
+    let url = url
+        .map(|u| Url::parse(u).map_err(|e| invalid(format!("invalid url '{u}': {e}"))))
+        .transpose()?;
+
+    let ds = match spec {
+        "dataverse" => {
+            let id = required_id(spec, id)?;
+            let mut base_url = url
+                .filter(Url::has_host)
+                .ok_or_else(|| invalid("spec 'dataverse' requires 'url' with the instance host".into()))?;
+            // only the origin matters, e.g. https://dataverse.nl/api/datasets/... -> https://dataverse.nl/
+            base_url.set_path("/");
+            base_url.set_query(None);
+            base_url.set_fragment(None);
+            Dataset {
+                backend: Arc::new(DataverseJsonSrcDataset::new(
+                    id,
+                    &base_url,
+                    ":latest-published",
+                    content,
+                )),
+            }
+        }
+        "zenodo" => {
+            let id = required_id(spec, id)?;
+            check_host(spec, url.as_ref(), "zenodo.org")?;
+            Dataset {
+                backend: Arc::new(ZenodoJsonSrcDataset::new(id, content)),
+            }
+        }
+        "hal" => {
+            let id = required_id(spec, id)?;
+            check_host(spec, url.as_ref(), "api.archives-ouvertes.fr")?;
+            Dataset {
+                backend: Arc::new(HalJsonSrcDataset::new(id, content)),
+            }
+        }
+        "cern" => {
+            let id = required_id(spec, id)?;
+            check_host(spec, url.as_ref(), "opendata.cern.ch")?;
+            Dataset {
+                backend: Arc::new(CernJsonSrcDataset::new(id, content)),
+            }
+        }
+        "mdposit" => {
+            // the file links are not in the content, they are built from host and id
+            let id = required_id(spec, id)?;
+            check_host(spec, url.as_ref(), "mdposit.mddbr.eu")?;
+            Dataset {
+                backend: Arc::new(MdpositJsonSrcDataset::new(id, content)),
+            }
+        }
+        "dasch" => {
+            // neither id nor url influence the result
+            check_host(spec, url.as_ref(), "repository.dasch.swiss")?;
+            Dataset {
+                backend: Arc::new(DaschJsonSrcDataset::new(id.unwrap_or_default(), content)),
+            }
+        }
+        "dabar" => {
+            // id and url do not influence the result; the host is not checked because the
+            // same MODS format is served by other Croatian repositories (e.g. FULIR).
+            Dataset {
+                backend: Arc::new(DabarXmlSrcDataset::new(id.unwrap_or_default(), content)),
+            }
+        }
+        other => {
+            return Err(invalid(format!(
+                "unsupported spec '{other}', expected one of: {ANALYZE_SPECS}"
+            )))
+        }
+    };
     Ok(PyDataset(ds))
 }
 
@@ -989,16 +871,10 @@ async fn next_stream_file(
 #[pyo3(name = "datahugger")]
 fn datahuggerpy(py: Python, m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add_function(wrap_pyfunction!(resolve, m)?)?;
+    m.add_function(wrap_pyfunction!(analyze, m)?)?;
     m.add_class::<DOIResolver>()?;
     m.add_class::<PyDataset>()?;
     m.add_class::<PyEntryBase>()?;
-    m.add_class::<PyDataverseJsonSrcDataset>()?;
-    m.add_class::<PyZenodoJsonSrcDataset>()?;
-    m.add_class::<PyHalJsonSrcDataset>()?;
-    m.add_class::<PyDabarXmlSrcDataset>()?;
-    m.add_class::<PyMdpositJsonSrcDataset>()?;
-    m.add_class::<PyDaschJsonSrcDataset>()?;
-    m.add_class::<PyCernJsonSrcDataset>()?;
 
     // Dir
     let dir = py.get_type::<PyDirEntry>();
