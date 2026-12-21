@@ -307,7 +307,7 @@ def test_analyze_url_is_optional_where_not_needed():
         ("zenodo", "1", "https://example.org/api/records"),  # wrong host
         ("mdposit", "MD-A0001", "https://irb-dev.mddbr.eu/api/rest/v1"),  # wrong host
         ("zenodo", "1", "not a url"),
-        ("zenodo", "1", "mailto:a@b.org") # invalid url
+        ("zenodo", "1", "mailto:a@b.org"),  # invalid url
     ],
 )
 def test_analyze_invalid_arguments(spec, id, url):
