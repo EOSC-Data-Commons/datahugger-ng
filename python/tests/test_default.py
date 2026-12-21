@@ -6,13 +6,7 @@ from datahugger import (
     FileEntry,
     resolve,
     DOIResolver,
-    DataverseJsonSrcDataset,
-    ZenodoJsonSrcDataset,
-    HalJsonSrcDataset,
-    DabarXmlSrcDataset,
-    MdpositJsonSrcDataset,
-    DaschJsonSrcDataset,
-    CernJsonSrcDataset,
+    analyze,
 )
 
 
@@ -111,9 +105,11 @@ def test_dataverse_from_json(vcr):
         "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/:latest-published?persistentId=doi:10.7910/DVN/KBHLOD"
     )
 
-    ds = DataverseJsonSrcDataset(
-        "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KBHLOD",
+    ds = analyze(
         dataverse,
+        "dataverse",
+        "doi:10.7910/DVN/KBHLOD",
+        url="https://dataverse.harvard.edu/api/datasets/:persistentId/versions/:latest-published",
     )
 
     for i in ds.crawl_file():
@@ -124,10 +120,7 @@ def test_dataverse_from_json(vcr):
 def test_zenodo_from_json(vcr):
     zenodo = vcr.text("https://zenodo.org/api/records/17867222/files")
 
-    ds = ZenodoJsonSrcDataset(
-        "17867222",
-        zenodo,
-    )
+    ds = analyze(zenodo, "zenodo", "17867222")
 
     for i in ds.crawl_file():
         print(i)
@@ -139,10 +132,7 @@ def test_hal_from_json(vcr):
         "https://api.archives-ouvertes.fr/search/?q=halId_s:hal-02661316&wt=json&fl=halId_s,fileMain_s,files_s,fileType_s,modifiedDate_tdate,producedDate_tdate,version_i"
     )
 
-    ds = HalJsonSrcDataset(
-        "hal-02661316",
-        hal,
-    )
+    ds = analyze(hal, "hal", "hal-02661316")
 
     for i in ds.crawl_file():
         print(i)
@@ -154,7 +144,7 @@ def test_dabar_from_xml1(vcr):
         "https://dabar.srce.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:dabar.srce.hr:biotechri:715"
     )
 
-    ds = DabarXmlSrcDataset("biotechri:715", dabar)
+    ds = analyze(dabar, "dabar", "biotechri:715")
 
     for i in ds.crawl_file():
         print(i)
@@ -166,7 +156,7 @@ def test_dabar_from_xml2(vcr):
         "https://data.fulir.irb.hr/oai/?verb=GetRecord&metadataPrefix=mods&identifier=oai:data.fulir.irb.hr:irb_106"
     )
 
-    ds = DabarXmlSrcDataset("irb:106", dabar)
+    ds = analyze(dabar, "dabar", "irb:106")
 
     for i in ds.crawl_file():
         print(i)
@@ -176,7 +166,7 @@ def test_dabar_from_xml2(vcr):
 def test_mdposit_from_json(vcr):
     mdposit = vcr.text("https://irb-dev.mddbr.eu/api/rest/v1/projects/A0001/filenotes")
 
-    ds = MdpositJsonSrcDataset("MD-A0001", mdposit)
+    ds = analyze(mdposit, "mdposit", "MD-A0001")
 
     for i in ds.crawl_file():
         print(i)
@@ -225,7 +215,7 @@ def test_dasch_from_json(vcr):
         "https://repository.dasch.swiss/dpe/records/0803/0KCLgPG6XM6qGje=0BC8tAC/file"
     )
 
-    ds = DaschJsonSrcDataset("0KCLgPG6XM6qGje=0BC8tAC", dasch)
+    ds = analyze(dasch, "dasch", "0KCLgPG6XM6qGje=0BC8tAC")
 
     for i in ds.crawl_file():
         print(i)
@@ -257,7 +247,75 @@ def test_cern_from_json(vcr):
     response = json.loads(vcr.text("https://opendata.cern.ch/api/records/82204"))
     metadata = json.dumps(response["metadata"])
 
-    ds = CernJsonSrcDataset("82204", metadata)
+    ds = analyze(metadata, "cern", "82204")
 
     for i in ds.crawl_file():
         print(i)
+
+
+def test_analyze_dataverse_root_matches_resolve():
+    """analyze does not need the network and reports the same root as resolve."""
+    ds = analyze(
+        "{}",
+        "dataverse",
+        "doi:10.7910/DVN/KBHLOD",
+        url="https://dataverse.harvard.edu/api/datasets/:persistentId/versions/:latest-published",
+    )
+
+    assert (
+        ds.root_url()
+        == "https://dataverse.harvard.edu/api/datasets/:persistentId/versions/:latest-published?persistentId=doi%3A10.7910%2FDVN%2FKBHLOD"
+    )
+
+
+def test_analyze_dataverse_any_host():
+    """hosts that resolve() does not know about work, the spec is given explicitly."""
+    ds = analyze(
+        "{}", "dataverse", "doi:10.1/x", url="https://dv.dataverse.lv/some/path?q=1"
+    )
+
+    assert ds.root_url().startswith("https://dv.dataverse.lv/api/datasets/")
+
+
+@pytest.mark.parametrize(
+    "spec, id, root",
+    [
+        ("zenodo", "931707", "https://zenodo.org/api/records/931707/files"),
+        ("cern", "82204", "https://opendata.cern.ch/api/records/82204"),
+        ("mdposit", "MD-A0001", "https://mdposit.mddbr.eu/"),
+    ],
+)
+def test_analyze_root_url(spec, id, root):
+    assert analyze("{}", spec, id).root_url() == root
+
+
+def test_analyze_url_is_optional_where_not_needed():
+    analyze("{}", "dabar")
+    analyze("{}", "dasch")
+    analyze("{}", "dabar", url="https://data.fulir.irb.hr/oai/")
+
+
+@pytest.mark.parametrize(
+    "spec, id, url",
+    [
+        ("onedata", "x", None),  # unknown spec
+        ("zenodo", None, None),  # id missing
+        ("zenodo", "", None),  # id empty
+        ("mdposit", None, None),  # id missing
+        ("dataverse", "doi:10.1/x", None),  # url missing
+        ("dataverse", None, "https://dataverse.nl"),  # id missing
+        ("zenodo", "1", "https://example.org/api/records"),  # wrong host
+        ("mdposit", "MD-A0001", "https://irb-dev.mddbr.eu/api/rest/v1"),  # wrong host
+        ("zenodo", "1", "not a url"),  # invalid url
+    ],
+)
+def test_analyze_invalid_arguments(spec, id, url):
+    with pytest.raises(ValueError):
+        analyze("{}", spec, id, url)
+
+
+def test_analyze_unparsable_content_fails_when_crawling():
+    ds = analyze("not json", "zenodo", "1")
+
+    with pytest.raises(RuntimeError):
+        list(ds.crawl_file())
