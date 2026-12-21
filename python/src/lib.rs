@@ -327,11 +327,14 @@ fn required_id(spec: &str, id: Option<String>) -> PyResult<String> {
 
 /// Fail if `url` points to another host than the one the spec is served from.
 fn check_host(spec: &str, url: Option<&Url>, expected: &str) -> PyResult<()> {
-    match url.and_then(Url::host_str) {
-        Some(host) if !host.eq_ignore_ascii_case(expected) => Err(invalid(format!(
+    let Some(url) = url else { return Ok(()) };
+
+    match url.host_str() {
+        Some(host) if host.eq_ignore_ascii_case(expected) => Ok(()),
+        Some(host) => Err(invalid(format!(
             "url host '{host}' does not match '{expected}' expected for spec '{spec}'"
         ))),
-        _ => Ok(()),
+        None => Err(invalid(format!("url '{url}' has no host"))),
     }
 }
 
