@@ -80,15 +80,42 @@ def analyze(
     the API type. `id` and `url` complete the information that the content lacks;
     which of them is needed depends on the spec:
 
-    | spec      | content (API response)                      | id                                            | url                       |
-    |-----------|---------------------------------------------|-----------------------------------------------|---------------------------|
-    | dataverse | `/api/datasets/:persistentId/versions/:latest-published` JSON | required, persistent id, e.g. `doi:10.7910/DVN/KBHLOD` | required, any URL on the instance host (only the host is used) |
-    | zenodo    | `/api/records/<id>/files` JSON              | required, e.g. `931707`                       | optional, host `zenodo.org` |
-    | hal       | `search/?q=halId_s:<id>` JSON               | required, e.g. `hal-02661316`                 | optional, host `api.archives-ouvertes.fr` |
-    | cern      | `/api/records/<id>` JSON (`metadata` part is enough) | required, e.g. `82204`               | optional, host `opendata.cern.ch` |
-    | mdposit   | `/api/rest/v2/projects/<id>/filenotes` JSON | required, the file links are built from it, e.g. `MD-A0001` | optional, host `mdposit.mddbr.eu` |
-    | dasch     | `/dpe/records/<project>/<record>/file` JSON | optional, not used                            | optional, host `repository.dasch.swiss` |
-    | dabar     | OAI-PMH `GetRecord` MODS XML                | optional, not used                            | optional, not checked     |
+    Specs:
+
+        dataverse
+            content  JSON of /api/datasets/:persistentId/versions/:latest-published
+            id       required, the persistent id, e.g. "doi:10.7910/DVN/KBHLOD"
+            url      required, any URL on the instance; only its host is used
+
+        zenodo
+            content  JSON of /api/records/<id>/files
+            id       required, e.g. "931707"
+            url      optional, host must be zenodo.org
+
+        hal
+            content  JSON of search/?q=halId_s:<id>
+            id       required, e.g. "hal-02661316"
+            url      optional, host must be api.archives-ouvertes.fr
+
+        cern
+            content  JSON of /api/records/<id> (the "metadata" part is enough)
+            id       required, e.g. "82204"
+            url      optional, host must be opendata.cern.ch
+
+        mdposit
+            content  JSON of /api/rest/v2/projects/<id>/filenotes
+            id       required, the file links are built from it, e.g. "MD-A0001"
+            url      optional, host must be mdposit.mddbr.eu
+
+        dasch
+            content  JSON of /dpe/records/<project>/<record>/file
+            id       optional, not used
+            url      optional, host must be repository.dasch.swiss
+
+        dabar
+            content  OAI-PMH GetRecord response, MODS XML
+            id       optional, not used
+            url      optional, not checked
 
     Only the host of `url` is used, so the configured base endpoint of an instance
     (or any URL on it) can be passed as-is. For the fixed-host specs a different host
