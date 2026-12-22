@@ -764,7 +764,12 @@ pub async fn resolve_with_client(
                     message: format!("unable to parse dryad dataset id from '{link}'",)
                 })
             };
-            let dataset = Dataset::new(Zenodo::new(record_id));
+            let zenodo = Zenodo::fetch(client, record_id)
+                .await
+                .or_raise(|| DispatchError {
+                    message: format!("failed to fetch metadata of zenodo record '{record_id}'"),
+                })?;
+            let dataset = Dataset::new(zenodo);
             Ok(dataset)
         }
         "opendata.cern.ch" => {
@@ -983,12 +988,6 @@ mod tests {
         assert_eq!(qr.owner.as_str(), "HuggingFaceFW");
         assert_eq!(qr.repo.as_str(), "finepdfs");
         assert_eq!(qr.revision.as_str(), "main");
-
-        // zenodo
-        let url = "https://zenodo.org/records/17867222";
-        let qr = resolve(url).await.unwrap();
-        let qr = qr.backend.as_any().downcast_ref::<Zenodo>().unwrap();
-        assert_eq!(qr.id.as_str(), "17867222");
 
         // cern
         for url in [

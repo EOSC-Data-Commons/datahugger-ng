@@ -19,7 +19,7 @@ pub fn main() {
 
 use datahugger::datasets::{
     CernJsonSrcDataset, DabarXmlSrcDataset, DaschJsonSrcDataset, DataverseJsonSrcDataset,
-    HalJsonSrcDataset, MdpositJsonSrcDataset, ZenodoJsonSrcDataset,
+    HalJsonSrcDataset, MdpositJsonSrcDataset, Zenodo,
 };
 use datahugger::FileFilter;
 use datahugger::{
@@ -378,7 +378,7 @@ fn analyze(
             let id = required_id(spec, id)?;
             check_host(spec, url.as_ref(), "zenodo.org")?;
             Dataset {
-                backend: Arc::new(ZenodoJsonSrcDataset::new(id, content)),
+                backend: Arc::new(Zenodo::new(id, content)),
             }
         }
         "hal" => {

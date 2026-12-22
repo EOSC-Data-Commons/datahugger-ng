@@ -30,4 +30,4 @@ pub use mdposit::{Mdposit, MdpositJsonSrcDataset};
 pub use onedata::OnedataDataset;
 pub use osf::OSF;
 pub use swissubase::SwissUbase;
-pub use zenodo::{Zenodo, ZenodoJsonSrcDataset};
+pub use zenodo::Zenodo;

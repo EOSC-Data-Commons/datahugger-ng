@@ -8,7 +8,7 @@ use url::Url;
 
 use std::{any::Any, str::FromStr};
 
-use crate::helper::{fetch_json, json_extract};
+use crate::helper::{fetch_text, json_extract};
 use crate::{
     repo::{Endpoint, FileMeta, RepoError},
     Checksum, DatasetBackend, DirMeta, Entry,
@@ -109,77 +109,58 @@ fn analyse_json(json: &JsonValue, dir: &DirMeta) -> Result<Vec<Entry>, Exn<RepoE
 //
 // Zenodo use flatten folder tree structure, all files with nexted parent folder are list in one
 // API call.
+//
+// The dataset is backed by the metadata document of the record (`/api/records/<id>/files`). It is
+// either fetched with [`Zenodo::fetch`] or provided by the caller for local analysis with
+// [`Zenodo::new`].
 #[derive(Debug)]
 pub struct Zenodo {
-    pub id: String,
-}
-
-impl Zenodo {
-    #[must_use]
-    pub fn new(id: impl Into<String>) -> Self {
-        Zenodo { id: id.into() }
-    }
-}
-
-#[allow(clippy::too_many_lines)]
-#[async_trait]
-impl DatasetBackend for Zenodo {
-    fn root_dir(&self) -> DirMeta {
-        // https://zenodo.org/api/<id> to start for every dateset entry
-
-        // Safe to unwrap:
-        // - the base URL is a hard-coded, valid absolute URL
-        // - `path_segments_mut` cannot fail for this URL scheme
-        let mut url = Url::from_str("https://zenodo.org/api/records").unwrap();
-        url.path_segments_mut().unwrap().extend([&self.id, "files"]);
-        DirMeta::new_root(&url)
-    }
-
-    async fn list(
-        &self,
-        client: &ClientWithMiddleware,
-        dir: DirMeta,
-    ) -> Result<Vec<Entry>, Exn<RepoError>> {
-        // NOTE: for dev, the first entry point url for the `dir.api_url` is the `root_dir` (from `root_url`) of the Dataset
-        let resp = fetch_json(client, &dir.api_url()).await?;
-
-        let entries = analyse_json(&resp, &dir)?;
-
-        Ok(entries)
-    }
-
-    fn as_any(&self) -> &dyn Any {
-        self
-    }
-}
-
-#[derive(Debug)]
-pub struct ZenodoJsonSrcDataset {
     pub id: String,
     pub content: String,
 }
 
-impl ZenodoJsonSrcDataset {
+impl Zenodo {
     #[must_use]
     pub fn new(id: impl Into<String>, content: String) -> Self {
-        ZenodoJsonSrcDataset {
+        Zenodo {
             id: id.into(),
             content,
         }
     }
-}
 
-#[async_trait]
-impl DatasetBackend for ZenodoJsonSrcDataset {
-    fn root_dir(&self) -> DirMeta {
-        // https://zenodo.org/api/<id> to start for every dateset entry
-
+    /// The endpoint serving the metadata (the file listing) of the record `id`.
+    ///
+    /// # Panics
+    /// Never: the base URL is a hard-coded, valid absolute URL.
+    #[must_use]
+    pub fn metadata_url(id: &str) -> Url {
         // Safe to unwrap:
         // - the base URL is a hard-coded, valid absolute URL
         // - `path_segments_mut` cannot fail for this URL scheme
         let mut url = Url::from_str("https://zenodo.org/api/records").unwrap();
-        url.path_segments_mut().unwrap().extend([&self.id, "files"]);
-        DirMeta::new_root(&url)
+        url.path_segments_mut().unwrap().extend([id, "files"]);
+        url
+    }
+
+    /// Fetch the metadata of the record `id` and build the dataset from it.
+    ///
+    /// # Errors
+    /// Fails if the request fails or the response body cannot be read.
+    pub async fn fetch(
+        client: &ClientWithMiddleware,
+        id: impl Into<String>,
+    ) -> Result<Self, Exn<RepoError>> {
+        let id = id.into();
+        let content = fetch_text(client, &Self::metadata_url(&id)).await?;
+        Ok(Self::new(id, content))
+    }
+}
+
+#[async_trait]
+impl DatasetBackend for Zenodo {
+    fn root_dir(&self) -> DirMeta {
+        // https://zenodo.org/api/<id> to start for every dateset entry
+        DirMeta::new_root(&Self::metadata_url(&self.id))
     }
 
     async fn list(
