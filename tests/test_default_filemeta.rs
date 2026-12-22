@@ -163,9 +163,12 @@ async fn zenodo() {
 
     let client = vcr_client(base_client, "zenodo_api");
 
-    let dataset = Dataset::new(Zenodo {
-        id: "17867222".to_string(),
-    });
+    let dataset = resolve_with_client(&client, "https://zenodo.org/records/17867222")
+        .await
+        .unwrap();
+    let zenodo = dataset.backend.as_any().downcast_ref::<Zenodo>().unwrap();
+    assert_eq!(zenodo.id, "17867222");
+
     let (_, n) = dataset.meta_test(&client).await.unwrap();
 
     assert_eq!(n, 2)
