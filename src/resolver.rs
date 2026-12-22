@@ -449,13 +449,13 @@ pub async fn dasch_dataset_resolve(
     );
 
     let metadata_url = Url::parse(&metadata_url).or_raise(|| DispatchError {
-        message: "fail to parse download url {}".to_string(),
+        message: format!("failed to parse download url '{metadata_url}'"),
     })?;
 
     let resp = fetch_text(client, &metadata_url)
         .await
         .or_raise(|| DispatchError {
-            message: "fail to fetch url {}".to_string(),
+            message: format!("failed to fetch metadata from '{metadata_url}'"),
         })?;
 
     let dataset = Dataset::new(DaschJsonSrcDataset::new(record_id, resp));
