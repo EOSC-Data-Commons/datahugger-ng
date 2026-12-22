@@ -1,8 +1,11 @@
+use crate::error::ErrorStatus;
+use crate::repo::RepoError;
 use exn::{Exn, Result, ResultExt};
+use reqwest::StatusCode;
+use reqwest_middleware::ClientWithMiddleware;
 use serde::de::DeserializeOwned;
 use serde_json::Value;
-
-use crate::error::ErrorStatus;
+use url::Url;
 
 #[derive(Debug)]
 #[allow(dead_code)]
@@ -103,6 +106,52 @@ where
     })?;
 
     Ok(Some(value))
+}
+
+pub(crate) async fn fetch_text(
+    client: &ClientWithMiddleware,
+    url: &Url,
+) -> std::result::Result<String, Exn<RepoError>> {
+    let resp = client
+        .get(url.clone())
+        .send()
+        .await
+        .or_raise(|| RepoError {
+            message: format!("fail at client sent GET {}", url),
+        })?;
+
+    let resp = resp.error_for_status().map_err(|err| match err.status() {
+        Some(StatusCode::NOT_FOUND) => RepoError {
+            message: format!("resource not found when GET {}", url),
+        },
+        Some(status_code) => RepoError {
+            message: format!(
+                "fail GET {}, with state code: {}",
+                url,
+                status_code.as_str()
+            ),
+        },
+        None => RepoError {
+            message: format!("fail GET {}, network / protocol error", url,),
+        },
+    })?;
+
+    resp.text().await.or_raise(|| RepoError {
+        message: format!("fail GET {}, unable to convert to text", url,),
+    })
+}
+
+pub(crate) async fn fetch_json(
+    client: &ClientWithMiddleware,
+    url: &Url,
+) -> std::result::Result<Value, Exn<RepoError>> {
+    let meta = fetch_text(client, url).await?;
+
+    let resp: Value = serde_json::from_str(&meta).or_raise(|| RepoError {
+        message: format!("fail GET {}, unable to convert to json", url,),
+    })?;
+
+    Ok(resp)
 }
 
 #[cfg(test)]

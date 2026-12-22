@@ -6,10 +6,9 @@ use reqwest_middleware::ClientWithMiddleware;
 use serde_json::Value as JsonValue;
 use url::Url;
 
-use reqwest::StatusCode;
 use std::{any::Any, str::FromStr};
 
-use crate::helper::{json_extract, json_extract_opt};
+use crate::helper::{fetch_json, json_extract, json_extract_opt};
 use crate::{
     repo::{Endpoint, FileMeta, RepoError},
     Checksum, DatasetBackend, DirMeta, Entry,
@@ -186,31 +185,7 @@ impl DatasetBackend for DataverseDataset {
         client: &ClientWithMiddleware,
         dir: DirMeta,
     ) -> Result<Vec<Entry>, Exn<RepoError>> {
-        let resp = client
-            .get(dir.api_url().clone())
-            .send()
-            .await
-            .or_raise(|| RepoError {
-                message: format!("fail at client sent GET {}", dir.api_url()),
-            })?;
-        let resp = resp.error_for_status().map_err(|err| match err.status() {
-            Some(StatusCode::NOT_FOUND) => RepoError {
-                message: format!("resource not found when GET {}", dir.api_url()),
-            },
-            Some(status_code) => RepoError {
-                message: format!(
-                    "fail GET {}, with state code: {}",
-                    dir.api_url(),
-                    status_code.as_str()
-                ),
-            },
-            None => RepoError {
-                message: format!("fail GET {}, network / protocol error", dir.api_url(),),
-            },
-        })?;
-        let resp: JsonValue = resp.json().await.or_raise(|| RepoError {
-            message: format!("fail GET {}, unable to convert to json", dir.api_url(),),
-        })?;
+        let resp = fetch_json(client, &dir.api_url()).await?;
 
         let entries = analyse_json(&resp, &dir)?;
 
@@ -319,31 +294,7 @@ impl DatasetBackend for DataverseFile {
         client: &ClientWithMiddleware,
         dir: DirMeta,
     ) -> Result<Vec<Entry>, Exn<RepoError>> {
-        let resp = client
-            .get(dir.api_url().clone())
-            .send()
-            .await
-            .or_raise(|| RepoError {
-                message: format!("fail at client sent GET {}", dir.api_url()),
-            })?;
-        let resp = resp.error_for_status().map_err(|err| match err.status() {
-            Some(StatusCode::NOT_FOUND) => RepoError {
-                message: format!("resource not found when GET {}", dir.api_url()),
-            },
-            Some(status_code) => RepoError {
-                message: format!(
-                    "fail GET {}, with state code: {}",
-                    dir.api_url(),
-                    status_code.as_str()
-                ),
-            },
-            None => RepoError {
-                message: format!("fail GET {}, network / protocol error", dir.api_url(),),
-            },
-        })?;
-        let resp: JsonValue = resp.json().await.or_raise(|| RepoError {
-            message: format!("fail GET {}, unable to convert to json", dir.api_url(),),
-        })?;
+        let resp = fetch_json(client, &dir.api_url()).await?;
 
         let filej = resp.get("data").ok_or_else(|| RepoError {
             message: "field with key 'data' not resolve to an json value".to_string(),

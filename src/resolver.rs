@@ -19,7 +19,7 @@ use crate::{
     repo::Dataset,
 };
 
-use crate::helper::json_extract;
+use crate::helper::{fetch_text, json_extract};
 use std::collections::HashSet;
 use std::sync::LazyLock;
 
@@ -448,21 +448,15 @@ pub async fn dasch_dataset_resolve(
         project_code, record_id
     );
 
-    let record_metadata = client
-        .get(&metadata_url)
-        .send()
+    let metadata_url = Url::parse(&metadata_url).or_raise(|| DispatchError {
+        message: format!("failed to parse download url '{metadata_url}'"),
+    })?;
+
+    let resp = fetch_text(client, &metadata_url)
         .await
         .or_raise(|| DispatchError {
-            message: format!("fail at client sent GET '{}'", metadata_url),
-        })?
-        .error_for_status()
-        .or_raise(|| DispatchError {
-            message: format!("GET '{}' returned non-success status", metadata_url),
+            message: format!("failed to fetch metadata from '{metadata_url}'"),
         })?;
-
-    let resp: String = record_metadata.text().await.or_raise(|| DispatchError {
-        message: format!("fail GET {}, unable to read response body", metadata_url),
-    })?;
 
     let dataset = Dataset::new(DaschJsonSrcDataset::new(record_id, resp));
     Ok(dataset)
